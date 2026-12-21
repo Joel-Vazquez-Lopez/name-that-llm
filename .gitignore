@@ -1,0 +1,19 @@
+# competition data and external datasets: never redistribute
+data/
+ext/
+lb/
+runs/
+work/rehearsal-data/
+notes/rehearsal_labels.csv
+# other people's notebooks: referenced in README, not copied
+public/
+work/v4-base/
+work/rehearsal/*.ipynb
+# Joel's older notebooks stay on Kaggle for now
+mine/
+.venv/
+__pycache__/
+*.npz
+*.npy
+*.parquet
+*.safetensors

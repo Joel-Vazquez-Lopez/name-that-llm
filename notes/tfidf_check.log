@@ -1,0 +1,21 @@
+/Users/joelvazquezlopez/kaggle/name-that-llm/.venv/lib/python3.14/site-packages/sklearn/linear_model/_stochastic_gradient.py:741: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+pool->train balanced acc 0.4408 secs 164
+claude-fable-5            0.21
+claude-opus-4-6           0.68
+claude-opus-4-8           0.47
+claude-opus-5             0.66
+claude-sonnet-5           0.61
+gemini-3.1-pro-preview    0.77
+gemini-3.6-flash          0.59
+gemini-3.7-flash          0.28
+gemini-3.8-flash          0.57
+glm-5.3                   0.21
+glm-5.3-flash             0.20
+gpt-5.5                   0.41
+gpt-5.6-luna              0.43
+gpt-5.6-sol               0.41
+gpt-5.6-terra             0.38
+gpt-6-astra               0.57
+kimi-k3                   0.25
+qwen3.8-max               0.24
