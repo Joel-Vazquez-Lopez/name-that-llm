@@ -18,7 +18,9 @@ def main():
         import subprocess
         target = Path("/kaggle/temp/py_ours")
         if not (target / "bitsandbytes").is_dir():
-            whl = sorted(glob.glob(f"{a.wheels}/*.whl"))
+            # Only bitsandbytes: the image already has torch/transformers/peft; keep their versions.
+            whl = sorted(glob.glob(f"{a.wheels}/**/bitsandbytes*.whl", recursive=True))[:1]
+            assert whl, f"no bitsandbytes wheel under {a.wheels}"
             subprocess.run([sys.executable, "-m", "pip", "install", "--no-index", "--no-deps", "--quiet", "--target", str(target)] + whl, check=True)
         env = dict(os.environ, PYTHONPATH=str(target) + ":" + os.environ.get("PYTHONPATH", ""), _OURS_REEXEC="1",
                    HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", TOKENIZERS_PARALLELISM="false")
@@ -38,7 +40,8 @@ def main():
     dm.update({f"layers.{i}": (0 if i < n_layers // 2 or ngpu == 1 else 1) for i in range(n_layers)})
     model = AutoModel.from_pretrained(a.base, quantization_config=bnb, device_map=dm, dtype=torch.float16)
     model.eval().requires_grad_(False)
-    st = load_file(str(Path(a.adapter_dir) / "adapter_model.safetensors"))
+    # Accept both adapter formats: TPU script (plain keys) and PEFT GPU script (".default." infix).
+    st = {k.replace(".default", ""): v for k, v in load_file(str(Path(a.adapter_dir) / "adapter_model.safetensors")).items()}
     n = 0
     for k in sorted(x for x in st if x.endswith("lora_A.weight")):
         name = k.removesuffix(".lora_A.weight").split("model.layers.", 1)[1]
@@ -60,7 +63,10 @@ def main():
         b = tok.pad({"input_ids": [ids[j] for j in idx]}, padding=True, return_tensors="pt")
         with torch.inference_mode():
             h = model(input_ids=b.input_ids.to("cuda:0"), attention_mask=b.attention_mask.to("cuda:0")).last_hidden_state
-            last = h[torch.arange(len(idx), device=h.device), (b.attention_mask.sum(1) - 1).to(h.device)]
+            # Rightmost real token, correct for left or right padding (matches HF sequence-classification pooling).
+            m = b.attention_mask
+            pos = (m * torch.arange(m.shape[1])).argmax(1)
+            last = h[torch.arange(len(idx), device=h.device), pos.to(h.device)]
             out[idx] = F.linear(last.float().to(head.device), head).cpu().numpy()
         i += len(idx)
     assert np.isfinite(out).all()

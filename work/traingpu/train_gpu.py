@@ -16,7 +16,7 @@ torch.cuda.set_device(int(os.environ["LOCAL_RANK"])); dev = torch.device("cuda")
 T0 = time.time()
 def log(*a):
     if rank == 0: print(f"[{(time.time()-T0)/60:6.1f}m]", *a, flush=True)
-CFG = dict(n_train=int(os.environ.get("NTL_N", "120000")), max_len=384, lr=1.5e-4, gbs=32, lora_r=32, lora_alpha=64,
+CFG = dict(n_train=int(os.environ.get("NTL_N", "48000")), max_len=320, lr=1.5e-4, gbs=32, lora_r=32, lora_alpha=64,
            warmup=100, eval_every=800, hours=float(os.environ.get("NTL_HOURS", "10.5")), seed=0)
 bf16 = torch.cuda.is_bf16_supported(); DT = torch.bfloat16 if bf16 else torch.float16
 LABELS = sorted(["gpt-5.5","gpt-5.6-luna","gpt-5.6-sol","gpt-5.6-terra","gpt-6-astra","gemini-3.1-pro-preview","gemini-3.6-flash",
@@ -48,6 +48,7 @@ model = get_peft_model(model, LoraConfig(task_type="SEQ_CLS", r=CFG["lora_r"], l
 ddp = torch.nn.parallel.DistributedDataParallel(model, device_ids=[dev.index])
 params = [p for p in model.parameters() if p.requires_grad]
 opt = torch.optim.AdamW(params, lr=CFG["lr"], weight_decay=0.0)
+scaler = torch.amp.GradScaler("cuda", enabled=not bf16)
 enc = lambda t: tok(list(t), truncation=True, max_length=CFG["max_len"])["input_ids"]
 tr_ids = enc(d.text); tr_y = d.model.map(L2I).values
 mb = CFG["gbs"] // world
@@ -78,7 +79,7 @@ for step in range(steps):
     x, a = collate(idx, tr_ids); y = torch.tensor(tr_y[idx], device=dev)
     with torch.autocast("cuda", dtype=DT):
         loss = torch.nn.functional.cross_entropy(ddp(input_ids=x, attention_mask=a).logits.float(), y, label_smoothing=0.05)
-    loss.backward(); torch.nn.utils.clip_grad_norm_(params, 1.0); opt.step(); sched.step(); opt.zero_grad(set_to_none=True)
+    scaler.scale(loss).backward(); scaler.unscale_(opt); torch.nn.utils.clip_grad_norm_(params, 1.0); scaler.step(opt); scaler.update(); sched.step(); opt.zero_grad(set_to_none=True)
     if step % 50 == 0: log(f"step {step}/{steps} loss {loss.item():.4f} {(time.time()-tl)/max(1,50):.2f}s/step"); tl = time.time()
     stop = (time.time() - T0) / 3600 > CFG["hours"]
     if (step + 1) % CFG["eval_every"] == 0 or stop or step == steps - 1:
