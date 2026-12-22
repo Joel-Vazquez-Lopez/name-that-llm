@@ -40,7 +40,10 @@ d = pd.read_parquet(pool_path, columns=["id","text","model","w","n_words","flag_
 d = d[~d.flag_near_train_prompt & ~d.flag_train_prompt_regen & ~d.flag_kb_proxy_after_ruling]
 d = d[(d.n_words >= 30) & (d.n_words <= 280)]
 norm = lambda s: re.sub(r"\W+", " ", s.lower()).strip()
-d = d[~d.text.map(norm).isin(set(tr.text.map(norm)))].drop_duplicates("text")
+reh_path = glob.glob(f"{INP}/**/ntl-rehearsal/test.csv", recursive=True)
+reh = pd.read_csv(reh_path[0]) if reh_path else None
+excl = set(tr.text.map(norm)) | (set(reh.text.map(norm)) if reh is not None else set())
+d = d[~d.text.map(norm).isin(excl)].drop_duplicates("text")
 # weighted, class-balanced sampling: per class quota, rows drawn with prob ~ sqrt(w)
 rng = np.random.default_rng(CFG["seed"])
 quota = CFG["n_train"] // 18
@@ -91,6 +94,7 @@ def batches(ids, labels, bs, shuffle):
 
 tr_ids = encode(d.text); tr_y = d.model.map(L2I).values
 ho_ids = encode(tr.text); ho_y = tr.model.map(L2I).values
+reh_ids = encode(reh.text) if reh is not None else None
 steps_total = math.ceil(len(tr_ids) / CFG["gbs"]) * CFG["epochs"]
 sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1, (s+1)/CFG["warmup"]) * 0.5 * (1 + math.cos(math.pi * min(1, s/steps_total))))
 log("steps", steps_total)
@@ -135,6 +139,15 @@ for ep in range(CFG["epochs"]):
         if (time.time() - T0) / 3600 > CFG["time_budget_h"]:
             log("time budget reached"); break
 ba = evaluate("final")
+if reh_ids is not None:
+    model.eval(); out = np.zeros((len(reh_ids), 18), np.float32)
+    with torch.no_grad():
+        for c, x, a, y, valid in batches(reh_ids, np.zeros(len(reh_ids), np.int64), CFG["gbs"], False):
+            xb = torch.tensor(x).to(dev); ab = torch.tensor(a).to(dev)
+            xs.mark_sharding(xb, mesh, ("fsdp", None)); xs.mark_sharding(ab, mesh, ("fsdp", None))
+            out[c] = model(input_ids=xb, attention_mask=ab).logits.float().cpu().numpy()[valid]
+    np.savez("/kaggle/working/rehearsal_logits_final.npz", ids=reh.id.astype(str).values.astype("U"), logits=out, labels=np.array(LABELS))
+    log("saved rehearsal logits")
 if ba > best: save("best")
 save("final")
 log("done best", max(best, ba))

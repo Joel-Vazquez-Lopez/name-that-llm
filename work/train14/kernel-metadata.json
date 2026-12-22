@@ -10,7 +10,8 @@
  "enable_internet": true,
  "machine_shape": "TpuV5E8",
  "dataset_sources": [
-  "crtproduction/name-that-llm-open-pool"
+  "crtproduction/name-that-llm-open-pool",
+  "joelvazquezlop/ntl-rehearsal"
  ],
  "competition_sources": [
   "name-that-llm"

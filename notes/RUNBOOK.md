@@ -22,6 +22,13 @@ Quota per week: 30h GPU, 20h TPU (only 1 TPU session at a time).
 - TF-IDF char 2-5 trained on the pool only: 0.441 balanced accuracy on official train (train-only CV ~0.35). The pool transfers.
 - Public pipeline: LB 0.757 (~450 teams tied). On 2026-12-21: bronze ~0.754, silver ~0.756, gold ~0.796, #1 0.844.
 
+## Rehearsal findings (2026-12-22)
+- Full public pipeline on 4000 rows took 426 min (7.1 h): base ensemble cell 266 min, GLM stage 89 min, rest ~67 min -> ~1.9 h slack under 9 h. Our 14B reader (~30-40 min) fits without dropping Kimi.
+- Pipeline accuracy: official-train rows 0.98 (in-sample, components trained on them), pool rows 0.755 (matches LB 0.756/0.757) -> held-out pool rows are a usable proxy for the LB.
+- notes/rehearsal_unseen.csv marks rehearsal rows NOT in v1's training sample (649 pool rows). Pipeline there: 0.740 balanced acc. This is the bar for blend tests.
+- Public baseline submission scored 0.756 public LB.
+- Rehearsal v2 (running) saves all /kaggle/temp npz (base/refined/final logits) to /kaggle/working/keep for offline blend tuning.
+
 ## Next steps
 1. Training log: `kaggle kernels output joelvazquezlop/ntl-train-q14-pool -p runs/train14`, grep EVAL.
    If good (expect ~0.6+), upload adapter_best/ as a private dataset.

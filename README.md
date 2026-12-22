@@ -21,5 +21,6 @@ Work for the Kaggle competition [Name That LLM](https://www.kaggle.com/competiti
 |---|---|
 | Earlier own work (V3.8, Qwen3-4B LoRA ensemble) | 0.565 public LB |
 | TF-IDF trained on external pool only → official train | 0.441 balanced acc |
-| Public pipeline baseline (not ours) | ~0.757 public LB |
+| Public pipeline baseline (not ours) | 0.756 public LB; 0.740 on held-out pool rows (own rehearsal) |
+| Public pipeline runtime on 4,000 rows (own rehearsal) | 7.1 h of 9 h |
 | Own Qwen3-14B reader on holdout | pending |
