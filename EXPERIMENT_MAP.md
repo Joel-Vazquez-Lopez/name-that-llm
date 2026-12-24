@@ -176,3 +176,8 @@ Work on the competition stopped here. Final state:
   submitted. The three-way blend test with V3.8 (`work/joel-reh/`) was dropped; it needed GPU quota after the
   reset and the two-model tests had already shown no gain from a weaker reader.
 - Left to Joel on the Kaggle site before 14 Jan 2027: choose the two final submissions.
+
+Archived before deleting the local copy (24 Dec 2026): `runs/traingpu*/` (logs, holdout and rehearsal logits,
+adapter configs; the 333 MB adapter weights stay in the Kaggle kernel outputs), `mine/` (local copies of Joel's
+notebooks) and `lb/` (public leaderboard snapshot). Not archived: competition data (not redistributable), others'
+public datasets (`ext/`) and public pipeline copies (`public/`, `runs/v766` etc.), all re-downloadable from Kaggle.

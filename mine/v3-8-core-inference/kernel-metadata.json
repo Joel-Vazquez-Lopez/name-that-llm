@@ -1,0 +1,33 @@
+{
+  "id": "joelvazquezlop/v3-8-core-inference",
+  "id_no": 149427694,
+  "title": "V3.8 CORE INFERENCE",
+  "code_file": "v3-8-core-inference.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "joelvazquezlop/name-that-llm-v37-gpu-research",
+    "joelvazquezlop/name-that-llm-v37q-final-training",
+    "joelvazquezlop/shared-data-infrastructure",
+    "joelvazquezlop/v3-8-c1t",
+    "joelvazquezlop/v3-8-c1t-fold1",
+    "joelvazquezlop/v3-8-c1t-fold2",
+    "joelvazquezlop/v3-8-b6-final-ensemble-selection"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/4b-base/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}
