@@ -167,8 +167,12 @@ component is scored on the same development fold, and the protected holdout is n
 - The public 0.75+ line came from much larger community readers (14–27B) and shared assets. The remaining
   measured opportunity is the sibling confusions, which is what the running reader targets.
 
-## Next (as of 24 Dec)
+## Closed (24 Dec 2026)
 
-1. Done 24 Dec: the 8B v2 reader reaches 0.559 alone but adds nothing to the pipeline (above).
-2. When the GPU quota resets: run `ntl-joel-v38-rehearsal`, then a three-way blend test (pipeline + Joel V3.8 + 8B).
-3. Only if a blend helps on unseen rows: build the submission notebook and ask before submitting.
+Work on the competition stopped here. Final state:
+
+- **Best own submission: V3.8 CORE INFERENCE, public LB 0.565.**
+- The 8B reader trained this week (0.559 holdout alone) gave no gain on unseen rows in any blend, so it was not
+  submitted. The three-way blend test with V3.8 (`work/joel-reh/`) was dropped; it needed GPU quota after the
+  reset and the two-model tests had already shown no gain from a weaker reader.
+- Left to Joel on the Kaggle site before 14 Jan 2027: choose the two final submissions.
