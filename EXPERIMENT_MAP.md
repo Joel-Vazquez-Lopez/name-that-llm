@@ -152,6 +152,8 @@ component is scored on the same development fold, and the protected holdout is n
 | `extra_data_test_v2.py`: two extra public datasets added to the pool | +0.007 to +0.021 over 3 seeds |
 | `blend_eval.py`: 8B reader (0.336 version) blended into the pipeline, 649 unseen rows | −0.002 at best; worse at every weight |
 | Error analysis of the pipeline on the same rows | 70% of errors within a family; weakest: Kimi 0.19, GLM-5.3-flash 0.29, GLM-5.3 0.44, GPT-5.6 0.60–0.67 |
+| `blend_eval.py`: 8B v2 reader (0.559) blended into the pipeline | best −0.001 (95% CI −0.008 to +0.005): no gain |
+| Within-family use of the 8B v2 reader (strength cross-fitted on halves, 50 splits) | GPT −0.001, GLM −0.003, all families −0.004: no gain; within-family it is weaker than the pipeline except GLM (0.51 vs 0.49) |
 | `sibling_spec.py`: TF-IDF family specialists | weaker than the pipeline in every family (GPT-5.6 0.48 vs 0.72, Claude 0.64 vs 0.85, Gemini 0.56 vs 0.82, GLM 0.47 vs 0.49) |
 
 ## What the record shows
@@ -167,6 +169,6 @@ component is scored on the same development fold, and the protected holdout is n
 
 ## Next (as of 24 Dec)
 
-1. When `ntl-train-q8-gpu-v2` finishes: blend test on the 649 unseen rehearsal rows (free, local).
+1. Done 24 Dec: the 8B v2 reader reaches 0.559 alone but adds nothing to the pipeline (above).
 2. When the GPU quota resets: run `ntl-joel-v38-rehearsal`, then a three-way blend test (pipeline + Joel V3.8 + 8B).
 3. Only if a blend helps on unseen rows: build the submission notebook and ask before submitting.
