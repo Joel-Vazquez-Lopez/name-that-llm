@@ -1,0 +1,39 @@
+[{"stream_name":"stderr","time":11.000122767,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.000181502,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.000187218,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.000190302,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.860554652,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.860592239,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.860596057,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.860598846,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":27.639968223,"data":"Verified original corpus: 204253 external; 2159 development\n"}
+,{"stream_name":"stdout","time":27.640010997,"data":"No protected data loaded.\n"}
+,{"stream_name":"stdout","time":39.921674161,"data":"open_pool {'source': 'open_pool', 'matched_rows': 167822, 'risk_rows': 24749, 'strict_evidence_rows': 107435, 'id_evidence_rows': 167822}\n"}
+,{"stream_name":"stdout","time":43.617697055,"data":"b2m {'source': 'b2m', 'matched_rows': 56835, 'risk_rows': 1800, 'strict_evidence_rows': 0, 'id_evidence_rows': 56835}\n"}
+,{"stream_name":"stdout","time":50.908538927,"data":"ntl130k {'source': 'ntl130k', 'matched_rows': 130201, 'risk_rows': 652, 'strict_evidence_rows': 97011, 'id_evidence_rows': 126385}\n"}
+,{"stream_name":"stdout","time":53.041536053,"data":"extended {'source': 'extended', 'matched_rows': 15215, 'risk_rows': 2148, 'strict_evidence_rows': 15215, 'id_evidence_rows': 15215}\n"}
+,{"stream_name":"stdout","time":54.204375565,"data":"extra_api {'source': 'extra_api', 'matched_rows': 4990, 'risk_rows': 0, 'strict_evidence_rows': 4990, 'id_evidence_rows': 4990}\n"}
+,{"stream_name":"stdout","time":55.923757557,"data":"Ambiguous exact prompt assignments: 21118 known flagged matches: 29321\n"}
+,{"stream_name":"stdout","time":55.92379406,"data":"STRICT PANELS: 16005 ROWS: 99198\n"}
+,{"stream_name":"stdout","time":55.923804152,"data":"STORED GROUPS (weak evidence): 27538 ROWS: 178306\n"}
+,{"stream_name":"stdout","time":56.598573526,"data":"MATCHED PROMPT COVERAGE BY CLASS:\n"}
+,{"stream_name":"stdout","time":56.624840104,"data":"MATCHED PROMPT COVERAGE BY TARGET PAIR:\n"}
+,{"stream_name":"stdout","time":56.832325915,"data":"One-per-label panel index: 94686 rows\n"}
+,{"stream_name":"stdout","time":57.421965709,"data":"C1T verified fold 0 BA 0.5602207977207977 rows 719 /kaggle/input/notebooks/joelvazquezlop/v3-8-c1t/v38c1_spmd/fold_0/20261128T162108Z/fold_predictions.csv\n"}
+,{"stream_name":"stdout","time":57.422002402,"data":"C1T available folds: [0] missing: [1, 2]\n"}
+,{"stream_name":"stdout","time":57.71352457,"data":"v37q_oof.parquet : []\n"}
+,{"stream_name":"stdout","time":58.009934364,"data":"v37_oof_progress.npz : []\n"}
+,{"stream_name":"stdout","time":58.270855242,"data":"v37q_policy.json : []\n"}
+,{"stream_name":"stdout","time":58.393595346,"data":"v31_oof_selector.npz : []\n"}
+,{"stream_name":"stdout","time":58.393634807,"data":"Combined available C1T BA: 0.5602207977207977 full OOF: False\n"}
+,{"stream_name":"stdout","time":58.393641237,"data":"No uniquely verified V3.7 OOF export attached for blending. If research archive exists, recover it using shared infrastructure OOF export; otherwise do not claim V3.7 alignment.\n"}
+,{"stream_name":"stdout","time":58.393670583,"data":"B3 AUDIT COMPLETE: /kaggle/working/v38b3_panel_audit\n"}
+,{"stream_name":"stderr","time":62.401128929,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":62.401169438,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":62.604974316,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":62.60500618,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":63.664844584,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":63.768483971,"data":"[NbConvertApp] Writing 39686 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":67.185381674,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":67.928825028,"data":"[NbConvertApp] Writing 372931 bytes to __results__.html\n"}
+]

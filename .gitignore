@@ -17,3 +17,8 @@ __pycache__/
 *.npy
 *.parquet
 *.safetensors
+# verbatim copies of public pipelines in the Kaggle mirror (credited in EXPERIMENT_MAP.md, not copied)
+history/notebooks/ntl-v4-base/
+history/notebooks/ntl-rehearsal-run/
+history/notebooks/ntl-v766/
+work/v766/

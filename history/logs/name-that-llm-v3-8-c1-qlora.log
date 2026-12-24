@@ -1,0 +1,92 @@
+[{"stream_name":"stderr","time":8.361955956,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.362044818,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.362052821,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.362057813,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.061816563,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.061900702,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.061908642,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.061913004,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.51511623,"data":"torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":16.51519198,"data":"transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":16.515199262,"data":"accelerate 1.15.0\n"}
+,{"stream_name":"stdout","time":16.515203956,"data":"numpy 2.1.3\n"}
+,{"stream_name":"stdout","time":16.515207948,"data":"pandas 2.3.3\n"}
+,{"stream_name":"stdout","time":16.515212572,"data":"scikit-learn 1.6.1\n"}
+,{"stream_name":"stdout","time":16.515217285,"data":"joblib 1.6.0\n"}
+,{"stream_name":"stdout","time":16.51522087,"data":"pyarrow 23.0.1\n"}
+,{"stream_name":"stdout","time":16.51522517,"data":"Python: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":16.51522953,"data":"CUDA: 13.0\n"}
+,{"stream_name":"stdout","time":16.551381257,"data":"GPU 0: Tesla T4, 14.56 GB\n"}
+,{"stream_name":"stdout","time":16.551416373,"data":"GPU 1: Tesla T4, 14.56 GB\n"}
+,{"stream_name":"stdout","time":16.551422869,"data":"Dependencies verified.\n"}
+,{"stream_name":"stdout","time":22.865885605,"data":"Fold: 0 Train: 205693 Eval: 719 Pilot: False\n"}
+,{"stream_name":"stdout","time":22.8659477,"data":"                        train  eval\n"}
+,{"stream_name":"stdout","time":22.865954502,"data":"label                              \n"}
+,{"stream_name":"stdout","time":22.865959476,"data":"claude-fable-5          11218    39\n"}
+,{"stream_name":"stdout","time":22.865964222,"data":"claude-opus-4-6          8372    40\n"}
+,{"stream_name":"stdout","time":22.86596869,"data":"claude-opus-4-8          9397    40\n"}
+,{"stream_name":"stdout","time":22.865973103,"data":"claude-opus-5            6538    40\n"}
+,{"stream_name":"stdout","time":22.865977289,"data":"claude-sonnet-5          9782    40\n"}
+,{"stream_name":"stdout","time":22.865981636,"data":"gemini-3.1-pro-preview   8889    40\n"}
+,{"stream_name":"stdout","time":22.865986146,"data":"gemini-3.6-flash        17381    40\n"}
+,{"stream_name":"stdout","time":22.865990016,"data":"gemini-3.7-flash         7858    40\n"}
+,{"stream_name":"stdout","time":22.865993991,"data":"gemini-3.8-flash        22235    40\n"}
+,{"stream_name":"stdout","time":22.865997787,"data":"glm-5.3                 13275    40\n"}
+,{"stream_name":"stdout","time":22.866001581,"data":"glm-5.3-flash           14595    40\n"}
+,{"stream_name":"stdout","time":22.866005522000002,"data":"gpt-5.5                 11695    40\n"}
+,{"stream_name":"stdout","time":22.866009454,"data":"gpt-5.6-luna            15765    40\n"}
+,{"stream_name":"stdout","time":22.86602694,"data":"gpt-5.6-sol             11948    40\n"}
+,{"stream_name":"stdout","time":22.866058916,"data":"gpt-5.6-terra           12651    40\n"}
+,{"stream_name":"stdout","time":22.86606432,"data":"gpt-6-astra              9395    40\n"}
+,{"stream_name":"stdout","time":22.866069084,"data":"kimi-k3                  9189    40\n"}
+,{"stream_name":"stdout","time":22.866073706999998,"data":"qwen3.8-max              5510    40\n"}
+,{"stream_name":"stdout","time":22.866077824,"data":"Backbone: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1\n"}
+,{"stream_name":"stdout","time":100.347680549,"data":"Data preflight passed. No protected evaluation.\n"}
+,{"stream_name":"stdout","time":120.599748395,"data":"Loading verified Qwen backbone...\n"}
+,{"stream_name":"stderr","time":120.604037567,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":120.604072564,"data":"\n"}
+,{"stream_name":"stderr","time":120.604079451,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":122.966454309,"data":"[transformers] \u001b[1mQwen3ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1\n"}
+,{"stream_name":"stderr","time":122.966500861,"data":"Key          | Status  | \n"}
+,{"stream_name":"stderr","time":122.966507779,"data":"-------------+---------+-\n"}
+,{"stream_name":"stderr","time":122.966513146,"data":"score.weight | MISSING | \n"}
+,{"stream_name":"stderr","time":122.966518466,"data":"\n"}
+,{"stream_name":"stderr","time":122.966523816,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":122.966529072,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":122.966535212,"data":"\n"}
+,{"stream_name":"stderr","time":122.966540301,"data":"[transformers] \u001b[1mQwen3ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1\n"}
+,{"stream_name":"stderr","time":122.966546248,"data":"Key          | Status  | \n"}
+,{"stream_name":"stderr","time":122.966551389,"data":"-------------+---------+-\n"}
+,{"stream_name":"stderr","time":122.966556399,"data":"score.weight | MISSING | \n"}
+,{"stream_name":"stderr","time":122.966561392,"data":"\n"}
+,{"stream_name":"stderr","time":122.966566334,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":122.966571538,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":123.084705661,"data":"LoRA modules: 144\n"}
+,{"stream_name":"stdout","time":123.084743225,"data":"Trainable parameters: 11842560\n"}
+,{"stream_name":"stdout","time":123.084756428,"data":"Model initialisation PASSED.\n"}
+,{"stream_name":"stdout","time":173.756969393,"data":"Window 1: 32 examples, 50.63s\n"}
+,{"stream_name":"stdout","time":221.183760835,"data":"Window 2: 32 examples, 47.43s\n"}
+,{"stream_name":"stdout","time":272.927479838,"data":"Window 3: 32 examples, 51.74s\n"}
+,{"stream_name":"stdout","time":272.959448718,"data":"{\n"}
+,{"stream_name":"stdout","time":272.959474072,"data":"  \"status\": \"passed\",\n"}
+,{"stream_name":"stdout","time":272.959480065,"data":"  \"micro_batch\": 2,\n"}
+,{"stream_name":"stdout","time":272.959685752,"data":"  \"grad_accum\": 16,\n"}
+,{"stream_name":"stdout","time":272.95969831,"data":"  \"examples_per_second\": 0.6453970053723017,\n"}
+,{"stream_name":"stdout","time":272.959704235,"data":"  \"projected_training_hours\": 88.52991874588045,\n"}
+,{"stream_name":"stdout","time":272.95972001,"data":"  \"peak_vram_gb\": 7.851285934448242,\n"}
+,{"stream_name":"stdout","time":272.959724436,"data":"  \"available_gpus\": 2,\n"}
+,{"stream_name":"stdout","time":272.959728595,"data":"  \"successful_updates\": 3\n"}
+,{"stream_name":"stdout","time":272.959732874,"data":"}\n"}
+,{"stream_name":"stdout","time":272.959736972,"data":"Conservative projected hours: 101.81\n"}
+,{"stream_name":"stdout","time":272.959740591,"data":"Benchmark finished.\n"}
+,{"stream_name":"stdout","time":272.95974482,"data":"Training enabled: False\n"}
+,{"stream_name":"stdout","time":272.991675419,"data":"GPU training disabled; CPU audit only.\n"}
+,{"stream_name":"stderr","time":279.028959033,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":279.028994997,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":279.17407183,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":279.174105305,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":280.019286094,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":280.102013631,"data":"[NbConvertApp] Writing 46602 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":282.961026892,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":283.643346896,"data":"[NbConvertApp] Writing 391499 bytes to __results__.html\n"}
+]

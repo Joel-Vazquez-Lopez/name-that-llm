@@ -9,6 +9,8 @@ Work for the Kaggle competition [Name That LLM](https://www.kaggle.com/competiti
 2. **Our contribution:** an own Qwen3 LoRA classifier ("reader") trained on 457k cleaned external passages (Open Pool v23, prompts near the official train set removed), evaluated on the official 2,699-row train set as a clean holdout, then added to the pipeline's ensemble.
 
 ## Layout
+- `EXPERIMENT_MAP.md` — **full map of every Kaggle notebook and local analysis**, with scores and a dependency diagram.
+- `history/` — mirror of all Kaggle notebooks (code + run logs).
 - `scripts/tfidf_check.py` — pool-to-train transfer check (char TF-IDF): 0.441 balanced accuracy on the untouched official train set.
 - `work/train14/train.py` — TPU v5e-8 LoRA training (torch_xla SPMD/FSDPv2), holdout evaluation, adapter export.
 - `work/ours/ours_reader.py` — offline inference for our reader on 2×T4 (NF4) inside the submission notebook.
@@ -23,4 +25,6 @@ Work for the Kaggle competition [Name That LLM](https://www.kaggle.com/competiti
 | TF-IDF trained on external pool only → official train | 0.441 balanced acc |
 | Public pipeline baseline (not ours) | 0.756 public LB; 0.740 on held-out pool rows (own rehearsal) |
 | Public pipeline runtime on 4,000 rows (own rehearsal) | 7.1 h of 9 h |
-| Own Qwen3-14B reader on holdout | pending |
+| Own Qwen3-8B reader (QLoRA, 322 steps) on official-train holdout | 0.336 |
+| Same reader blended into the public pipeline (649 unseen rehearsal rows) | −0.002 (no gain) |
+| Own Qwen3-8B reader, full run with hard-class weighting | running |

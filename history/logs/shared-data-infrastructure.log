@@ -1,0 +1,69 @@
+[{"stream_name":"stderr","time":10.070598179,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.07065934,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.070664741,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.070668011,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.947949978,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.947988319,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.947994201,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.947998139,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.39684103,"data":"Official: 2699 classes: 18 development: 2159 protected holdout: 540\n"}
+,{"stream_name":"stdout","time":16.396901018,"data":"Fold sizes: [(1440, 719), (1439, 720), (1439, 720)]\n"}
+,{"stream_name":"stdout","time":16.396908765,"data":"Model family members: {'Claude': ['claude-fable-5', 'claude-opus-4-6', 'claude-opus-4-8', 'claude-opus-5', 'claude-sonnet-5'], 'Gemini': ['gemini-3.1-pro-preview', 'gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash'], 'GPT': ['gpt-5.5', 'gpt-5.6-luna', 'gpt-5.6-sol', 'gpt-5.6-terra', 'gpt-6-astra'], 'GLM': ['glm-5.3', 'glm-5.3-flash'], 'Kimi': ['kimi-k3'], 'Qwen': ['qwen3.8-max']}\n"}
+,{"stream_name":"stdout","time":18.198329611,"data":"Original split and V3.1 alignment VERIFIED\n"}
+,{"stream_name":"stdout","time":23.176323946,"data":"Read: ntl_open_pool.parquet raw: 238750 kept: 149000\n"}
+,{"stream_name":"stdout","time":26.165799884,"data":"Read: ntl_merged_external.parquet raw: 130863 kept: 129643\n"}
+,{"stream_name":"stdout","time":26.980647752,"data":"Read: passages.csv raw: 15226 kept: 15226\n"}
+,{"stream_name":"stdout","time":59.554297372,"data":"\n"}
+,{"stream_name":"stdout","time":59.554341291,"data":"=== AUDITED TRAINING CORPUS ===\n"}
+,{"stream_name":"stdout","time":59.554349691,"data":"Eligible unique external responses: 210180\n"}
+,{"stream_name":"stdout","time":59.554355525,"data":"Quality flags removed: 92770 duplicates: 138619 conflicting texts: 0 exact official overlaps: 0\n"}
+,{"stream_name":"stdout","time":59.554361563,"data":"Labels: 18 sources: 4\n"}
+,{"stream_name":"stdout","time":59.554367455,"data":"Per label:\n"}
+,{"stream_name":"stdout","time":59.554372181,"data":" model\n"}
+,{"stream_name":"stdout","time":59.55437656,"data":"claude-fable-5            11138\n"}
+,{"stream_name":"stdout","time":59.554381544,"data":"claude-opus-4-6            9780\n"}
+,{"stream_name":"stdout","time":59.554386892,"data":"claude-opus-4-8           10808\n"}
+,{"stream_name":"stdout","time":59.554392134,"data":"claude-opus-5              7922\n"}
+,{"stream_name":"stdout","time":59.554397523,"data":"claude-sonnet-5           11186\n"}
+,{"stream_name":"stdout","time":59.554402245,"data":"gemini-3.1-pro-preview     8809\n"}
+,{"stream_name":"stdout","time":59.554407143,"data":"gemini-3.6-flash          17301\n"}
+,{"stream_name":"stdout","time":59.55441156,"data":"gemini-3.7-flash           7778\n"}
+,{"stream_name":"stdout","time":59.554416991,"data":"gemini-3.8-flash          22155\n"}
+,{"stream_name":"stdout","time":59.554421497,"data":"glm-5.3                   13195\n"}
+,{"stream_name":"stdout","time":59.554426075,"data":"glm-5.3-flash             14515\n"}
+,{"stream_name":"stdout","time":59.554446397,"data":"gpt-5.5                   11615\n"}
+,{"stream_name":"stdout","time":59.55445146,"data":"gpt-5.6-luna              15685\n"}
+,{"stream_name":"stdout","time":59.554455546,"data":"gpt-5.6-sol               11868\n"}
+,{"stream_name":"stdout","time":59.554459576,"data":"gpt-5.6-terra             12571\n"}
+,{"stream_name":"stdout","time":59.554463457,"data":"gpt-6-astra                9315\n"}
+,{"stream_name":"stdout","time":59.554467736,"data":"kimi-k3                    9109\n"}
+,{"stream_name":"stdout","time":59.554471846,"data":"qwen3.8-max                5430\n"}
+,{"stream_name":"stdout","time":59.554475893,"data":"Per source:\n"}
+,{"stream_name":"stdout","time":59.554479863,"data":" source_file\n"}
+,{"stream_name":"stdout","time":59.554484309,"data":"datasets/crtproduction/name-that-llm-open-pool/ntl_open_pool.parquet       112592\n"}
+,{"stream_name":"stdout","time":59.554569411,"data":"datasets/mrralphie/ntl-pool-b2m/pool_b2m_public.parquet                     55035\n"}
+,{"stream_name":"stdout","time":59.554576948,"data":"datasets/nuridudak/ntl-130k-clean-passages/ntl_merged_external.parquet      35542\n"}
+,{"stream_name":"stdout","time":59.554581745,"data":"datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/passages.csv      7011\n"}
+,{"stream_name":"stdout","time":59.554586072,"data":"Source audit:\n"}
+,{"stream_name":"stdout","time":59.554590428,"data":"                                                                    file   read  removed  accepted\n"}
+,{"stream_name":"stdout","time":59.554595521,"data":"                datasets/mrralphie/ntl-pool-b2m/pool_b2m_public.parquet  56853     1800     55053\n"}
+,{"stream_name":"stdout","time":59.554599774,"data":"   datasets/crtproduction/name-that-llm-open-pool/ntl_open_pool.parquet 238750    89750    149000\n"}
+,{"stream_name":"stdout","time":59.554604371,"data":" datasets/nuridudak/ntl-130k-clean-passages/ntl_merged_external.parquet 130863     1220    129643\n"}
+,{"stream_name":"stdout","time":59.554608753,"data":"datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/passages.csv  15226        0     15226\n"}
+,{"stream_name":"stdout","time":59.554613559,"data":"IMPORTANT: Shared/near-identical prompts remain a possible contamination channel.\n"}
+,{"stream_name":"stdout","time":60.839811951,"data":"Missing original rows: 0\n"}
+,{"stream_name":"stdout","time":62.064339651,"data":"Full corpus SHA: 390ca6d1ee94540359925877963e8f663264ce00f3191bfe72d00b7d0412565c\n"}
+,{"stream_name":"stdout","time":62.064393828,"data":"EXACT ORIGINAL CORPUS VERIFIED\n"}
+,{"stream_name":"stdout","time":80.738740948,"data":"Saved verified training/development corpus: (206412, 11)\n"}
+,{"stream_name":"stdout","time":80.738805844,"data":"Fold counts: {0: 719, 1: 720, 2: 720}\n"}
+,{"stream_name":"stdout","time":80.738813671,"data":"Output: /kaggle/working/v38_shared\n"}
+,{"stream_name":"stdout","time":80.998051646,"data":"No research OOF archive attached. Corpus ready; OOF recovery optional.\n"}
+,{"stream_name":"stderr","time":85.338758488,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":85.338811064,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":85.537879404,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":85.537926492,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":86.590870888,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":86.689932615,"data":"[NbConvertApp] Writing 35368 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":90.218020967,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":91.034292911,"data":"[NbConvertApp] Writing 423715 bytes to __results__.html\n"}
+]

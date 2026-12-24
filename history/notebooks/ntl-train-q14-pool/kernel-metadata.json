@@ -1,0 +1,26 @@
+{
+  "id": "joelvazquezlop/ntl-train-q14-pool",
+  "id_no": 153928683,
+  "title": "ntl train q14 pool",
+  "code_file": "ntl-train-q14-pool.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": true,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "crtproduction/name-that-llm-open-pool",
+    "joelvazquezlop/ntl-rehearsal"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/14b-base/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python-tpuvm@sha256:271436187e16d0c8fa051669469fdb1bd3aac010303dc452a605d73eba27b42f",
+  "machine_shape": "TpuV5E8"
+}

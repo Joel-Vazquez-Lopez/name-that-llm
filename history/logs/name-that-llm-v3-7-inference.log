@@ -1,0 +1,30 @@
+[{"stream_name":"stderr","time":7.413655895,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.41372364,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.413730255,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.413733917,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.021482508,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.021540635,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.021547153,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.021551631,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.250099004,"data":"Official: 2699 classes: 18 development: 2159 protected holdout: 540\n"}
+,{"stream_name":"stdout","time":13.250162188000001,"data":"Fold sizes: [(1440, 719), (1439, 720), (1439, 720)]\n"}
+,{"stream_name":"stdout","time":13.250169398,"data":"Model family members: {'Claude': ['claude-fable-5', 'claude-opus-4-6', 'claude-opus-4-8', 'claude-opus-5', 'claude-sonnet-5'], 'Gemini': ['gemini-3.1-pro-preview', 'gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash'], 'GPT': ['gpt-5.5', 'gpt-5.6-luna', 'gpt-5.6-sol', 'gpt-5.6-terra', 'gpt-6-astra'], 'GLM': ['glm-5.3', 'glm-5.3-flash'], 'Kimi': ['kimi-k3'], 'Qwen': ['qwen3.8-max']}\n"}
+,{"stream_name":"stdout","time":35.325734595,"data":"GPU: Tesla T4 mode: INFERENCE\n"}
+,{"stream_name":"stdout","time":35.409419283,"data":"Main classifier and family specialists ready for 3 prompt-grouped folds.\n"}
+,{"stream_name":"stdout","time":98.303087727,"data":"Encoder: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1 sha: 9e2d25e63a24c26d\n"}
+,{"stream_name":"stderr","time":98.326389051,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":98.326417609,"data":"\n"}
+,{"stream_name":"stderr","time":98.326423362,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":109.280022499,"data":"Qwen causal GPU and lexical smoke tests passed.\n"}
+,{"stream_name":"stdout","time":120.045539054,"data":"predict encoded 3 / 3 elapsed min 0.11\n"}
+,{"stream_name":"stdout","time":120.791112419,"data":"SUBMISSION: 3 rows\n"}
+,{"stream_name":"stdout","time":120.792100843,"data":"FINISHED INFERENCE\n"}
+,{"stream_name":"stderr","time":126.172547989,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":126.172617206,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":126.314848004,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":126.31488681,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":127.087263667,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":127.171059396,"data":"[NbConvertApp] Writing 99208 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":129.797981184,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":130.632119405,"data":"[NbConvertApp] Writing 669536 bytes to __results__.html\n"}
+]

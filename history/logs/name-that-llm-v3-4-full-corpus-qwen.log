@@ -1,0 +1,80 @@
+[{"stream_name":"stderr","time":10.641038144,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.641091190000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.641097712,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.641101897,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.337949622,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.33799959,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.338005118,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.338009282,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.538734596,"data":"OOF file: /kaggle/input/datasets/joelvazquezlop/ntl-v31-oof-selector/v31_oof_selector.npz\n"}
+,{"stream_name":"stdout","time":13.538777921,"data":"Predictions: (2159, 18)\n"}
+,{"stream_name":"stdout","time":13.538783129,"data":"Prompt groups: 120\n"}
+,{"stream_name":"stdout","time":13.53878685,"data":"\n"}
+,{"stream_name":"stdout","time":13.538790382,"data":"OOF VERIFIED — READY!\n"}
+,{"stream_name":"stdout","time":13.73626031,"data":"Missing libraries: ['bitsandbytes']\n"}
+,{"stream_name":"stderr","time":46.677062824,"data":"WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":46.881398013,"data":"WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":46.881449062,"data":"\n"}
+,{"stream_name":"stderr","time":46.881455606,"data":"WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":79.187558676,"data":"WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":79.392170132,"data":"WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":79.392220493,"data":"\n"}
+,{"stream_name":"stderr","time":79.392227283,"data":"WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":112.19894006,"data":"WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":112.403758562,"data":"WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":112.403809389,"data":"\n"}
+,{"stream_name":"stderr","time":112.403815112,"data":"WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":146.209199114,"data":"WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":146.414055789,"data":"WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":146.414083537,"data":"\n"}
+,{"stream_name":"stderr","time":146.414088624,"data":"WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":182.219746429,"data":"WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":182.42494528,"data":"WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":182.424996415,"data":"\n"}
+,{"stream_name":"stderr","time":182.425004129,"data":"WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/bitsandbytes/\n"}
+,{"stream_name":"stderr","time":214.242471956,"data":"ERROR: Could not find a version that satisfies the requirement bitsandbytes (from versions: none)\n"}
+,{"stream_name":"stderr","time":214.242695076,"data":"ERROR: No matching distribution found for bitsandbytes\n"}
+,{"stream_name":"stderr","time":214.33488943,"data":"ERROR: Could not find a version that satisfies the requirement bitsandbytes (from versions: none)\n"}
+,{"stream_name":"stderr","time":214.334923124,"data":"ERROR: No matching distribution found for bitsandbytes\n"}
+,{"stream_name":"stderr","time":214.334929778,"data":"\n"}
+,{"stream_name":"stderr","time":214.334934318,"data":"ERROR: Could not find a version that satisfies the requirement bitsandbytes (from versions: none)\n"}
+,{"stream_name":"stderr","time":214.334949424,"data":"ERROR: No matching distribution found for bitsandbytes\n"}
+,{"stream_name":"stderr","time":214.563398536,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":214.564074672,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":214.564098191,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":214.564103287,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":214.564108344,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":214.564113203,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":214.564117537,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":214.564121257,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":214.564125617,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":214.564129582,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":214.564133582,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":214.564137487,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":214.564141545,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":214.564145749,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":214.564150087,"data":"/tmp/ipykernel_23/3589745923.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":214.564154014,"data":"     10     # install libraries by their package names (scikit-learn rather than sklearn)\n"}
+,{"stream_name":"stderr","time":214.564158397,"data":"     11     packages = [\"scikit-learn\" if x == \"sklearn\" else x for x in missing]\n"}
+,{"stream_name":"stderr","time":214.564163064,"data":"---\u003e 12     subprocess.check_call([sys.executable, \"-m\", \"pip\", \"install\", \"-q\", *packages])\n"}
+,{"stream_name":"stderr","time":214.564168313,"data":"     13     print(\"Installed:\", packages, \"\\nRestart the kernel if a newly installed package fails to import.\")\n"}
+,{"stream_name":"stderr","time":214.564172382,"data":"     14     missing = [x for x in REQUIRED if importlib.util.find_spec(x) is None]\n"}
+,{"stream_name":"stderr","time":214.564176132,"data":"\n"}
+,{"stream_name":"stderr","time":214.564180098,"data":"/usr/lib/python3.13/subprocess.py in check_call(*popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":214.564311772,"data":"    418         if cmd is None:\n"}
+,{"stream_name":"stderr","time":214.564337142,"data":"    419             cmd = popenargs[0]\n"}
+,{"stream_name":"stderr","time":214.564351632,"data":"--\u003e 420         raise CalledProcessError(retcode, cmd)\n"}
+,{"stream_name":"stderr","time":214.56436694,"data":"    421     return 0\n"}
+,{"stream_name":"stderr","time":214.564382502,"data":"    422 \n"}
+,{"stream_name":"stderr","time":214.564411205,"data":"\n"}
+,{"stream_name":"stderr","time":214.564425739,"data":"CalledProcessError: Command '['/usr/bin/python3', '-m', 'pip', 'install', '-q', 'bitsandbytes']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":214.564439727,"data":"\n"}
+,{"stream_name":"stderr","time":216.945467463,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":216.945515457,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":217.129741066,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":217.129773692,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":217.956998908,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":218.039047835,"data":"[NbConvertApp] Writing 74802 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":220.578426111,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":221.29469992,"data":"[NbConvertApp] Writing 524055 bytes to __results__.html\n"}
+]

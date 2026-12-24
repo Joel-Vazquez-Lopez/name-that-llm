@@ -1,0 +1,25 @@
+{
+  "id": "joelvazquezlop/llm-addition",
+  "id_no": 146225242,
+  "title": "llm_addition",
+  "code_file": "llm-addition.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mrralphie/ntl-pool-b2m"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "keras/qwen/Keras/qwen2.5_7b_en/3"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

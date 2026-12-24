@@ -1,0 +1,37 @@
+[{"stream_name":"stderr","time":8.211870174,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.211961352,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.211969772,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.211974857,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.937741309,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.937792486,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.937813738,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.937818925,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.158325103,"data":"Official: 2699 rows, 18 models, 150 prompts\n"}
+,{"stream_name":"stdout","time":13.158403422,"data":"Development: 2159 rows; holdout: 540 rows\n"}
+,{"stream_name":"stdout","time":13.158409614,"data":"Prompt-disjoint CV folds: [(1440, 719), (1439, 720), (1439, 720)]\n"}
+,{"stream_name":"stdout","time":14.905333566,"data":"B2m quarantine excluded: 1800\n"}
+,{"stream_name":"stdout","time":14.905394609,"data":"B2m g37_rule values: {'': 54895, 'quarantine': 1800, 'verified': 158}\n"}
+,{"stream_name":"stdout","time":14.905401316,"data":"B2m unspecified model version: 56320\n"}
+,{"stream_name":"stdout","time":19.482766971,"data":"Conflicting normalized texts: 0\n"}
+,{"stream_name":"stdout","time":19.482835548,"data":"External exact overlaps removed against official text: 0\n"}
+,{"stream_name":"stdout","time":19.788224023,"data":"Final external rows: 36747\n"}
+,{"stream_name":"stdout","time":19.788267914,"data":"Per model: {'claude-fable-5': 2200, 'claude-opus-4-6': 2200, 'claude-opus-4-8': 2200, 'claude-opus-5': 1924, 'claude-sonnet-5': 2200, 'gemini-3.1-pro-preview': 1665, 'gemini-3.6-flash': 2200, 'gemini-3.7-flash': 158, 'gemini-3.8-flash': 2200, 'glm-5.3': 2200, 'glm-5.3-flash': 2200, 'gpt-5.5': 2200, 'gpt-5.6-luna': 2200, 'gpt-5.6-sol': 2200, 'gpt-5.6-terra': 2200, 'gpt-6-astra': 2200, 'kimi-k3': 2200, 'qwen3.8-max': 2200}\n"}
+,{"stream_name":"stdout","time":19.788276867,"data":"Per source: {'b2m::arx1': 8349, 'b2m::willrice': 5256, 'b2m::seyit': 3949, 'b2m::prvsiyan': 2859, 'b2m::lxd': 2749, 'b2m::arx2': 2463, 'b2m::alperen': 1699, 'b2m::maniceet': 1540, 'b2m::zbig': 1103, 'b2m::semenoff': 934, 'b2m::dedruck': 867, 'b2m::willrice_v5': 828, 'b2m::chosung': 698, 'b2m::hailey': 581, 'b2m::ziyuzhou': 539, 'b2m::lucasboesen': 531, 'b2m::dophuchung': 507, 'b2m::kaplinskiy': 440, 'b2m::abdullah': 435, 'b2m::keshav': 278, 'b2m::prvsiyan_v1': 142}\n"}
+,{"stream_name":"stdout","time":19.788288947,"data":"Warning: exact text decontamination does NOT establish prompt or near-duplicate independence.\n"}
+,{"stream_name":"stdout","time":19.812794044,"data":"V3.1 Stage-1 classifier defined; nothing fitted globally.\n"}
+,{"stream_name":"stdout","time":19.836617312,"data":"V3.1 Stage-1 classifier defined; nothing fitted globally.\n"}
+,{"stream_name":"stdout","time":1697.963575287,"data":"Train official 2699 external 36747 predicted 3\n"}
+,{"stream_name":"stdout","time":1697.963743681,"data":"Stage-1 submission written: /kaggle/working/submission.parquet rows: 3\n"}
+,{"stream_name":"stdout","time":1697.96375121,"data":"model\n"}
+,{"stream_name":"stdout","time":1697.963755045,"data":"gemini-3.6-flash          1\n"}
+,{"stream_name":"stdout","time":1697.963758879,"data":"gpt-5.6-sol               1\n"}
+,{"stream_name":"stdout","time":1697.963772062,"data":"gemini-3.1-pro-preview    1\n"}
+,{"stream_name":"stderr","time":1701.915238358,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1701.915371423,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1702.113512478,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1702.113551616,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1703.108197694,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1703.204670959,"data":"[NbConvertApp] Writing 27838 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1706.486559959,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1707.213899122,"data":"[NbConvertApp] Writing 377735 bytes to __results__.html\n"}
+]

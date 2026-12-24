@@ -27,7 +27,10 @@ Quota per week: 30h GPU, 20h TPU (only 1 TPU session at a time).
 - Pipeline accuracy: official-train rows 0.98 (in-sample, components trained on them), pool rows 0.755 (matches LB 0.756/0.757) -> held-out pool rows are a usable proxy for the LB.
 - notes/rehearsal_unseen.csv marks rehearsal rows NOT in v1's training sample (649 pool rows). Pipeline there: 0.740 balanced acc. This is the bar for blend tests.
 - Public baseline submission scored 0.756 public LB.
-- Rehearsal v2 (running) saves all /kaggle/temp npz (base/refined/final logits) to /kaggle/working/keep for offline blend tuning.
+- Rehearsal v2 finished 22 Dec: 461.7 min total (7.7 h; longest cells 312, 75, 63 min). Under the notebook's own
+  515-min GPU guard by ~53 min and under 9 h by ~78 min: room for our reader only if it stays well under ~40 min.
+  Kimi's fast unpacking raised an AssertionError and fell back to plain PyTorch unpacking (handled; Kimi applied).
+  Its npz files (final-logits.npz: ids, labels, (4000,18) logits) are in runs/ntl-rehearsal-v2/keep/ for blend_eval --pipe.
 
 ## Next steps
 1. Training log: `kaggle kernels output joelvazquezlop/ntl-train-q14-pool -p runs/train14`, grep EVAL.

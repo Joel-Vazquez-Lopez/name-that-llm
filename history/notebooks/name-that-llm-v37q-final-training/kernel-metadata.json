@@ -1,0 +1,33 @@
+{
+  "id": "joelvazquezlop/name-that-llm-v37q-final-training",
+  "id_no": 147339660,
+  "title": "name_that_llm_v37q_final_training",
+  "code_file": "name-that-llm-v37q-final-training.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "crtproduction/name-that-llm-open-pool",
+    "seyitkaangunes/ntl-extra-api-passages",
+    "mrralphie/ntl-pool-b2m",
+    "nuridudak/ntl-130k-clean-passages",
+    "prvsiyan/prvsiyans-extended-name-that-llm-dataset"
+  ],
+  "kernel_sources": [
+    "joelvazquezlop/name-that-llm-v37-gpu-research"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/4b-base/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

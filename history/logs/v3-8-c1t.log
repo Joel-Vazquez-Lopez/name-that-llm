@@ -1,0 +1,811 @@
+[{"stream_name":"stderr","time":11.467227408,"data":"[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n"}
+,{"stream_name":"stdout","time":12.351052437,"data":"torch 2.8.0+cpu\n"}
+,{"stream_name":"stdout","time":12.354427835,"data":"transformers 5.12.1\n"}
+,{"stream_name":"stdout","time":12.357227213,"data":"accelerate 1.16.0\n"}
+,{"stream_name":"stdout","time":12.359766992,"data":"numpy 2.5.5\n"}
+,{"stream_name":"stdout","time":12.36272808,"data":"pandas 3.1.1\n"}
+,{"stream_name":"stdout","time":12.365111128,"data":"pyarrow 26.0.1\n"}
+,{"stream_name":"stdout","time":12.367753717,"data":"scikit-learn 1.9.1\n"}
+,{"stream_name":"stdout","time":12.370436335,"data":"torch_xla 2.8.0\n"}
+,{"stream_name":"stdout","time":12.370444425,"data":"CPU dependencies found. TPU runtime will be checked only in the training cells.\n"}
+,{"stream_name":"stdout","time":22.692527066,"data":"Fold: 0 Train: 205693 Eval: 719 Pilot: False\n"}
+,{"stream_name":"stdout","time":22.692555046,"data":"                        train  eval\n"}
+,{"stream_name":"stdout","time":22.692559986,"data":"label                              \n"}
+,{"stream_name":"stdout","time":22.692563936,"data":"claude-fable-5          11218    39\n"}
+,{"stream_name":"stdout","time":22.692567626,"data":"claude-opus-4-6          8372    40\n"}
+,{"stream_name":"stdout","time":22.692570896,"data":"claude-opus-4-8          9397    40\n"}
+,{"stream_name":"stdout","time":22.692574306,"data":"claude-opus-5            6538    40\n"}
+,{"stream_name":"stdout","time":22.692577666,"data":"claude-sonnet-5          9782    40\n"}
+,{"stream_name":"stdout","time":22.692581136,"data":"gemini-3.1-pro-preview   8889    40\n"}
+,{"stream_name":"stdout","time":22.692584436,"data":"gemini-3.6-flash        17381    40\n"}
+,{"stream_name":"stdout","time":22.692588026,"data":"gemini-3.7-flash         7858    40\n"}
+,{"stream_name":"stdout","time":22.692591296,"data":"gemini-3.8-flash        22235    40\n"}
+,{"stream_name":"stdout","time":22.692594616,"data":"glm-5.3                 13275    40\n"}
+,{"stream_name":"stdout","time":22.692598636,"data":"glm-5.3-flash           14595    40\n"}
+,{"stream_name":"stdout","time":22.692601936,"data":"gpt-5.5                 11695    40\n"}
+,{"stream_name":"stdout","time":22.692605676,"data":"gpt-5.6-luna            15765    40\n"}
+,{"stream_name":"stdout","time":22.692608996,"data":"gpt-5.6-sol             11948    40\n"}
+,{"stream_name":"stdout","time":22.692612336,"data":"gpt-5.6-terra           12651    40\n"}
+,{"stream_name":"stdout","time":22.692615656,"data":"gpt-6-astra              9395    40\n"}
+,{"stream_name":"stdout","time":22.692619056,"data":"kimi-k3                  9189    40\n"}
+,{"stream_name":"stdout","time":22.692622336,"data":"qwen3.8-max              5510    40\n"}
+,{"stream_name":"stdout","time":22.692625656,"data":"Backbone: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1\n"}
+,{"stream_name":"stdout","time":22.692629226,"data":"Trusted metadata: ['/kaggle/input/notebooks/joelvazquezlop/name-that-llm-v3-8-c1-qlora/v38c1_fp16_lora/fold_0/20261125T212111415665Z/config.json']\n"}
+,{"stream_name":"stdout","time":22.692876276,"data":"Expected encoder SHA-256: 9e2d25e63a24c26d58adf7452d3e7603747ef530f89be3a1165c16be5d2abf25\n"}
+,{"stream_name":"stdout","time":86.051996877,"data":"Data preflight passed. No protected evaluation.\n"}
+,{"stream_name":"stdout","time":86.052020297,"data":"CPU PREFLIGHT PASSED — exact SHA-256 verified\n"}
+,{"stream_name":"stdout","time":86.070531482,"data":"TPU runtime package: 2.8.0\n"}
+,{"stream_name":"stderr","time":114.442076239,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":114.442109879,"data":"  * **h_n**: tensor of shape :math:`(D * \\text{num\\_layers}, H_{out})` or\n"}
+,{"stream_name":"stderr","time":114.442114489,"data":"\n"}
+,{"stream_name":"stderr","time":114.442118349,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":114.442121879,"data":"  * **h_n**: tensor of shape :math:`(D * \\text{num\\_layers}, H_{out})` or\n"}
+,{"stream_name":"stderr","time":115.75145072,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stderr","time":115.75148045,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":115.75148577,"data":"\n"}
+,{"stream_name":"stderr","time":115.75148996,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stderr","time":115.75149467,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":118.025245413,"data":"train tokenized 1024/205693\n"}
+,{"stream_name":"stdout","time":122.534648708,"data":"train tokenized 33792/205693\n"}
+,{"stream_name":"stdout","time":126.94466389,"data":"train tokenized 66560/205693\n"}
+,{"stream_name":"stdout","time":131.59686244,"data":"train tokenized 99328/205693\n"}
+,{"stream_name":"stdout","time":136.089918112,"data":"train tokenized 132096/205693\n"}
+,{"stream_name":"stdout","time":140.916297769,"data":"train tokenized 164864/205693\n"}
+,{"stream_name":"stdout","time":145.725331416,"data":"train tokenized 197632/205693\n"}
+,{"stream_name":"stdout","time":147.085526951,"data":"eval tokenized 719/719\n"}
+,{"stream_name":"stdout","time":147.134949557,"data":"Ready for TPU training: /kaggle/working/v38c1_spmd/fold_0/20261128T162108Z\n"}
+,{"stream_name":"stdout","time":147.404216346,"data":"Writing /tmp/v38c1_spmd_worker.py\n"}
+,{"stream_name":"stdout","time":149.972425911,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stdout","time":149.972774771,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":150.860497376,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/runtime.py:213: UserWarning: XLA_USE_SPMD is being deprecated. Use torch_xla.runtime.use_spmd() without setting XLA_USE_SPMD env-var.\n"}
+,{"stream_name":"stdout","time":150.860836167,"data":"  warnings.warn(\"XLA_USE_SPMD is being deprecated. \"\n"}
+,{"stream_name":"stdout","time":154.549925282,"data":"WARNING: Logging before InitGoogle() is written to STDERR\n"}
+,{"stream_name":"stdout","time":154.550275112,"data":"E0000 00:00:1795882905.803672     457 common_lib.cc:648] Could not set metric server port: INVALID_ARGUMENT: Could not find SliceBuilder port 8471 in any of the 0 ports provided in `tpu_process_addresses`=\"local\"\n"}
+,{"stream_name":"stdout","time":154.550624792,"data":"=== Source Location Trace: === \n"}
+,{"stream_name":"stdout","time":154.550939012,"data":"learning/45eac/tfrc/runtime/common_lib.cc:238\n"}
+,{"stream_name":"stdout","time":164.929828236,"data":"SPMD initialized: 8 physical devices, one logical device xla:0\n"}
+,{"stream_name":"stdout","time":170.870629613,"data":"/usr/local/lib/python3.12/site-packages/jax/_src/cloud_tpu_init.py:88: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c \"echo always \u003e /sys/kernel/mm/transparent_hugepage/enabled\")\n"}
+,{"stream_name":"stdout","time":170.870987643,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":172.966694248,"data":"SPMD probe PASSED: sharded forward, gradient reduction, parameter update\n"}
+,{"stream_name":"stdout","time":177.319225865,"data":"\n"}
+,{"stream_name":"stdout","time":177.372277771,"data":"Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":177.372663121,"data":"Loading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 7448.62it/s]\n"}
+,{"stream_name":"stdout","time":214.19699448,"data":"Qwen loaded, 144 LoRA modules, 11842560 trainable parameters\n"}
+,{"stream_name":"stdout","time":282.287276051,"data":"Update 1/6428, loss=5.92181, grad_norm=85.6246\n"}
+,{"stream_name":"stdout","time":282.807229486,"data":"Checkpoint saved: 1/6428\n"}
+,{"stream_name":"stdout","time":342.46015572,"data":"Update 20/6428, loss=5.38643, grad_norm=76.2756\n"}
+,{"stream_name":"stdout","time":342.46052181,"data":"Throughput 10.10 examples/s; projected remaining 5.64h\n"}
+,{"stream_name":"stdout","time":366.624466463,"data":"Update 40/6428, loss=5.04342, grad_norm=65.6445\n"}
+,{"stream_name":"stdout","time":366.624801153,"data":"Throughput 26.48 examples/s; projected remaining 2.14h\n"}
+,{"stream_name":"stdout","time":390.664721472,"data":"Update 60/6428, loss=4.72885, grad_norm=51.1802\n"}
+,{"stream_name":"stdout","time":390.665055142,"data":"Throughput 26.63 examples/s; projected remaining 2.13h\n"}
+,{"stream_name":"stdout","time":414.895440003,"data":"Update 80/6428, loss=3.40028, grad_norm=40.1448\n"}
+,{"stream_name":"stdout","time":414.895790143,"data":"Throughput 26.41 examples/s; projected remaining 2.14h\n"}
+,{"stream_name":"stdout","time":438.97934813,"data":"Update 100/6428, loss=3.45406, grad_norm=52.7528\n"}
+,{"stream_name":"stdout","time":438.97977067,"data":"Throughput 26.58 examples/s; projected remaining 2.12h\n"}
+,{"stream_name":"stdout","time":439.658704793,"data":"Checkpoint saved: 100/6428\n"}
+,{"stream_name":"stdout","time":463.818559988,"data":"Update 120/6428, loss=3.15728, grad_norm=32.8913\n"}
+,{"stream_name":"stdout","time":463.818934588,"data":"Throughput 25.76 examples/s; projected remaining 2.18h\n"}
+,{"stream_name":"stdout","time":488.073132198,"data":"Update 140/6428, loss=2.75601, grad_norm=27.7566\n"}
+,{"stream_name":"stdout","time":488.073484798,"data":"Throughput 26.39 examples/s; projected remaining 2.12h\n"}
+,{"stream_name":"stdout","time":512.084227707,"data":"Update 160/6428, loss=3.08876, grad_norm=29.8350\n"}
+,{"stream_name":"stdout","time":512.084653967,"data":"Throughput 26.65 examples/s; projected remaining 2.09h\n"}
+,{"stream_name":"stdout","time":536.159371605,"data":"Update 180/6428, loss=2.48951, grad_norm=20.9515\n"}
+,{"stream_name":"stdout","time":536.159754845,"data":"Throughput 26.59 examples/s; projected remaining 2.09h\n"}
+,{"stream_name":"stdout","time":560.207684558,"data":"Update 200/6428, loss=2.45747, grad_norm=36.8114\n"}
+,{"stream_name":"stdout","time":560.207948308,"data":"Throughput 26.61 examples/s; projected remaining 2.08h\n"}
+,{"stream_name":"stdout","time":560.852559475,"data":"Checkpoint saved: 200/6428\n"}
+,{"stream_name":"stdout","time":582.842795973,"data":"Update 220/6428, loss=2.58657, grad_norm=32.8258\n"}
+,{"stream_name":"stdout","time":582.843167343,"data":"Throughput 28.28 examples/s; projected remaining 1.95h\n"}
+,{"stream_name":"stdout","time":604.648379963,"data":"Update 240/6428, loss=2.53116, grad_norm=41.3183\n"}
+,{"stream_name":"stdout","time":604.648730423,"data":"Throughput 29.34 examples/s; projected remaining 1.87h\n"}
+,{"stream_name":"stdout","time":626.630737985,"data":"Update 260/6428, loss=2.26136, grad_norm=33.4159\n"}
+,{"stream_name":"stdout","time":626.631083825,"data":"Throughput 29.12 examples/s; projected remaining 1.88h\n"}
+,{"stream_name":"stdout","time":648.687808057,"data":"Update 280/6428, loss=2.35805, grad_norm=36.1992\n"}
+,{"stream_name":"stdout","time":648.688096607,"data":"Throughput 29.01 examples/s; projected remaining 1.88h\n"}
+,{"stream_name":"stdout","time":670.720117887,"data":"Update 300/6428, loss=2.32139, grad_norm=52.7299\n"}
+,{"stream_name":"stdout","time":670.720513957,"data":"Throughput 29.05 examples/s; projected remaining 1.87h\n"}
+,{"stream_name":"stdout","time":671.294435653,"data":"Checkpoint saved: 300/6428\n"}
+,{"stream_name":"stdout","time":693.127207702,"data":"Update 320/6428, loss=2.30483, grad_norm=32.4749\n"}
+,{"stream_name":"stdout","time":693.127541262,"data":"Throughput 28.56 examples/s; projected remaining 1.90h\n"}
+,{"stream_name":"stdout","time":714.388036097,"data":"Update 340/6428, loss=2.30460, grad_norm=42.1610\n"}
+,{"stream_name":"stdout","time":714.388430497,"data":"Throughput 30.11 examples/s; projected remaining 1.80h\n"}
+,{"stream_name":"stdout","time":735.486114743,"data":"Update 360/6428, loss=1.74170, grad_norm=29.4346\n"}
+,{"stream_name":"stdout","time":735.486437823,"data":"Throughput 30.33 examples/s; projected remaining 1.78h\n"}
+,{"stream_name":"stdout","time":756.435402031,"data":"Update 380/6428, loss=2.17036, grad_norm=29.5380\n"}
+,{"stream_name":"stdout","time":756.435736161,"data":"Throughput 30.56 examples/s; projected remaining 1.76h\n"}
+,{"stream_name":"stdout","time":777.916984748,"data":"Update 400/6428, loss=1.93997, grad_norm=28.9116\n"}
+,{"stream_name":"stdout","time":777.917254718,"data":"Throughput 29.79 examples/s; projected remaining 1.80h\n"}
+,{"stream_name":"stdout","time":778.548342774,"data":"Checkpoint saved: 400/6428\n"}
+,{"stream_name":"stdout","time":800.47038444,"data":"Update 420/6428, loss=2.01851, grad_norm=34.0324\n"}
+,{"stream_name":"stdout","time":800.4707803,"data":"Throughput 28.38 examples/s; projected remaining 1.88h\n"}
+,{"stream_name":"stdout","time":822.386555268,"data":"Update 440/6428, loss=2.13675, grad_norm=28.6791\n"}
+,{"stream_name":"stdout","time":822.386858358,"data":"Throughput 29.20 examples/s; projected remaining 1.82h\n"}
+,{"stream_name":"stdout","time":844.482436995,"data":"Update 460/6428, loss=1.77047, grad_norm=30.0457\n"}
+,{"stream_name":"stdout","time":844.482890005,"data":"Throughput 28.97 examples/s; projected remaining 1.83h\n"}
+,{"stream_name":"stdout","time":866.352668611,"data":"Update 480/6428, loss=1.39521, grad_norm=21.9948\n"}
+,{"stream_name":"stdout","time":866.352956721,"data":"Throughput 29.26 examples/s; projected remaining 1.81h\n"}
+,{"stream_name":"stdout","time":888.297773364,"data":"Update 500/6428, loss=1.79445, grad_norm=37.8237\n"}
+,{"stream_name":"stdout","time":888.298149594,"data":"Throughput 29.17 examples/s; projected remaining 1.81h\n"}
+,{"stream_name":"stdout","time":888.893687138,"data":"Checkpoint saved: 500/6428\n"}
+,{"stream_name":"stdout","time":913.216327769,"data":"Update 520/6428, loss=1.94991, grad_norm=37.7324\n"}
+,{"stream_name":"stdout","time":913.216749499,"data":"Throughput 25.68 examples/s; projected remaining 2.05h\n"}
+,{"stream_name":"stdout","time":937.495287447,"data":"Update 540/6428, loss=1.99607, grad_norm=22.8859\n"}
+,{"stream_name":"stdout","time":937.495644558,"data":"Throughput 26.36 examples/s; projected remaining 1.99h\n"}
+,{"stream_name":"stdout","time":961.592653275,"data":"Update 560/6428, loss=1.85452, grad_norm=31.8860\n"}
+,{"stream_name":"stdout","time":961.593051235,"data":"Throughput 26.55 examples/s; projected remaining 1.96h\n"}
+,{"stream_name":"stdout","time":985.804058572,"data":"Update 580/6428, loss=1.70924, grad_norm=26.3299\n"}
+,{"stream_name":"stdout","time":985.804402003,"data":"Throughput 26.44 examples/s; projected remaining 1.97h\n"}
+,{"stream_name":"stdout","time":1009.908434255,"data":"Update 600/6428, loss=2.07638, grad_norm=31.1343\n"}
+,{"stream_name":"stdout","time":1009.908810455,"data":"Throughput 26.55 examples/s; projected remaining 1.95h\n"}
+,{"stream_name":"stdout","time":1010.491794455,"data":"Checkpoint saved: 600/6428\n"}
+,{"stream_name":"stdout","time":1034.631828773,"data":"Update 620/6428, loss=1.94520, grad_norm=31.5284\n"}
+,{"stream_name":"stdout","time":1034.632184663,"data":"Throughput 25.89 examples/s; projected remaining 1.99h\n"}
+,{"stream_name":"stdout","time":1058.783842348,"data":"Update 640/6428, loss=1.47535, grad_norm=20.8619\n"}
+,{"stream_name":"stdout","time":1058.784159558,"data":"Throughput 26.49 examples/s; projected remaining 1.94h\n"}
+,{"stream_name":"stdout","time":1082.944072793,"data":"Update 660/6428, loss=1.53211, grad_norm=21.5949\n"}
+,{"stream_name":"stdout","time":1082.944415623,"data":"Throughput 26.50 examples/s; projected remaining 1.94h\n"}
+,{"stream_name":"stdout","time":1107.14501143,"data":"Update 680/6428, loss=1.60057, grad_norm=26.0575\n"}
+,{"stream_name":"stdout","time":1107.14533423,"data":"Throughput 26.44 examples/s; projected remaining 1.93h\n"}
+,{"stream_name":"stdout","time":1131.315549876,"data":"Update 700/6428, loss=1.69804, grad_norm=24.2117\n"}
+,{"stream_name":"stdout","time":1131.315945066,"data":"Throughput 26.48 examples/s; projected remaining 1.92h\n"}
+,{"stream_name":"stdout","time":1131.85924469,"data":"Checkpoint saved: 700/6428\n"}
+,{"stream_name":"stdout","time":1156.125868697,"data":"Update 720/6428, loss=1.92293, grad_norm=28.7254\n"}
+,{"stream_name":"stdout","time":1156.126139987,"data":"Throughput 25.79 examples/s; projected remaining 1.97h\n"}
+,{"stream_name":"stdout","time":1180.835678353,"data":"Update 740/6428, loss=1.66391, grad_norm=31.7456\n"}
+,{"stream_name":"stdout","time":1180.836092583,"data":"Throughput 25.91 examples/s; projected remaining 1.95h\n"}
+,{"stream_name":"stdout","time":1205.686438509,"data":"Update 760/6428, loss=1.53827, grad_norm=22.2992\n"}
+,{"stream_name":"stdout","time":1205.686835629,"data":"Throughput 25.75 examples/s; projected remaining 1.96h\n"}
+,{"stream_name":"stdout","time":1230.125032723,"data":"Update 780/6428, loss=1.75037, grad_norm=29.1050\n"}
+,{"stream_name":"stdout","time":1230.125438073,"data":"Throughput 26.19 examples/s; projected remaining 1.92h\n"}
+,{"stream_name":"stdout","time":1254.213792245,"data":"Update 800/6428, loss=1.69190, grad_norm=27.3125\n"}
+,{"stream_name":"stdout","time":1254.214083036,"data":"Throughput 26.56 examples/s; projected remaining 1.88h\n"}
+,{"stream_name":"stdout","time":1254.865952513,"data":"Checkpoint saved: 800/6428\n"}
+,{"stream_name":"stdout","time":1278.976705224,"data":"Update 820/6428, loss=2.11255, grad_norm=25.2115\n"}
+,{"stream_name":"stdout","time":1278.977097153,"data":"Throughput 25.85 examples/s; projected remaining 1.93h\n"}
+,{"stream_name":"stdout","time":1303.092063554,"data":"Update 840/6428, loss=1.62371, grad_norm=21.5403\n"}
+,{"stream_name":"stdout","time":1303.092422204,"data":"Throughput 26.53 examples/s; projected remaining 1.87h\n"}
+,{"stream_name":"stdout","time":1327.071650204,"data":"Update 860/6428, loss=1.43532, grad_norm=17.0424\n"}
+,{"stream_name":"stdout","time":1327.072005834,"data":"Throughput 26.70 examples/s; projected remaining 1.85h\n"}
+,{"stream_name":"stdout","time":1351.486129436,"data":"Update 880/6428, loss=1.58981, grad_norm=22.1838\n"}
+,{"stream_name":"stdout","time":1351.486490756,"data":"Throughput 26.21 examples/s; projected remaining 1.88h\n"}
+,{"stream_name":"stdout","time":1375.498814817,"data":"Update 900/6428, loss=1.76377, grad_norm=22.4835\n"}
+,{"stream_name":"stdout","time":1375.499187877,"data":"Throughput 26.66 examples/s; projected remaining 1.84h\n"}
+,{"stream_name":"stdout","time":1376.121997027,"data":"Checkpoint saved: 900/6428\n"}
+,{"stream_name":"stdout","time":1400.297071953,"data":"Update 920/6428, loss=1.41994, grad_norm=24.2220\n"}
+,{"stream_name":"stdout","time":1400.297381762,"data":"Throughput 25.80 examples/s; projected remaining 1.90h\n"}
+,{"stream_name":"stdout","time":1424.377865171,"data":"Update 940/6428, loss=1.64561, grad_norm=16.9488\n"}
+,{"stream_name":"stdout","time":1424.378226151,"data":"Throughput 26.58 examples/s; projected remaining 1.84h\n"}
+,{"stream_name":"stdout","time":1448.607225475,"data":"Update 960/6428, loss=1.79358, grad_norm=23.1112\n"}
+,{"stream_name":"stdout","time":1448.607583495,"data":"Throughput 26.41 examples/s; projected remaining 1.84h\n"}
+,{"stream_name":"stdout","time":1472.864790633,"data":"Update 980/6428, loss=1.81530, grad_norm=23.0278\n"}
+,{"stream_name":"stdout","time":1472.865193653,"data":"Throughput 26.39 examples/s; projected remaining 1.84h\n"}
+,{"stream_name":"stdout","time":1497.22538134,"data":"Update 1000/6428, loss=1.52660, grad_norm=19.5962\n"}
+,{"stream_name":"stdout","time":1497.2257052,"data":"Throughput 26.27 examples/s; projected remaining 1.84h\n"}
+,{"stream_name":"stdout","time":1497.854821155,"data":"Checkpoint saved: 1000/6428\n"}
+,{"stream_name":"stdout","time":1519.640403529,"data":"Update 1020/6428, loss=1.78821, grad_norm=28.0950\n"}
+,{"stream_name":"stdout","time":1519.640854229,"data":"Throughput 28.56 examples/s; projected remaining 1.68h\n"}
+,{"stream_name":"stdout","time":1541.477445708,"data":"Update 1040/6428, loss=1.80088, grad_norm=16.1828\n"}
+,{"stream_name":"stdout","time":1541.477812488,"data":"Throughput 29.30 examples/s; projected remaining 1.63h\n"}
+,{"stream_name":"stdout","time":1563.356492164,"data":"Update 1060/6428, loss=1.40914, grad_norm=14.0057\n"}
+,{"stream_name":"stdout","time":1563.356898764,"data":"Throughput 29.26 examples/s; projected remaining 1.63h\n"}
+,{"stream_name":"stdout","time":1585.009986869,"data":"Update 1080/6428, loss=1.86949, grad_norm=20.8893\n"}
+,{"stream_name":"stdout","time":1585.010317849,"data":"Throughput 29.54 examples/s; projected remaining 1.61h\n"}
+,{"stream_name":"stdout","time":1606.785852944,"data":"Update 1100/6428, loss=1.49095, grad_norm=14.6732\n"}
+,{"stream_name":"stdout","time":1606.786217154,"data":"Throughput 29.40 examples/s; projected remaining 1.61h\n"}
+,{"stream_name":"stdout","time":1607.34565734,"data":"Checkpoint saved: 1100/6428\n"}
+,{"stream_name":"stdout","time":1628.988671365,"data":"Update 1120/6428, loss=1.52084, grad_norm=13.1749\n"}
+,{"stream_name":"stdout","time":1628.988997255,"data":"Throughput 28.82 examples/s; projected remaining 1.64h\n"}
+,{"stream_name":"stdout","time":1651.629371594,"data":"Update 1140/6428, loss=1.66671, grad_norm=22.8457\n"}
+,{"stream_name":"stdout","time":1651.629708234,"data":"Throughput 28.28 examples/s; projected remaining 1.66h\n"}
+,{"stream_name":"stdout","time":1675.775652107,"data":"Update 1160/6428, loss=1.70345, grad_norm=21.1602\n"}
+,{"stream_name":"stdout","time":1675.775902077,"data":"Throughput 26.50 examples/s; projected remaining 1.77h\n"}
+,{"stream_name":"stdout","time":1699.782818074,"data":"Update 1180/6428, loss=1.65002, grad_norm=23.6168\n"}
+,{"stream_name":"stdout","time":1699.783153424,"data":"Throughput 26.67 examples/s; projected remaining 1.75h\n"}
+,{"stream_name":"stdout","time":1723.743317295,"data":"Update 1200/6428, loss=1.53789, grad_norm=22.8877\n"}
+,{"stream_name":"stdout","time":1723.743628686,"data":"Throughput 26.70 examples/s; projected remaining 1.74h\n"}
+,{"stream_name":"stdout","time":1724.399239702,"data":"Checkpoint saved: 1200/6428\n"}
+,{"stream_name":"stdout","time":1748.390758831,"data":"Update 1220/6428, loss=1.54492, grad_norm=16.4049\n"}
+,{"stream_name":"stdout","time":1748.391124921,"data":"Throughput 25.97 examples/s; projected remaining 1.78h\n"}
+,{"stream_name":"stdout","time":1772.422613968,"data":"Update 1240/6428, loss=1.53472, grad_norm=19.1769\n"}
+,{"stream_name":"stdout","time":1772.422894068,"data":"Throughput 26.62 examples/s; projected remaining 1.73h\n"}
+,{"stream_name":"stdout","time":1796.52056876,"data":"Update 1260/6428, loss=1.67837, grad_norm=18.1889\n"}
+,{"stream_name":"stdout","time":1796.52093942,"data":"Throughput 26.57 examples/s; projected remaining 1.73h\n"}
+,{"stream_name":"stdout","time":1820.553870468,"data":"Update 1280/6428, loss=1.35297, grad_norm=13.4117\n"}
+,{"stream_name":"stdout","time":1820.554191648,"data":"Throughput 26.62 examples/s; projected remaining 1.72h\n"}
+,{"stream_name":"stdout","time":1844.737063282,"data":"Update 1300/6428, loss=1.27575, grad_norm=14.9452\n"}
+,{"stream_name":"stdout","time":1844.737414812,"data":"Throughput 26.47 examples/s; projected remaining 1.72h\n"}
+,{"stream_name":"stdout","time":1845.312525032,"data":"Checkpoint saved: 1300/6428\n"}
+,{"stream_name":"stdout","time":1869.231522139,"data":"Update 1320/6428, loss=1.57298, grad_norm=13.9342\n"}
+,{"stream_name":"stdout","time":1869.231893839,"data":"Throughput 26.12 examples/s; projected remaining 1.74h\n"}
+,{"stream_name":"stdout","time":1893.46091679,"data":"Update 1340/6428, loss=1.63848, grad_norm=15.7963\n"}
+,{"stream_name":"stdout","time":1893.461291559,"data":"Throughput 26.42 examples/s; projected remaining 1.71h\n"}
+,{"stream_name":"stdout","time":1916.242029037,"data":"Update 1360/6428, loss=1.40191, grad_norm=12.2091\n"}
+,{"stream_name":"stdout","time":1916.242405747,"data":"Throughput 28.08 examples/s; projected remaining 1.60h\n"}
+,{"stream_name":"stdout","time":1939.325938287,"data":"Update 1380/6428, loss=1.76652, grad_norm=14.0054\n"}
+,{"stream_name":"stdout","time":1939.326188137,"data":"Throughput 27.73 examples/s; projected remaining 1.62h\n"}
+,{"stream_name":"stdout","time":1962.014677792,"data":"Update 1400/6428, loss=1.74418, grad_norm=15.6406\n"}
+,{"stream_name":"stdout","time":1962.014965762,"data":"Throughput 28.20 examples/s; projected remaining 1.58h\n"}
+,{"stream_name":"stdout","time":1962.632337968,"data":"Checkpoint saved: 1400/6428\n"}
+,{"stream_name":"stdout","time":1985.597023849,"data":"Update 1420/6428, loss=1.32031, grad_norm=8.5000\n"}
+,{"stream_name":"stdout","time":1985.597393989,"data":"Throughput 27.15 examples/s; projected remaining 1.64h\n"}
+,{"stream_name":"stdout","time":2009.122124161,"data":"Update 1440/6428, loss=1.62630, grad_norm=13.6398\n"}
+,{"stream_name":"stdout","time":2009.122493321,"data":"Throughput 27.20 examples/s; projected remaining 1.63h\n"}
+,{"stream_name":"stdout","time":2032.972917526,"data":"Update 1460/6428, loss=1.61856, grad_norm=14.2657\n"}
+,{"stream_name":"stdout","time":2032.973329506,"data":"Throughput 26.84 examples/s; projected remaining 1.65h\n"}
+,{"stream_name":"stdout","time":2056.719595526,"data":"Update 1480/6428, loss=1.37115, grad_norm=10.5435\n"}
+,{"stream_name":"stdout","time":2056.719917855,"data":"Throughput 26.94 examples/s; projected remaining 1.63h\n"}
+,{"stream_name":"stdout","time":2080.484187792,"data":"Update 1500/6428, loss=1.46328, grad_norm=10.5018\n"}
+,{"stream_name":"stdout","time":2080.484647932,"data":"Throughput 26.94 examples/s; projected remaining 1.63h\n"}
+,{"stream_name":"stdout","time":2081.125849923,"data":"Checkpoint saved: 1500/6428\n"}
+,{"stream_name":"stdout","time":2104.988347148,"data":"Update 1520/6428, loss=1.55053, grad_norm=12.7946\n"}
+,{"stream_name":"stdout","time":2104.988709397,"data":"Throughput 26.11 examples/s; projected remaining 1.67h\n"}
+,{"stream_name":"stdout","time":2128.269593204,"data":"Update 1540/6428, loss=1.62251, grad_norm=12.7003\n"}
+,{"stream_name":"stdout","time":2128.269948304,"data":"Throughput 27.50 examples/s; projected remaining 1.58h\n"}
+,{"stream_name":"stdout","time":2151.653256708,"data":"Update 1560/6428, loss=1.52614, grad_norm=13.3787\n"}
+,{"stream_name":"stdout","time":2151.653615768,"data":"Throughput 27.36 examples/s; projected remaining 1.58h\n"}
+,{"stream_name":"stdout","time":2175.815671855,"data":"Update 1580/6428, loss=1.35673, grad_norm=10.9071\n"}
+,{"stream_name":"stdout","time":2175.816000735,"data":"Throughput 26.50 examples/s; projected remaining 1.63h\n"}
+,{"stream_name":"stdout","time":2199.804215454,"data":"Update 1600/6428, loss=1.40014, grad_norm=10.7237\n"}
+,{"stream_name":"stdout","time":2199.804593354,"data":"Throughput 26.67 examples/s; projected remaining 1.61h\n"}
+,{"stream_name":"stdout","time":2200.477515561,"data":"Checkpoint saved: 1600/6428\n"}
+,{"stream_name":"stdout","time":2224.485645118,"data":"Update 1620/6428, loss=1.41453, grad_norm=11.3017\n"}
+,{"stream_name":"stdout","time":2224.486012208,"data":"Throughput 25.94 examples/s; projected remaining 1.65h\n"}
+,{"stream_name":"stdout","time":2248.352410259,"data":"Update 1640/6428, loss=1.62497, grad_norm=13.5372\n"}
+,{"stream_name":"stdout","time":2248.352715449,"data":"Throughput 26.81 examples/s; projected remaining 1.59h\n"}
+,{"stream_name":"stdout","time":2272.216018795,"data":"Update 1660/6428, loss=1.63494, grad_norm=13.5462\n"}
+,{"stream_name":"stdout","time":2272.216612046,"data":"Throughput 26.83 examples/s; projected remaining 1.58h\n"}
+,{"stream_name":"stdout","time":2295.754992278,"data":"Update 1680/6428, loss=1.30887, grad_norm=8.7460\n"}
+,{"stream_name":"stdout","time":2295.755344028,"data":"Throughput 27.18 examples/s; projected remaining 1.55h\n"}
+,{"stream_name":"stdout","time":2319.087342113,"data":"Update 1700/6428, loss=1.52418, grad_norm=15.8829\n"}
+,{"stream_name":"stdout","time":2319.087751392,"data":"Throughput 27.44 examples/s; projected remaining 1.53h\n"}
+,{"stream_name":"stdout","time":2319.732055492,"data":"Checkpoint saved: 1700/6428\n"}
+,{"stream_name":"stdout","time":2342.724433094,"data":"Update 1720/6428, loss=2.02046, grad_norm=13.3163\n"}
+,{"stream_name":"stdout","time":2342.724746454,"data":"Throughput 27.07 examples/s; projected remaining 1.55h\n"}
+,{"stream_name":"stdout","time":2365.780239449,"data":"Update 1740/6428, loss=1.70279, grad_norm=16.4041\n"}
+,{"stream_name":"stdout","time":2365.780905539,"data":"Throughput 27.77 examples/s; projected remaining 1.50h\n"}
+,{"stream_name":"stdout","time":2389.277692695,"data":"Update 1760/6428, loss=1.62042, grad_norm=13.2345\n"}
+,{"stream_name":"stdout","time":2389.278168185,"data":"Throughput 27.23 examples/s; projected remaining 1.52h\n"}
+,{"stream_name":"stdout","time":2412.809897068,"data":"Update 1780/6428, loss=1.54744, grad_norm=10.6891\n"}
+,{"stream_name":"stdout","time":2412.810290168,"data":"Throughput 27.21 examples/s; projected remaining 1.52h\n"}
+,{"stream_name":"stdout","time":2436.369486238,"data":"Update 1800/6428, loss=1.33909, grad_norm=10.5753\n"}
+,{"stream_name":"stdout","time":2436.369872578,"data":"Throughput 27.15 examples/s; projected remaining 1.51h\n"}
+,{"stream_name":"stdout","time":2436.958868794,"data":"Checkpoint saved: 1800/6428\n"}
+,{"stream_name":"stdout","time":2460.808690162,"data":"Update 1820/6428, loss=1.47997, grad_norm=10.5134\n"}
+,{"stream_name":"stdout","time":2460.809070162,"data":"Throughput 26.20 examples/s; projected remaining 1.56h\n"}
+,{"stream_name":"stdout","time":2484.677015609,"data":"Update 1840/6428, loss=1.44139, grad_norm=9.9026\n"}
+,{"stream_name":"stdout","time":2484.677274189,"data":"Throughput 26.80 examples/s; projected remaining 1.52h\n"}
+,{"stream_name":"stdout","time":2508.808749456,"data":"Update 1860/6428, loss=1.28120, grad_norm=10.7968\n"}
+,{"stream_name":"stdout","time":2508.809061156,"data":"Throughput 26.53 examples/s; projected remaining 1.53h\n"}
+,{"stream_name":"stdout","time":2533.060477412,"data":"Update 1880/6428, loss=1.46790, grad_norm=12.0046\n"}
+,{"stream_name":"stdout","time":2533.060764952,"data":"Throughput 26.38 examples/s; projected remaining 1.53h\n"}
+,{"stream_name":"stdout","time":2557.320166028,"data":"Update 1900/6428, loss=1.08790, grad_norm=7.5082\n"}
+,{"stream_name":"stdout","time":2557.320563068,"data":"Throughput 26.39 examples/s; projected remaining 1.53h\n"}
+,{"stream_name":"stdout","time":2557.933976484,"data":"Checkpoint saved: 1900/6428\n"}
+,{"stream_name":"stdout","time":2581.531235018,"data":"Update 1920/6428, loss=1.45632, grad_norm=8.1805\n"}
+,{"stream_name":"stdout","time":2581.531622198,"data":"Throughput 26.42 examples/s; projected remaining 1.52h\n"}
+,{"stream_name":"stdout","time":2605.224868643,"data":"Update 1940/6428, loss=1.28562, grad_norm=10.3316\n"}
+,{"stream_name":"stdout","time":2605.225207033,"data":"Throughput 27.02 examples/s; projected remaining 1.48h\n"}
+,{"stream_name":"stdout","time":2628.895338771,"data":"Update 1960/6428, loss=1.30994, grad_norm=12.2053\n"}
+,{"stream_name":"stdout","time":2628.89560388,"data":"Throughput 27.03 examples/s; projected remaining 1.47h\n"}
+,{"stream_name":"stdout","time":2652.462417997,"data":"Update 1980/6428, loss=1.33966, grad_norm=9.8571\n"}
+,{"stream_name":"stdout","time":2652.462817597,"data":"Throughput 27.17 examples/s; projected remaining 1.46h\n"}
+,{"stream_name":"stdout","time":2676.057678402,"data":"Update 2000/6428, loss=1.76009, grad_norm=11.1972\n"}
+,{"stream_name":"stdout","time":2676.058052411,"data":"Throughput 27.11 examples/s; projected remaining 1.45h\n"}
+,{"stream_name":"stdout","time":2676.669542557,"data":"Checkpoint saved: 2000/6428\n"}
+,{"stream_name":"stdout","time":2700.339758385,"data":"Update 2020/6428, loss=1.31682, grad_norm=8.8533\n"}
+,{"stream_name":"stdout","time":2700.340100705,"data":"Throughput 26.37 examples/s; projected remaining 1.49h\n"}
+,{"stream_name":"stdout","time":2723.830837219,"data":"Update 2040/6428, loss=1.40275, grad_norm=9.7709\n"}
+,{"stream_name":"stdout","time":2723.831178919,"data":"Throughput 27.23 examples/s; projected remaining 1.43h\n"}
+,{"stream_name":"stdout","time":2747.426189373,"data":"Update 2060/6428, loss=1.64556, grad_norm=10.4657\n"}
+,{"stream_name":"stdout","time":2747.426577133,"data":"Throughput 27.14 examples/s; projected remaining 1.43h\n"}
+,{"stream_name":"stdout","time":2771.017752719,"data":"Update 2080/6428, loss=1.37198, grad_norm=10.5525\n"}
+,{"stream_name":"stdout","time":2771.018125279,"data":"Throughput 27.12 examples/s; projected remaining 1.43h\n"}
+,{"stream_name":"stdout","time":2794.553808569,"data":"Update 2100/6428, loss=1.16633, grad_norm=7.0924\n"}
+,{"stream_name":"stdout","time":2794.554183759,"data":"Throughput 27.20 examples/s; projected remaining 1.41h\n"}
+,{"stream_name":"stdout","time":2795.098260201,"data":"Checkpoint saved: 2100/6428\n"}
+,{"stream_name":"stdout","time":2818.694610316,"data":"Update 2120/6428, loss=1.92470, grad_norm=12.9681\n"}
+,{"stream_name":"stdout","time":2818.694946236,"data":"Throughput 26.50 examples/s; projected remaining 1.45h\n"}
+,{"stream_name":"stdout","time":2842.306395109,"data":"Update 2140/6428, loss=1.20103, grad_norm=8.5318\n"}
+,{"stream_name":"stdout","time":2842.306688679,"data":"Throughput 27.12 examples/s; projected remaining 1.41h\n"}
+,{"stream_name":"stdout","time":2865.915217492,"data":"Update 2160/6428, loss=1.46058, grad_norm=9.7665\n"}
+,{"stream_name":"stdout","time":2865.915525503,"data":"Throughput 27.10 examples/s; projected remaining 1.40h\n"}
+,{"stream_name":"stdout","time":2889.70589996,"data":"Update 2180/6428, loss=1.38094, grad_norm=6.9824\n"}
+,{"stream_name":"stdout","time":2889.70631505,"data":"Throughput 26.91 examples/s; projected remaining 1.40h\n"}
+,{"stream_name":"stdout","time":2913.213654443,"data":"Update 2200/6428, loss=1.26981, grad_norm=12.8067\n"}
+,{"stream_name":"stdout","time":2913.213946663,"data":"Throughput 27.21 examples/s; projected remaining 1.38h\n"}
+,{"stream_name":"stdout","time":2913.754870275,"data":"Checkpoint saved: 2200/6428\n"}
+,{"stream_name":"stdout","time":2937.285256975,"data":"Update 2220/6428, loss=1.57537, grad_norm=14.6929\n"}
+,{"stream_name":"stdout","time":2937.285603825,"data":"Throughput 26.60 examples/s; projected remaining 1.41h\n"}
+,{"stream_name":"stdout","time":2960.871086601,"data":"Update 2240/6428, loss=1.88988, grad_norm=9.5622\n"}
+,{"stream_name":"stdout","time":2960.871454711,"data":"Throughput 27.12 examples/s; projected remaining 1.37h\n"}
+,{"stream_name":"stdout","time":2984.29697172,"data":"Update 2260/6428, loss=1.17453, grad_norm=8.9481\n"}
+,{"stream_name":"stdout","time":2984.2973293,"data":"Throughput 27.33 examples/s; projected remaining 1.36h\n"}
+,{"stream_name":"stdout","time":3007.72478173,"data":"Update 2280/6428, loss=1.33704, grad_norm=10.9200\n"}
+,{"stream_name":"stdout","time":3007.72510956,"data":"Throughput 27.31 examples/s; projected remaining 1.35h\n"}
+,{"stream_name":"stdout","time":3031.214544024,"data":"Update 2300/6428, loss=1.34791, grad_norm=10.6630\n"}
+,{"stream_name":"stdout","time":3031.215047504,"data":"Throughput 27.26 examples/s; projected remaining 1.35h\n"}
+,{"stream_name":"stdout","time":3031.818706151,"data":"Checkpoint saved: 2300/6428\n"}
+,{"stream_name":"stdout","time":3055.226540302,"data":"Update 2320/6428, loss=1.37628, grad_norm=9.3921\n"}
+,{"stream_name":"stdout","time":3055.226814462,"data":"Throughput 26.64 examples/s; projected remaining 1.37h\n"}
+,{"stream_name":"stdout","time":3078.599075306,"data":"Update 2340/6428, loss=1.48615, grad_norm=7.8184\n"}
+,{"stream_name":"stdout","time":3078.599422456,"data":"Throughput 27.39 examples/s; projected remaining 1.33h\n"}
+,{"stream_name":"stdout","time":3101.922757825,"data":"Update 2360/6428, loss=1.28773, grad_norm=7.7451\n"}
+,{"stream_name":"stdout","time":3101.923081574,"data":"Throughput 27.43 examples/s; projected remaining 1.32h\n"}
+,{"stream_name":"stdout","time":3125.404572309,"data":"Update 2380/6428, loss=1.30899, grad_norm=10.3325\n"}
+,{"stream_name":"stdout","time":3125.404945919,"data":"Throughput 27.27 examples/s; projected remaining 1.32h\n"}
+,{"stream_name":"stdout","time":3148.842640247,"data":"Update 2400/6428, loss=1.35714, grad_norm=10.4592\n"}
+,{"stream_name":"stdout","time":3148.843032878,"data":"Throughput 27.29 examples/s; projected remaining 1.31h\n"}
+,{"stream_name":"stdout","time":3149.450649294,"data":"Checkpoint saved: 2400/6428\n"}
+,{"stream_name":"stdout","time":3173.125693592,"data":"Update 2420/6428, loss=1.47652, grad_norm=11.2856\n"}
+,{"stream_name":"stdout","time":3173.126154372,"data":"Throughput 26.37 examples/s; projected remaining 1.35h\n"}
+,{"stream_name":"stdout","time":3196.602792787,"data":"Update 2440/6428, loss=1.35438, grad_norm=8.9047\n"}
+,{"stream_name":"stdout","time":3196.603125727,"data":"Throughput 27.25 examples/s; projected remaining 1.30h\n"}
+,{"stream_name":"stdout","time":3220.185213843,"data":"Update 2460/6428, loss=1.21583, grad_norm=7.6539\n"}
+,{"stream_name":"stdout","time":3220.185609892,"data":"Throughput 27.15 examples/s; projected remaining 1.30h\n"}
+,{"stream_name":"stdout","time":3243.759776816,"data":"Update 2480/6428, loss=1.38441, grad_norm=9.9954\n"}
+,{"stream_name":"stdout","time":3243.760111265,"data":"Throughput 27.13 examples/s; projected remaining 1.29h\n"}
+,{"stream_name":"stdout","time":3265.296010358,"data":"Update 2500/6428, loss=1.24258, grad_norm=8.6495\n"}
+,{"stream_name":"stdout","time":3265.296388227,"data":"Throughput 29.73 examples/s; projected remaining 1.17h\n"}
+,{"stream_name":"stdout","time":3265.867015455,"data":"Checkpoint saved: 2500/6428\n"}
+,{"stream_name":"stdout","time":3286.975819362,"data":"Update 2520/6428, loss=1.62990, grad_norm=10.2847\n"}
+,{"stream_name":"stdout","time":3286.976148302,"data":"Throughput 29.50 examples/s; projected remaining 1.18h\n"}
+,{"stream_name":"stdout","time":3307.930624381,"data":"Update 2540/6428, loss=1.52998, grad_norm=8.4836\n"}
+,{"stream_name":"stdout","time":3307.930957241,"data":"Throughput 30.56 examples/s; projected remaining 1.13h\n"}
+,{"stream_name":"stdout","time":3328.777084782,"data":"Update 2560/6428, loss=1.23931, grad_norm=9.0096\n"}
+,{"stream_name":"stdout","time":3328.777540112,"data":"Throughput 30.68 examples/s; projected remaining 1.12h\n"}
+,{"stream_name":"stdout","time":3349.598879035,"data":"Update 2580/6428, loss=1.20613, grad_norm=8.7211\n"}
+,{"stream_name":"stdout","time":3349.599252286,"data":"Throughput 30.75 examples/s; projected remaining 1.11h\n"}
+,{"stream_name":"stdout","time":3370.437481147,"data":"Update 2600/6428, loss=1.06242, grad_norm=7.4866\n"}
+,{"stream_name":"stdout","time":3370.437830927,"data":"Throughput 30.70 examples/s; projected remaining 1.11h\n"}
+,{"stream_name":"stdout","time":3371.051763672,"data":"Checkpoint saved: 2600/6428\n"}
+,{"stream_name":"stdout","time":3395.775414542,"data":"Update 2620/6428, loss=1.38339, grad_norm=8.7237\n"}
+,{"stream_name":"stdout","time":3395.775454992,"data":"Throughput 25.27 examples/s; projected remaining 1.34h\n"}
+,{"stream_name":"stdout","time":3420.078620516,"data":"Update 2640/6428, loss=1.54931, grad_norm=8.9003\n"}
+,{"stream_name":"stdout","time":3420.078651826,"data":"Throughput 26.32 examples/s; projected remaining 1.28h\n"}
+,{"stream_name":"stdout","time":3444.20083921,"data":"Update 2660/6428, loss=1.28003, grad_norm=8.7429\n"}
+,{"stream_name":"stdout","time":3444.20119397,"data":"Throughput 26.54 examples/s; projected remaining 1.26h\n"}
+,{"stream_name":"stdout","time":3468.430514512,"data":"Update 2680/6428, loss=1.44751, grad_norm=12.6043\n"}
+,{"stream_name":"stdout","time":3468.430864842,"data":"Throughput 26.40 examples/s; projected remaining 1.26h\n"}
+,{"stream_name":"stdout","time":3492.41945409,"data":"Update 2700/6428, loss=1.42642, grad_norm=10.1488\n"}
+,{"stream_name":"stdout","time":3492.41984348,"data":"Throughput 26.69 examples/s; projected remaining 1.24h\n"}
+,{"stream_name":"stdout","time":3493.048886513,"data":"Checkpoint saved: 2700/6428\n"}
+,{"stream_name":"stdout","time":3514.102070022,"data":"Update 2720/6428, loss=1.03681, grad_norm=8.7859\n"}
+,{"stream_name":"stdout","time":3514.102332912,"data":"Throughput 29.50 examples/s; projected remaining 1.12h\n"}
+,{"stream_name":"stdout","time":3534.97883116,"data":"Update 2740/6428, loss=1.53167, grad_norm=9.8805\n"}
+,{"stream_name":"stdout","time":3534.9791865,"data":"Throughput 30.67 examples/s; projected remaining 1.07h\n"}
+,{"stream_name":"stdout","time":3556.028822829,"data":"Update 2760/6428, loss=1.45575, grad_norm=8.4793\n"}
+,{"stream_name":"stdout","time":3556.029200439,"data":"Throughput 30.38 examples/s; projected remaining 1.07h\n"}
+,{"stream_name":"stdout","time":3577.770428075,"data":"Update 2780/6428, loss=1.10485, grad_norm=8.4320\n"}
+,{"stream_name":"stdout","time":3577.770805015,"data":"Throughput 29.45 examples/s; projected remaining 1.10h\n"}
+,{"stream_name":"stdout","time":3599.444485008,"data":"Update 2800/6428, loss=1.54803, grad_norm=9.7905\n"}
+,{"stream_name":"stdout","time":3599.444841368,"data":"Throughput 29.51 examples/s; projected remaining 1.09h\n"}
+,{"stream_name":"stdout","time":3600.095134439,"data":"Checkpoint saved: 2800/6428\n"}
+,{"stream_name":"stdout","time":3621.956304922,"data":"Update 2820/6428, loss=1.34861, grad_norm=8.3538\n"}
+,{"stream_name":"stdout","time":3621.956635832,"data":"Throughput 28.45 examples/s; projected remaining 1.13h\n"}
+,{"stream_name":"stdout","time":3642.744818229,"data":"Update 2840/6428, loss=1.34475, grad_norm=8.8440\n"}
+,{"stream_name":"stdout","time":3642.745188139,"data":"Throughput 30.77 examples/s; projected remaining 1.04h\n"}
+,{"stream_name":"stdout","time":3663.734775305,"data":"Update 2860/6428, loss=1.29051, grad_norm=11.7210\n"}
+,{"stream_name":"stdout","time":3663.735140044,"data":"Throughput 30.51 examples/s; projected remaining 1.04h\n"}
+,{"stream_name":"stdout","time":3684.547287749,"data":"Update 2880/6428, loss=1.36228, grad_norm=10.0402\n"}
+,{"stream_name":"stdout","time":3684.547652619,"data":"Throughput 30.73 examples/s; projected remaining 1.03h\n"}
+,{"stream_name":"stdout","time":3705.39368192,"data":"Update 2900/6428, loss=1.63347, grad_norm=13.4504\n"}
+,{"stream_name":"stdout","time":3705.39404229,"data":"Throughput 30.72 examples/s; projected remaining 1.02h\n"}
+,{"stream_name":"stdout","time":3705.939392542,"data":"Checkpoint saved: 2900/6428\n"}
+,{"stream_name":"stdout","time":3726.776397704,"data":"Update 2920/6428, loss=1.64127, grad_norm=9.8792\n"}
+,{"stream_name":"stdout","time":3726.776840794,"data":"Throughput 29.91 examples/s; projected remaining 1.04h\n"}
+,{"stream_name":"stdout","time":3747.797754616,"data":"Update 2940/6428, loss=1.34154, grad_norm=9.3081\n"}
+,{"stream_name":"stdout","time":3747.798126016,"data":"Throughput 30.46 examples/s; projected remaining 1.02h\n"}
+,{"stream_name":"stdout","time":3768.788228951,"data":"Update 2960/6428, loss=1.30530, grad_norm=7.9800\n"}
+,{"stream_name":"stdout","time":3768.788517582,"data":"Throughput 30.47 examples/s; projected remaining 1.01h\n"}
+,{"stream_name":"stdout","time":3789.736170112,"data":"Update 2980/6428, loss=1.09017, grad_norm=9.5545\n"}
+,{"stream_name":"stdout","time":3789.736606302,"data":"Throughput 30.57 examples/s; projected remaining 1.00h\n"}
+,{"stream_name":"stdout","time":3810.609832288,"data":"Update 3000/6428, loss=1.38102, grad_norm=10.3664\n"}
+,{"stream_name":"stdout","time":3810.610209568,"data":"Throughput 30.64 examples/s; projected remaining 0.99h\n"}
+,{"stream_name":"stdout","time":3811.215431937,"data":"Checkpoint saved: 3000/6428\n"}
+,{"stream_name":"stdout","time":3832.519327521,"data":"Update 3020/6428, loss=1.07372, grad_norm=8.2765\n"}
+,{"stream_name":"stdout","time":3832.519672361,"data":"Throughput 29.23 examples/s; projected remaining 1.04h\n"}
+,{"stream_name":"stdout","time":3853.793382337,"data":"Update 3040/6428, loss=1.20850, grad_norm=8.6716\n"}
+,{"stream_name":"stdout","time":3853.793798467,"data":"Throughput 30.06 examples/s; projected remaining 1.00h\n"}
+,{"stream_name":"stdout","time":3876.55744697,"data":"Update 3060/6428, loss=1.08292, grad_norm=8.6922\n"}
+,{"stream_name":"stdout","time":3876.55770663,"data":"Throughput 28.13 examples/s; projected remaining 1.06h\n"}
+,{"stream_name":"stdout","time":3900.734813888,"data":"Update 3080/6428, loss=1.16532, grad_norm=7.1241\n"}
+,{"stream_name":"stdout","time":3900.735071128,"data":"Throughput 26.46 examples/s; projected remaining 1.12h\n"}
+,{"stream_name":"stdout","time":3924.781035491,"data":"Update 3100/6428, loss=1.35870, grad_norm=11.3887\n"}
+,{"stream_name":"stdout","time":3924.781430481,"data":"Throughput 26.63 examples/s; projected remaining 1.11h\n"}
+,{"stream_name":"stdout","time":3925.329200547,"data":"Checkpoint saved: 3100/6428\n"}
+,{"stream_name":"stdout","time":3947.352427556,"data":"Update 3120/6428, loss=1.47878, grad_norm=10.1142\n"}
+,{"stream_name":"stdout","time":3947.352811376,"data":"Throughput 28.34 examples/s; projected remaining 1.04h\n"}
+,{"stream_name":"stdout","time":3969.377163225,"data":"Update 3140/6428, loss=1.20697, grad_norm=11.7003\n"}
+,{"stream_name":"stdout","time":3969.377550135,"data":"Throughput 29.08 examples/s; projected remaining 1.01h\n"}
+,{"stream_name":"stdout","time":3991.427318391,"data":"Update 3160/6428, loss=1.39023, grad_norm=9.1086\n"}
+,{"stream_name":"stdout","time":3991.427337391,"data":"Throughput 29.01 examples/s; projected remaining 1.00h\n"}
+,{"stream_name":"stdout","time":4013.461573199,"data":"Update 3180/6428, loss=1.17242, grad_norm=6.6973\n"}
+,{"stream_name":"stdout","time":4013.461921539,"data":"Throughput 29.06 examples/s; projected remaining 0.99h\n"}
+,{"stream_name":"stdout","time":4035.203411971,"data":"Update 3200/6428, loss=1.28006, grad_norm=8.4505\n"}
+,{"stream_name":"stdout","time":4035.203753081,"data":"Throughput 29.42 examples/s; projected remaining 0.98h\n"}
+,{"stream_name":"stdout","time":4035.831773757,"data":"Checkpoint saved: 3200/6428\n"}
+,{"stream_name":"stdout","time":4057.56546877,"data":"Update 3220/6428, loss=1.35827, grad_norm=8.4405\n"}
+,{"stream_name":"stdout","time":4057.56576266,"data":"Throughput 28.64 examples/s; projected remaining 1.00h\n"}
+,{"stream_name":"stdout","time":4079.195512485,"data":"Update 3240/6428, loss=1.22462, grad_norm=7.9829\n"}
+,{"stream_name":"stdout","time":4079.195974755,"data":"Throughput 29.57 examples/s; projected remaining 0.96h\n"}
+,{"stream_name":"stdout","time":4100.879669644,"data":"Update 3260/6428, loss=1.34460, grad_norm=8.0771\n"}
+,{"stream_name":"stdout","time":4100.880106474,"data":"Throughput 29.53 examples/s; projected remaining 0.95h\n"}
+,{"stream_name":"stdout","time":4122.575613702,"data":"Update 3280/6428, loss=1.29288, grad_norm=10.6376\n"}
+,{"stream_name":"stdout","time":4122.575959731,"data":"Throughput 29.48 examples/s; projected remaining 0.95h\n"}
+,{"stream_name":"stdout","time":4144.360300248,"data":"Update 3300/6428, loss=1.15634, grad_norm=8.0306\n"}
+,{"stream_name":"stdout","time":4144.360824708,"data":"Throughput 29.40 examples/s; projected remaining 0.95h\n"}
+,{"stream_name":"stdout","time":4144.976029817,"data":"Checkpoint saved: 3300/6428\n"}
+,{"stream_name":"stdout","time":4168.974551925,"data":"Update 3320/6428, loss=1.46922, grad_norm=8.1302\n"}
+,{"stream_name":"stdout","time":4168.974883325,"data":"Throughput 25.99 examples/s; projected remaining 1.06h\n"}
+,{"stream_name":"stdout","time":4193.058320414,"data":"Update 3340/6428, loss=1.25200, grad_norm=9.9394\n"}
+,{"stream_name":"stdout","time":4193.058687534,"data":"Throughput 26.59 examples/s; projected remaining 1.03h\n"}
+,{"stream_name":"stdout","time":4217.025293206,"data":"Update 3360/6428, loss=1.20523, grad_norm=9.4228\n"}
+,{"stream_name":"stdout","time":4217.025736086,"data":"Throughput 26.69 examples/s; projected remaining 1.02h\n"}
+,{"stream_name":"stdout","time":4241.080424578,"data":"Update 3380/6428, loss=1.45230, grad_norm=11.2068\n"}
+,{"stream_name":"stdout","time":4241.080451098,"data":"Throughput 26.62 examples/s; projected remaining 1.02h\n"}
+,{"stream_name":"stdout","time":4265.189384234,"data":"Update 3400/6428, loss=1.31097, grad_norm=7.3693\n"}
+,{"stream_name":"stdout","time":4265.189876014,"data":"Throughput 26.53 examples/s; projected remaining 1.01h\n"}
+,{"stream_name":"stdout","time":4265.763751997,"data":"Checkpoint saved: 3400/6428\n"}
+,{"stream_name":"stdout","time":4290.524030496,"data":"Update 3420/6428, loss=1.01658, grad_norm=7.3087\n"}
+,{"stream_name":"stdout","time":4290.524457016,"data":"Throughput 25.28 examples/s; projected remaining 1.06h\n"}
+,{"stream_name":"stdout","time":4315.24512858,"data":"Update 3440/6428, loss=1.12220, grad_norm=9.0093\n"}
+,{"stream_name":"stdout","time":4315.24538542,"data":"Throughput 25.87 examples/s; projected remaining 1.03h\n"}
+,{"stream_name":"stdout","time":4339.663702138,"data":"Update 3460/6428, loss=1.32503, grad_norm=7.4463\n"}
+,{"stream_name":"stdout","time":4339.664101258,"data":"Throughput 26.23 examples/s; projected remaining 1.01h\n"}
+,{"stream_name":"stdout","time":4363.858943617,"data":"Update 3480/6428, loss=1.47493, grad_norm=10.0565\n"}
+,{"stream_name":"stdout","time":4363.859289097,"data":"Throughput 26.44 examples/s; projected remaining 0.99h\n"}
+,{"stream_name":"stdout","time":4388.044563877,"data":"Update 3500/6428, loss=1.14189, grad_norm=7.8375\n"}
+,{"stream_name":"stdout","time":4388.044952217,"data":"Throughput 26.48 examples/s; projected remaining 0.98h\n"}
+,{"stream_name":"stdout","time":4388.681847731,"data":"Checkpoint saved: 3500/6428\n"}
+,{"stream_name":"stdout","time":4412.798579748,"data":"Update 3520/6428, loss=1.18881, grad_norm=7.7940\n"}
+,{"stream_name":"stdout","time":4412.798926738,"data":"Throughput 25.84 examples/s; projected remaining 1.00h\n"}
+,{"stream_name":"stdout","time":4436.919910025,"data":"Update 3540/6428, loss=0.93169, grad_norm=5.1870\n"}
+,{"stream_name":"stdout","time":4436.920322465,"data":"Throughput 26.55 examples/s; projected remaining 0.97h\n"}
+,{"stream_name":"stdout","time":4461.178795427,"data":"Update 3560/6428, loss=1.29927, grad_norm=10.2883\n"}
+,{"stream_name":"stdout","time":4461.179170827,"data":"Throughput 26.37 examples/s; projected remaining 0.97h\n"}
+,{"stream_name":"stdout","time":4485.191070835,"data":"Update 3580/6428, loss=1.34645, grad_norm=9.2537\n"}
+,{"stream_name":"stdout","time":4485.191613175,"data":"Throughput 26.67 examples/s; projected remaining 0.95h\n"}
+,{"stream_name":"stdout","time":4509.073849657,"data":"Update 3600/6428, loss=1.30524, grad_norm=8.6076\n"}
+,{"stream_name":"stdout","time":4509.074201907,"data":"Throughput 26.78 examples/s; projected remaining 0.94h\n"}
+,{"stream_name":"stdout","time":4509.689418663,"data":"Checkpoint saved: 3600/6428\n"}
+,{"stream_name":"stdout","time":4533.732011698,"data":"Update 3620/6428, loss=1.09308, grad_norm=9.3233\n"}
+,{"stream_name":"stdout","time":4533.732390748,"data":"Throughput 25.97 examples/s; projected remaining 0.96h\n"}
+,{"stream_name":"stdout","time":4558.225881756,"data":"Update 3640/6428, loss=1.27259, grad_norm=10.3779\n"}
+,{"stream_name":"stdout","time":4558.226196746,"data":"Throughput 26.11 examples/s; projected remaining 0.95h\n"}
+,{"stream_name":"stdout","time":4582.810208274,"data":"Update 3660/6428, loss=1.02790, grad_norm=7.8556\n"}
+,{"stream_name":"stdout","time":4582.810608684,"data":"Throughput 26.05 examples/s; projected remaining 0.94h\n"}
+,{"stream_name":"stdout","time":4607.218164161,"data":"Update 3680/6428, loss=1.01894, grad_norm=7.8858\n"}
+,{"stream_name":"stdout","time":4607.218588741,"data":"Throughput 26.21 examples/s; projected remaining 0.93h\n"}
+,{"stream_name":"stdout","time":4631.398641452,"data":"Update 3700/6428, loss=1.22362, grad_norm=10.1670\n"}
+,{"stream_name":"stdout","time":4631.399045022,"data":"Throughput 26.48 examples/s; projected remaining 0.92h\n"}
+,{"stream_name":"stdout","time":4631.976381722,"data":"Checkpoint saved: 3700/6428\n"}
+,{"stream_name":"stdout","time":4656.281743689,"data":"Update 3720/6428, loss=1.65322, grad_norm=11.2934\n"}
+,{"stream_name":"stdout","time":4656.282012949,"data":"Throughput 25.70 examples/s; projected remaining 0.94h\n"}
+,{"stream_name":"stdout","time":4680.647449891,"data":"Update 3740/6428, loss=1.31116, grad_norm=8.1851\n"}
+,{"stream_name":"stdout","time":4680.64782374,"data":"Throughput 26.28 examples/s; projected remaining 0.91h\n"}
+,{"stream_name":"stdout","time":4704.977857376,"data":"Update 3760/6428, loss=1.04378, grad_norm=6.7388\n"}
+,{"stream_name":"stdout","time":4704.978128405,"data":"Throughput 26.29 examples/s; projected remaining 0.90h\n"}
+,{"stream_name":"stdout","time":4729.402504871,"data":"Update 3780/6428, loss=1.28180, grad_norm=9.0944\n"}
+,{"stream_name":"stdout","time":4729.402906251,"data":"Throughput 26.22 examples/s; projected remaining 0.90h\n"}
+,{"stream_name":"stdout","time":4753.68971952,"data":"Update 3800/6428, loss=1.34799, grad_norm=10.3234\n"}
+,{"stream_name":"stdout","time":4753.69002827,"data":"Throughput 26.33 examples/s; projected remaining 0.89h\n"}
+,{"stream_name":"stdout","time":4754.308191326,"data":"Checkpoint saved: 3800/6428\n"}
+,{"stream_name":"stdout","time":4778.230035223,"data":"Update 3820/6428, loss=1.27583, grad_norm=8.7610\n"}
+,{"stream_name":"stdout","time":4778.230386223,"data":"Throughput 26.10 examples/s; projected remaining 0.89h\n"}
+,{"stream_name":"stdout","time":4801.715959966,"data":"Update 3840/6428, loss=1.17127, grad_norm=5.9762\n"}
+,{"stream_name":"stdout","time":4801.716366436,"data":"Throughput 27.23 examples/s; projected remaining 0.84h\n"}
+,{"stream_name":"stdout","time":4824.647173467,"data":"Update 3860/6428, loss=1.26735, grad_norm=9.8284\n"}
+,{"stream_name":"stdout","time":4824.647741297,"data":"Throughput 27.93 examples/s; projected remaining 0.82h\n"}
+,{"stream_name":"stdout","time":4847.731827072,"data":"Update 3880/6428, loss=1.18644, grad_norm=9.3374\n"}
+,{"stream_name":"stdout","time":4847.732135662,"data":"Throughput 27.70 examples/s; projected remaining 0.82h\n"}
+,{"stream_name":"stdout","time":4871.55259148,"data":"Update 3900/6428, loss=1.14447, grad_norm=8.7144\n"}
+,{"stream_name":"stdout","time":4871.55307388,"data":"Throughput 26.88 examples/s; projected remaining 0.84h\n"}
+,{"stream_name":"stdout","time":4872.204856752,"data":"Checkpoint saved: 3900/6428\n"}
+,{"stream_name":"stdout","time":4896.490623482,"data":"Update 3920/6428, loss=1.15764, grad_norm=9.2103\n"}
+,{"stream_name":"stdout","time":4896.491006982,"data":"Throughput 25.65 examples/s; projected remaining 0.87h\n"}
+,{"stream_name":"stdout","time":4920.840103245,"data":"Update 3940/6428, loss=1.51420, grad_norm=10.8266\n"}
+,{"stream_name":"stdout","time":4920.840594515,"data":"Throughput 26.30 examples/s; projected remaining 0.84h\n"}
+,{"stream_name":"stdout","time":4945.015569486,"data":"Update 3960/6428, loss=1.12397, grad_norm=8.0711\n"}
+,{"stream_name":"stdout","time":4945.015945006,"data":"Throughput 26.46 examples/s; projected remaining 0.83h\n"}
+,{"stream_name":"stdout","time":4969.25608876,"data":"Update 3980/6428, loss=1.28491, grad_norm=8.5385\n"}
+,{"stream_name":"stdout","time":4969.25646146,"data":"Throughput 26.42 examples/s; projected remaining 0.82h\n"}
+,{"stream_name":"stdout","time":4992.915783885,"data":"Update 4000/6428, loss=1.49335, grad_norm=10.0081\n"}
+,{"stream_name":"stdout","time":4992.916193045,"data":"Throughput 27.03 examples/s; projected remaining 0.80h\n"}
+,{"stream_name":"stdout","time":4993.503781464,"data":"Checkpoint saved: 4000/6428\n"}
+,{"stream_name":"stdout","time":5016.790742608,"data":"Update 4020/6428, loss=1.43800, grad_norm=9.5097\n"}
+,{"stream_name":"stdout","time":5016.791112777,"data":"Throughput 26.83 examples/s; projected remaining 0.80h\n"}
+,{"stream_name":"stdout","time":5040.903908845,"data":"Update 4040/6428, loss=1.14399, grad_norm=10.6328\n"}
+,{"stream_name":"stdout","time":5040.904275825,"data":"Throughput 26.52 examples/s; projected remaining 0.80h\n"}
+,{"stream_name":"stdout","time":5064.998220285,"data":"Update 4060/6428, loss=1.18524, grad_norm=7.7972\n"}
+,{"stream_name":"stdout","time":5064.998616985,"data":"Throughput 26.58 examples/s; projected remaining 0.79h\n"}
+,{"stream_name":"stdout","time":5089.081418196,"data":"Update 4080/6428, loss=1.27529, grad_norm=10.1481\n"}
+,{"stream_name":"stdout","time":5089.081729645,"data":"Throughput 26.56 examples/s; projected remaining 0.79h\n"}
+,{"stream_name":"stdout","time":5113.167470006,"data":"Update 4100/6428, loss=1.20433, grad_norm=9.1242\n"}
+,{"stream_name":"stdout","time":5113.167751046,"data":"Throughput 26.59 examples/s; projected remaining 0.78h\n"}
+,{"stream_name":"stdout","time":5113.781498792,"data":"Checkpoint saved: 4100/6428\n"}
+,{"stream_name":"stdout","time":5138.200895048,"data":"Update 4120/6428, loss=1.12260, grad_norm=9.1521\n"}
+,{"stream_name":"stdout","time":5138.201290258,"data":"Throughput 25.55 examples/s; projected remaining 0.80h\n"}
+,{"stream_name":"stdout","time":5162.508892745,"data":"Update 4140/6428, loss=1.11232, grad_norm=9.3798\n"}
+,{"stream_name":"stdout","time":5162.509267775,"data":"Throughput 26.35 examples/s; projected remaining 0.77h\n"}
+,{"stream_name":"stdout","time":5186.681484747,"data":"Update 4160/6428, loss=1.19880, grad_norm=11.4191\n"}
+,{"stream_name":"stdout","time":5186.681825656,"data":"Throughput 26.46 examples/s; projected remaining 0.76h\n"}
+,{"stream_name":"stdout","time":5211.22037128,"data":"Update 4180/6428, loss=1.29353, grad_norm=7.7191\n"}
+,{"stream_name":"stdout","time":5211.22072824,"data":"Throughput 26.10 examples/s; projected remaining 0.77h\n"}
+,{"stream_name":"stdout","time":5235.330524728,"data":"Update 4200/6428, loss=1.14898, grad_norm=7.4429\n"}
+,{"stream_name":"stdout","time":5235.330952148,"data":"Throughput 26.53 examples/s; projected remaining 0.75h\n"}
+,{"stream_name":"stdout","time":5235.968880501,"data":"Checkpoint saved: 4200/6428\n"}
+,{"stream_name":"stdout","time":5260.26280544,"data":"Update 4220/6428, loss=1.26992, grad_norm=9.3356\n"}
+,{"stream_name":"stdout","time":5260.26311721,"data":"Throughput 25.69 examples/s; projected remaining 0.76h\n"}
+,{"stream_name":"stdout","time":5284.773466376,"data":"Update 4240/6428, loss=1.12852, grad_norm=8.3546\n"}
+,{"stream_name":"stdout","time":5284.773794916,"data":"Throughput 26.09 examples/s; projected remaining 0.75h\n"}
+,{"stream_name":"stdout","time":5308.747884948,"data":"Update 4260/6428, loss=1.22548, grad_norm=11.2345\n"}
+,{"stream_name":"stdout","time":5308.748304088,"data":"Throughput 26.71 examples/s; projected remaining 0.72h\n"}
+,{"stream_name":"stdout","time":5332.741988758,"data":"Update 4280/6428, loss=1.07432, grad_norm=8.7329\n"}
+,{"stream_name":"stdout","time":5332.742226098,"data":"Throughput 26.65 examples/s; projected remaining 0.72h\n"}
+,{"stream_name":"stdout","time":5356.903973879,"data":"Update 4300/6428, loss=1.15037, grad_norm=9.2985\n"}
+,{"stream_name":"stdout","time":5356.904482739,"data":"Throughput 26.51 examples/s; projected remaining 0.71h\n"}
+,{"stream_name":"stdout","time":5357.480593425,"data":"Checkpoint saved: 4300/6428\n"}
+,{"stream_name":"stdout","time":5381.658073421,"data":"Update 4320/6428, loss=1.51895, grad_norm=9.1401\n"}
+,{"stream_name":"stdout","time":5381.658401801,"data":"Throughput 25.83 examples/s; projected remaining 0.73h\n"}
+,{"stream_name":"stdout","time":5405.800097161,"data":"Update 4340/6428, loss=1.20110, grad_norm=9.6866\n"}
+,{"stream_name":"stdout","time":5405.800553411,"data":"Throughput 26.53 examples/s; projected remaining 0.70h\n"}
+,{"stream_name":"stdout","time":5429.801040325,"data":"Update 4360/6428, loss=1.04770, grad_norm=7.7622\n"}
+,{"stream_name":"stdout","time":5429.801320005,"data":"Throughput 26.65 examples/s; projected remaining 0.69h\n"}
+,{"stream_name":"stdout","time":5453.880253651,"data":"Update 4380/6428, loss=1.27065, grad_norm=6.9206\n"}
+,{"stream_name":"stdout","time":5453.8806739,"data":"Throughput 26.60 examples/s; projected remaining 0.68h\n"}
+,{"stream_name":"stdout","time":5477.786333523,"data":"Update 4400/6428, loss=1.28435, grad_norm=9.2475\n"}
+,{"stream_name":"stdout","time":5477.786765813,"data":"Throughput 26.75 examples/s; projected remaining 0.67h\n"}
+,{"stream_name":"stdout","time":5478.44889942,"data":"Checkpoint saved: 4400/6428\n"}
+,{"stream_name":"stdout","time":5502.649381335,"data":"Update 4420/6428, loss=1.05589, grad_norm=10.0483\n"}
+,{"stream_name":"stdout","time":5502.649729565,"data":"Throughput 25.76 examples/s; projected remaining 0.69h\n"}
+,{"stream_name":"stdout","time":5526.608266562,"data":"Update 4440/6428, loss=1.11835, grad_norm=7.1592\n"}
+,{"stream_name":"stdout","time":5526.608660742,"data":"Throughput 26.69 examples/s; projected remaining 0.66h\n"}
+,{"stream_name":"stdout","time":5550.854650132,"data":"Update 4460/6428, loss=1.07482, grad_norm=7.2814\n"}
+,{"stream_name":"stdout","time":5550.855209972,"data":"Throughput 26.41 examples/s; projected remaining 0.66h\n"}
+,{"stream_name":"stdout","time":5575.062301516,"data":"Update 4480/6428, loss=1.50327, grad_norm=8.5892\n"}
+,{"stream_name":"stdout","time":5575.062637516,"data":"Throughput 26.42 examples/s; projected remaining 0.66h\n"}
+,{"stream_name":"stdout","time":5599.361026191,"data":"Update 4500/6428, loss=1.11635, grad_norm=8.7258\n"}
+,{"stream_name":"stdout","time":5599.361462271,"data":"Throughput 26.36 examples/s; projected remaining 0.65h\n"}
+,{"stream_name":"stdout","time":5599.959600005,"data":"Checkpoint saved: 4500/6428\n"}
+,{"stream_name":"stdout","time":5624.294664027,"data":"Update 4520/6428, loss=1.15340, grad_norm=7.6011\n"}
+,{"stream_name":"stdout","time":5624.295039647,"data":"Throughput 25.65 examples/s; projected remaining 0.66h\n"}
+,{"stream_name":"stdout","time":5648.626693679,"data":"Update 4540/6428, loss=1.44712, grad_norm=9.7943\n"}
+,{"stream_name":"stdout","time":5648.627043119,"data":"Throughput 26.32 examples/s; projected remaining 0.64h\n"}
+,{"stream_name":"stdout","time":5672.798143106,"data":"Update 4560/6428, loss=1.16908, grad_norm=10.5340\n"}
+,{"stream_name":"stdout","time":5672.798549816,"data":"Throughput 26.46 examples/s; projected remaining 0.63h\n"}
+,{"stream_name":"stdout","time":5697.083057623,"data":"Update 4580/6428, loss=1.03880, grad_norm=9.1854\n"}
+,{"stream_name":"stdout","time":5697.083457412,"data":"Throughput 26.38 examples/s; projected remaining 0.62h\n"}
+,{"stream_name":"stdout","time":5721.301494065,"data":"Update 4600/6428, loss=1.28428, grad_norm=9.2528\n"}
+,{"stream_name":"stdout","time":5721.301858765,"data":"Throughput 26.40 examples/s; projected remaining 0.62h\n"}
+,{"stream_name":"stdout","time":5721.921014677,"data":"Checkpoint saved: 4600/6428\n"}
+,{"stream_name":"stdout","time":5746.23793561,"data":"Update 4620/6428, loss=1.39827, grad_norm=8.1545\n"}
+,{"stream_name":"stdout","time":5746.2382761,"data":"Throughput 25.68 examples/s; projected remaining 0.63h\n"}
+,{"stream_name":"stdout","time":5770.413396447,"data":"Update 4640/6428, loss=1.54420, grad_norm=8.4310\n"}
+,{"stream_name":"stdout","time":5770.413729507,"data":"Throughput 26.45 examples/s; projected remaining 0.60h\n"}
+,{"stream_name":"stdout","time":5794.706148353,"data":"Update 4660/6428, loss=1.50343, grad_norm=9.0909\n"}
+,{"stream_name":"stdout","time":5794.706614703,"data":"Throughput 26.37 examples/s; projected remaining 0.60h\n"}
+,{"stream_name":"stdout","time":5818.427378443,"data":"Update 4680/6428, loss=1.45326, grad_norm=8.9567\n"}
+,{"stream_name":"stdout","time":5818.427705643,"data":"Throughput 26.96 examples/s; projected remaining 0.58h\n"}
+,{"stream_name":"stdout","time":5842.218138556,"data":"Update 4700/6428, loss=0.96875, grad_norm=6.5271\n"}
+,{"stream_name":"stdout","time":5842.218583276,"data":"Throughput 26.92 examples/s; projected remaining 0.57h\n"}
+,{"stream_name":"stdout","time":5842.757416145,"data":"Checkpoint saved: 4700/6428\n"}
+,{"stream_name":"stdout","time":5866.914627144,"data":"Update 4720/6428, loss=1.02616, grad_norm=7.1654\n"}
+,{"stream_name":"stdout","time":5866.915012733,"data":"Throughput 25.90 examples/s; projected remaining 0.59h\n"}
+,{"stream_name":"stdout","time":5890.98526668,"data":"Update 4740/6428, loss=1.10978, grad_norm=6.2710\n"}
+,{"stream_name":"stdout","time":5890.98572463,"data":"Throughput 26.61 examples/s; projected remaining 0.56h\n"}
+,{"stream_name":"stdout","time":5914.901443842,"data":"Update 4760/6428, loss=0.96875, grad_norm=9.1268\n"}
+,{"stream_name":"stdout","time":5914.901759632,"data":"Throughput 26.74 examples/s; projected remaining 0.55h\n"}
+,{"stream_name":"stdout","time":5938.830499292,"data":"Update 4780/6428, loss=1.19137, grad_norm=8.2674\n"}
+,{"stream_name":"stdout","time":5938.830900252,"data":"Throughput 26.77 examples/s; projected remaining 0.55h\n"}
+,{"stream_name":"stdout","time":5962.655816962,"data":"Update 4800/6428, loss=1.22241, grad_norm=9.0280\n"}
+,{"stream_name":"stdout","time":5962.656138102,"data":"Throughput 26.84 examples/s; projected remaining 0.54h\n"}
+,{"stream_name":"stdout","time":5963.234454147,"data":"Checkpoint saved: 4800/6428\n"}
+,{"stream_name":"stdout","time":5987.173135996,"data":"Update 4820/6428, loss=1.16881, grad_norm=7.5610\n"}
+,{"stream_name":"stdout","time":5987.173602866,"data":"Throughput 26.12 examples/s; projected remaining 0.55h\n"}
+,{"stream_name":"stdout","time":6010.858076739,"data":"Update 4840/6428, loss=1.16782, grad_norm=7.8565\n"}
+,{"stream_name":"stdout","time":6010.858488999,"data":"Throughput 27.00 examples/s; projected remaining 0.52h\n"}
+,{"stream_name":"stdout","time":6033.795633573,"data":"Update 4860/6428, loss=1.33962, grad_norm=7.8045\n"}
+,{"stream_name":"stdout","time":6033.796082393,"data":"Throughput 27.93 examples/s; projected remaining 0.50h\n"}
+,{"stream_name":"stdout","time":6056.639653756,"data":"Update 4880/6428, loss=1.16781, grad_norm=7.5452\n"}
+,{"stream_name":"stdout","time":6056.640009506,"data":"Throughput 27.99 examples/s; projected remaining 0.49h\n"}
+,{"stream_name":"stdout","time":6079.618350486,"data":"Update 4900/6428, loss=1.04705, grad_norm=7.9985\n"}
+,{"stream_name":"stdout","time":6079.618705156,"data":"Throughput 27.87 examples/s; projected remaining 0.49h\n"}
+,{"stream_name":"stdout","time":6080.189476712,"data":"Checkpoint saved: 4900/6428\n"}
+,{"stream_name":"stdout","time":6103.096659319,"data":"Update 4920/6428, loss=1.16383, grad_norm=7.8536\n"}
+,{"stream_name":"stdout","time":6103.097006119,"data":"Throughput 27.24 examples/s; projected remaining 0.49h\n"}
+,{"stream_name":"stdout","time":6127.001629251,"data":"Update 4940/6428, loss=1.24932, grad_norm=7.9361\n"}
+,{"stream_name":"stdout","time":6127.002038211,"data":"Throughput 26.79 examples/s; projected remaining 0.49h\n"}
+,{"stream_name":"stdout","time":6150.815203502,"data":"Update 4960/6428, loss=1.39395, grad_norm=10.4949\n"}
+,{"stream_name":"stdout","time":6150.815572272,"data":"Throughput 26.85 examples/s; projected remaining 0.49h\n"}
+,{"stream_name":"stdout","time":6174.644528062,"data":"Update 4980/6428, loss=1.17815, grad_norm=8.0955\n"}
+,{"stream_name":"stdout","time":6174.644990742,"data":"Throughput 26.88 examples/s; projected remaining 0.48h\n"}
+,{"stream_name":"stdout","time":6198.510406738,"data":"Update 5000/6428, loss=1.11694, grad_norm=8.9519\n"}
+,{"stream_name":"stdout","time":6198.510620617,"data":"Throughput 26.79 examples/s; projected remaining 0.47h\n"}
+,{"stream_name":"stdout","time":6199.176212615,"data":"Checkpoint saved: 5000/6428\n"}
+,{"stream_name":"stdout","time":6222.999992175,"data":"Update 5020/6428, loss=1.49537, grad_norm=7.9185\n"}
+,{"stream_name":"stdout","time":6223.000338415,"data":"Throughput 26.15 examples/s; projected remaining 0.48h\n"}
+,{"stream_name":"stdout","time":6247.105390678,"data":"Update 5040/6428, loss=1.49490, grad_norm=10.2315\n"}
+,{"stream_name":"stdout","time":6247.105757978,"data":"Throughput 26.53 examples/s; projected remaining 0.47h\n"}
+,{"stream_name":"stdout","time":6271.150735217,"data":"Update 5060/6428, loss=1.15067, grad_norm=8.4997\n"}
+,{"stream_name":"stdout","time":6271.151119177,"data":"Throughput 26.64 examples/s; projected remaining 0.46h\n"}
+,{"stream_name":"stdout","time":6295.176717098,"data":"Update 5080/6428, loss=1.13093, grad_norm=7.3521\n"}
+,{"stream_name":"stdout","time":6295.176998188,"data":"Throughput 26.61 examples/s; projected remaining 0.45h\n"}
+,{"stream_name":"stdout","time":6319.524652969,"data":"Update 5100/6428, loss=1.18500, grad_norm=9.0856\n"}
+,{"stream_name":"stdout","time":6319.525061649,"data":"Throughput 26.31 examples/s; projected remaining 0.45h\n"}
+,{"stream_name":"stdout","time":6320.118016783,"data":"Checkpoint saved: 5100/6428\n"}
+,{"stream_name":"stdout","time":6344.346166555,"data":"Update 5120/6428, loss=0.94258, grad_norm=7.7151\n"}
+,{"stream_name":"stdout","time":6344.346447485,"data":"Throughput 25.76 examples/s; projected remaining 0.45h\n"}
+,{"stream_name":"stdout","time":6368.549439129,"data":"Update 5140/6428, loss=0.80069, grad_norm=7.4611\n"}
+,{"stream_name":"stdout","time":6368.549811649,"data":"Throughput 26.46 examples/s; projected remaining 0.43h\n"}
+,{"stream_name":"stdout","time":6392.550288047,"data":"Update 5160/6428, loss=1.15372, grad_norm=8.7833\n"}
+,{"stream_name":"stdout","time":6392.550574287,"data":"Throughput 26.64 examples/s; projected remaining 0.42h\n"}
+,{"stream_name":"stdout","time":6416.495679089,"data":"Update 5180/6428, loss=1.02422, grad_norm=7.2062\n"}
+,{"stream_name":"stdout","time":6416.496052499,"data":"Throughput 26.75 examples/s; projected remaining 0.41h\n"}
+,{"stream_name":"stdout","time":6440.452989351,"data":"Update 5200/6428, loss=1.40976, grad_norm=10.9221\n"}
+,{"stream_name":"stdout","time":6440.453369861,"data":"Throughput 26.69 examples/s; projected remaining 0.41h\n"}
+,{"stream_name":"stdout","time":6441.060158254,"data":"Checkpoint saved: 5200/6428\n"}
+,{"stream_name":"stdout","time":6465.139449714,"data":"Update 5220/6428, loss=1.30182, grad_norm=9.0231\n"}
+,{"stream_name":"stdout","time":6465.139792874,"data":"Throughput 25.95 examples/s; projected remaining 0.41h\n"}
+,{"stream_name":"stdout","time":6488.931975571,"data":"Update 5240/6428, loss=1.16140, grad_norm=6.2054\n"}
+,{"stream_name":"stdout","time":6488.932259621,"data":"Throughput 26.88 examples/s; projected remaining 0.39h\n"}
+,{"stream_name":"stdout","time":6512.792250892,"data":"Update 5260/6428, loss=1.30869, grad_norm=10.0604\n"}
+,{"stream_name":"stdout","time":6512.792611962,"data":"Throughput 26.85 examples/s; projected remaining 0.39h\n"}
+,{"stream_name":"stdout","time":6536.68570939,"data":"Update 5280/6428, loss=1.05848, grad_norm=7.6748\n"}
+,{"stream_name":"stdout","time":6536.68612421,"data":"Throughput 26.76 examples/s; projected remaining 0.38h\n"}
+,{"stream_name":"stdout","time":6560.469336987,"data":"Update 5300/6428, loss=0.86098, grad_norm=9.4005\n"}
+,{"stream_name":"stdout","time":6560.469891858,"data":"Throughput 26.93 examples/s; projected remaining 0.37h\n"}
+,{"stream_name":"stdout","time":6561.043897434,"data":"Checkpoint saved: 5300/6428\n"}
+,{"stream_name":"stdout","time":6585.176119599,"data":"Update 5320/6428, loss=1.42813, grad_norm=7.7281\n"}
+,{"stream_name":"stdout","time":6585.176481899,"data":"Throughput 25.88 examples/s; projected remaining 0.38h\n"}
+,{"stream_name":"stdout","time":6608.749988416,"data":"Update 5340/6428, loss=0.94032, grad_norm=8.0714\n"}
+,{"stream_name":"stdout","time":6608.750441656,"data":"Throughput 27.17 examples/s; projected remaining 0.36h\n"}
+,{"stream_name":"stdout","time":6632.283029538,"data":"Update 5360/6428, loss=1.31906, grad_norm=8.7167\n"}
+,{"stream_name":"stdout","time":6632.283384497,"data":"Throughput 27.17 examples/s; projected remaining 0.35h\n"}
+,{"stream_name":"stdout","time":6656.028344449,"data":"Update 5380/6428, loss=1.21654, grad_norm=8.0089\n"}
+,{"stream_name":"stdout","time":6656.028707439,"data":"Throughput 26.98 examples/s; projected remaining 0.35h\n"}
+,{"stream_name":"stdout","time":6679.427476423,"data":"Update 5400/6428, loss=1.21934, grad_norm=7.5834\n"}
+,{"stream_name":"stdout","time":6679.427773453,"data":"Throughput 27.33 examples/s; projected remaining 0.33h\n"}
+,{"stream_name":"stdout","time":6680.077914472,"data":"Checkpoint saved: 5400/6428\n"}
+,{"stream_name":"stdout","time":6703.459416477,"data":"Update 5420/6428, loss=0.90063, grad_norm=5.6950\n"}
+,{"stream_name":"stdout","time":6703.459879107,"data":"Throughput 26.65 examples/s; projected remaining 0.34h\n"}
+,{"stream_name":"stdout","time":6725.880230392,"data":"Update 5440/6428, loss=1.13882, grad_norm=8.4419\n"}
+,{"stream_name":"stdout","time":6725.880651623,"data":"Throughput 28.52 examples/s; projected remaining 0.31h\n"}
+,{"stream_name":"stdout","time":6746.853482433,"data":"Update 5460/6428, loss=1.01123, grad_norm=6.0893\n"}
+,{"stream_name":"stdout","time":6746.853877983,"data":"Throughput 30.55 examples/s; projected remaining 0.28h\n"}
+,{"stream_name":"stdout","time":6767.64365149,"data":"Update 5480/6428, loss=1.13304, grad_norm=8.3678\n"}
+,{"stream_name":"stdout","time":6767.644060001,"data":"Throughput 30.75 examples/s; projected remaining 0.27h\n"}
+,{"stream_name":"stdout","time":6788.507740851,"data":"Update 5500/6428, loss=1.03522, grad_norm=7.5358\n"}
+,{"stream_name":"stdout","time":6788.508065441,"data":"Throughput 30.71 examples/s; projected remaining 0.27h\n"}
+,{"stream_name":"stdout","time":6789.05203549,"data":"Checkpoint saved: 5500/6428\n"}
+,{"stream_name":"stdout","time":6809.841007408,"data":"Update 5520/6428, loss=1.16098, grad_norm=9.3155\n"}
+,{"stream_name":"stdout","time":6809.841407148,"data":"Throughput 29.97 examples/s; projected remaining 0.27h\n"}
+,{"stream_name":"stdout","time":6830.983638443,"data":"Update 5540/6428, loss=1.15155, grad_norm=9.2131\n"}
+,{"stream_name":"stdout","time":6830.984095362,"data":"Throughput 30.30 examples/s; projected remaining 0.26h\n"}
+,{"stream_name":"stdout","time":6852.031843206,"data":"Update 5560/6428, loss=1.10097, grad_norm=6.6250\n"}
+,{"stream_name":"stdout","time":6852.032217706,"data":"Throughput 30.37 examples/s; projected remaining 0.25h\n"}
+,{"stream_name":"stdout","time":6872.887014687,"data":"Update 5580/6428, loss=1.34788, grad_norm=7.7606\n"}
+,{"stream_name":"stdout","time":6872.887414467,"data":"Throughput 30.72 examples/s; projected remaining 0.25h\n"}
+,{"stream_name":"stdout","time":6893.645751798,"data":"Update 5600/6428, loss=1.31302, grad_norm=10.4195\n"}
+,{"stream_name":"stdout","time":6893.646080018,"data":"Throughput 30.80 examples/s; projected remaining 0.24h\n"}
+,{"stream_name":"stdout","time":6894.232439503,"data":"Checkpoint saved: 5600/6428\n"}
+,{"stream_name":"stdout","time":6915.084253975,"data":"Update 5620/6428, loss=0.91504, grad_norm=7.2986\n"}
+,{"stream_name":"stdout","time":6915.084753585,"data":"Throughput 29.88 examples/s; projected remaining 0.24h\n"}
+,{"stream_name":"stdout","time":6935.956500914,"data":"Update 5640/6428, loss=0.94533, grad_norm=8.2097\n"}
+,{"stream_name":"stdout","time":6935.956806864,"data":"Throughput 30.63 examples/s; projected remaining 0.23h\n"}
+,{"stream_name":"stdout","time":6956.948306133,"data":"Update 5660/6428, loss=1.04508, grad_norm=10.0480\n"}
+,{"stream_name":"stdout","time":6956.948651683,"data":"Throughput 30.52 examples/s; projected remaining 0.22h\n"}
+,{"stream_name":"stdout","time":6978.263246591,"data":"Update 5680/6428, loss=1.27802, grad_norm=9.7099\n"}
+,{"stream_name":"stdout","time":6978.263600571,"data":"Throughput 30.00 examples/s; projected remaining 0.22h\n"}
+,{"stream_name":"stdout","time":7002.166318778,"data":"Update 5700/6428, loss=1.15480, grad_norm=8.5177\n"}
+,{"stream_name":"stdout","time":7002.166719588,"data":"Throughput 26.80 examples/s; projected remaining 0.24h\n"}
+,{"stream_name":"stdout","time":7002.744704594,"data":"Checkpoint saved: 5700/6428\n"}
+,{"stream_name":"stdout","time":7024.546057187,"data":"Update 5720/6428, loss=1.16605, grad_norm=8.4217\n"}
+,{"stream_name":"stdout","time":7024.546571367,"data":"Throughput 28.57 examples/s; projected remaining 0.22h\n"}
+,{"stream_name":"stdout","time":7046.526524893,"data":"Update 5740/6428, loss=0.98683, grad_norm=7.1847\n"}
+,{"stream_name":"stdout","time":7046.527243064,"data":"Throughput 29.17 examples/s; projected remaining 0.21h\n"}
+,{"stream_name":"stdout","time":7068.384326921,"data":"Update 5760/6428, loss=1.60008, grad_norm=11.5597\n"}
+,{"stream_name":"stdout","time":7068.384856831,"data":"Throughput 29.23 examples/s; projected remaining 0.20h\n"}
+,{"stream_name":"stdout","time":7090.318907682,"data":"Update 5780/6428, loss=1.33792, grad_norm=9.8413\n"}
+,{"stream_name":"stdout","time":7090.319834292,"data":"Throughput 29.23 examples/s; projected remaining 0.20h\n"}
+,{"stream_name":"stdout","time":7112.125316924,"data":"Update 5800/6428, loss=0.84148, grad_norm=6.6916\n"}
+,{"stream_name":"stdout","time":7112.125708944,"data":"Throughput 29.29 examples/s; projected remaining 0.19h\n"}
+,{"stream_name":"stdout","time":7112.70796839,"data":"Checkpoint saved: 5800/6428\n"}
+,{"stream_name":"stdout","time":7134.677240067,"data":"Update 5820/6428, loss=1.55096, grad_norm=8.7593\n"}
+,{"stream_name":"stdout","time":7134.677660257,"data":"Throughput 28.41 examples/s; projected remaining 0.19h\n"}
+,{"stream_name":"stdout","time":7156.396045378,"data":"Update 5840/6428, loss=1.12343, grad_norm=8.4895\n"}
+,{"stream_name":"stdout","time":7156.396423348,"data":"Throughput 29.44 examples/s; projected remaining 0.18h\n"}
+,{"stream_name":"stdout","time":7177.955318634,"data":"Update 5860/6428, loss=0.89452, grad_norm=7.5072\n"}
+,{"stream_name":"stdout","time":7177.955726684,"data":"Throughput 29.72 examples/s; projected remaining 0.17h\n"}
+,{"stream_name":"stdout","time":7199.632019158,"data":"Update 5880/6428, loss=0.91971, grad_norm=7.3162\n"}
+,{"stream_name":"stdout","time":7199.632421318,"data":"Throughput 29.49 examples/s; projected remaining 0.17h\n"}
+,{"stream_name":"stdout","time":7221.376884757,"data":"Update 5900/6428, loss=1.13592, grad_norm=7.9553\n"}
+,{"stream_name":"stdout","time":7221.377384407,"data":"Throughput 29.46 examples/s; projected remaining 0.16h\n"}
+,{"stream_name":"stdout","time":7221.921303566,"data":"Checkpoint saved: 5900/6428\n"}
+,{"stream_name":"stdout","time":7243.726838068,"data":"Update 5920/6428, loss=1.07707, grad_norm=7.8122\n"}
+,{"stream_name":"stdout","time":7243.726868688,"data":"Throughput 28.61 examples/s; projected remaining 0.16h\n"}
+,{"stream_name":"stdout","time":7265.32916854,"data":"Update 5940/6428, loss=1.17979, grad_norm=8.7765\n"}
+,{"stream_name":"stdout","time":7265.32963505,"data":"Throughput 29.65 examples/s; projected remaining 0.15h\n"}
+,{"stream_name":"stdout","time":7286.589698274,"data":"Update 5960/6428, loss=1.27099, grad_norm=8.8652\n"}
+,{"stream_name":"stdout","time":7286.590084644,"data":"Throughput 30.07 examples/s; projected remaining 0.14h\n"}
+,{"stream_name":"stdout","time":7307.638523737,"data":"Update 5980/6428, loss=1.31907, grad_norm=8.1469\n"}
+,{"stream_name":"stdout","time":7307.638885547,"data":"Throughput 30.44 examples/s; projected remaining 0.13h\n"}
+,{"stream_name":"stdout","time":7328.768747603,"data":"Update 6000/6428, loss=1.22805, grad_norm=7.4576\n"}
+,{"stream_name":"stdout","time":7328.769029773,"data":"Throughput 30.26 examples/s; projected remaining 0.13h\n"}
+,{"stream_name":"stdout","time":7329.43829071,"data":"Checkpoint saved: 6000/6428\n"}
+,{"stream_name":"stdout","time":7353.865488078,"data":"Update 6020/6428, loss=1.22968, grad_norm=10.8473\n"}
+,{"stream_name":"stdout","time":7353.865884418,"data":"Throughput 25.52 examples/s; projected remaining 0.14h\n"}
+,{"stream_name":"stdout","time":7377.910223861,"data":"Update 6040/6428, loss=1.22973, grad_norm=8.4274\n"}
+,{"stream_name":"stdout","time":7377.910554581,"data":"Throughput 26.59 examples/s; projected remaining 0.13h\n"}
+,{"stream_name":"stdout","time":7401.848800935,"data":"Update 6060/6428, loss=1.71665, grad_norm=10.3048\n"}
+,{"stream_name":"stdout","time":7401.849196525,"data":"Throughput 26.76 examples/s; projected remaining 0.12h\n"}
+,{"stream_name":"stdout","time":7425.837852963,"data":"Update 6080/6428, loss=1.48076, grad_norm=10.0777\n"}
+,{"stream_name":"stdout","time":7425.838225943,"data":"Throughput 26.65 examples/s; projected remaining 0.12h\n"}
+,{"stream_name":"stdout","time":7449.977404398,"data":"Update 6100/6428, loss=1.24100, grad_norm=9.7242\n"}
+,{"stream_name":"stdout","time":7449.977807498,"data":"Throughput 26.54 examples/s; projected remaining 0.11h\n"}
+,{"stream_name":"stdout","time":7450.607247126,"data":"Checkpoint saved: 6100/6428\n"}
+,{"stream_name":"stdout","time":7474.84927768,"data":"Update 6120/6428, loss=1.73775, grad_norm=10.2398\n"}
+,{"stream_name":"stdout","time":7474.849593289,"data":"Throughput 25.71 examples/s; projected remaining 0.11h\n"}
+,{"stream_name":"stdout","time":7499.001769361,"data":"Update 6140/6428, loss=1.08036, grad_norm=8.4728\n"}
+,{"stream_name":"stdout","time":7499.002224521,"data":"Throughput 26.53 examples/s; projected remaining 0.10h\n"}
+,{"stream_name":"stdout","time":7522.943903748,"data":"Update 6160/6428, loss=1.14332, grad_norm=8.1194\n"}
+,{"stream_name":"stdout","time":7522.944215939,"data":"Throughput 26.70 examples/s; projected remaining 0.09h\n"}
+,{"stream_name":"stdout","time":7546.984244229,"data":"Update 6180/6428, loss=1.08516, grad_norm=6.9114\n"}
+,{"stream_name":"stdout","time":7546.984650089,"data":"Throughput 26.65 examples/s; projected remaining 0.08h\n"}
+,{"stream_name":"stdout","time":7571.13583723,"data":"Update 6200/6428, loss=0.93180, grad_norm=7.3406\n"}
+,{"stream_name":"stdout","time":7571.136189179,"data":"Throughput 26.47 examples/s; projected remaining 0.08h\n"}
+,{"stream_name":"stdout","time":7571.760949458,"data":"Checkpoint saved: 6200/6428\n"}
+,{"stream_name":"stdout","time":7595.765057101,"data":"Update 6220/6428, loss=1.43822, grad_norm=9.8024\n"}
+,{"stream_name":"stdout","time":7595.765477761,"data":"Throughput 26.01 examples/s; projected remaining 0.07h\n"}
+,{"stream_name":"stdout","time":7619.838648699,"data":"Update 6240/6428, loss=0.96741, grad_norm=7.2336\n"}
+,{"stream_name":"stdout","time":7619.838949608,"data":"Throughput 26.56 examples/s; projected remaining 0.06h\n"}
+,{"stream_name":"stdout","time":7643.939401094,"data":"Update 6260/6428, loss=0.93770, grad_norm=8.1522\n"}
+,{"stream_name":"stdout","time":7643.939910954,"data":"Throughput 26.58 examples/s; projected remaining 0.06h\n"}
+,{"stream_name":"stdout","time":7667.848395845,"data":"Update 6280/6428, loss=1.07915, grad_norm=7.1608\n"}
+,{"stream_name":"stdout","time":7667.848787034,"data":"Throughput 26.74 examples/s; projected remaining 0.05h\n"}
+,{"stream_name":"stdout","time":7691.621410437,"data":"Update 6300/6428, loss=1.12916, grad_norm=7.9043\n"}
+,{"stream_name":"stdout","time":7691.621837486,"data":"Throughput 26.95 examples/s; projected remaining 0.04h\n"}
+,{"stream_name":"stdout","time":7692.227964547,"data":"Checkpoint saved: 6300/6428\n"}
+,{"stream_name":"stdout","time":7716.155713646,"data":"Update 6320/6428, loss=1.22410, grad_norm=9.5916\n"}
+,{"stream_name":"stdout","time":7716.156055766,"data":"Throughput 26.06 examples/s; projected remaining 0.04h\n"}
+,{"stream_name":"stdout","time":7740.140099621,"data":"Update 6340/6428, loss=1.10441, grad_norm=8.8995\n"}
+,{"stream_name":"stdout","time":7740.140443911,"data":"Throughput 26.71 examples/s; projected remaining 0.03h\n"}
+,{"stream_name":"stdout","time":7764.170397792,"data":"Update 6360/6428, loss=1.47022, grad_norm=7.7489\n"}
+,{"stream_name":"stdout","time":7764.170836872,"data":"Throughput 26.61 examples/s; projected remaining 0.02h\n"}
+,{"stream_name":"stdout","time":7788.154902126,"data":"Update 6380/6428, loss=1.11543, grad_norm=7.0487\n"}
+,{"stream_name":"stdout","time":7788.155259326,"data":"Throughput 26.71 examples/s; projected remaining 0.02h\n"}
+,{"stream_name":"stdout","time":7812.378098671,"data":"Update 6400/6428, loss=1.11372, grad_norm=7.5123\n"}
+,{"stream_name":"stdout","time":7812.378476961,"data":"Throughput 26.39 examples/s; projected remaining 0.01h\n"}
+,{"stream_name":"stdout","time":7813.023848878,"data":"Checkpoint saved: 6400/6428\n"}
+,{"stream_name":"stdout","time":7837.105842785,"data":"Update 6420/6428, loss=1.73380, grad_norm=10.7156\n"}
+,{"stream_name":"stdout","time":7837.106219715,"data":"Throughput 25.91 examples/s; projected remaining 0.00h\n"}
+,{"stream_name":"stdout","time":7846.778553892,"data":"Update 6428/6428, loss=0.92122, grad_norm=8.0023\n"}
+,{"stream_name":"stdout","time":7846.778895972,"data":"Throughput 26.09 examples/s; projected remaining 0.00h\n"}
+,{"stream_name":"stdout","time":7847.410279031,"data":"Checkpoint saved: 6428/6428\n"}
+,{"stream_name":"stdout","time":7866.302186543,"data":"Full epoch and SPMD evaluation complete.\n"}
+,{"stream_name":"stdout","time":7876.654933324,"data":"Development fold balanced accuracy: 0.5602207977207977\n"}
+,{"stream_name":"stdout","time":7876.656122694,"data":"glm-5.3                   0.225000\n"}
+,{"stream_name":"stdout","time":7876.656134754,"data":"glm-5.3-flash             0.275000\n"}
+,{"stream_name":"stdout","time":7876.656138944,"data":"claude-fable-5            0.358974\n"}
+,{"stream_name":"stdout","time":7876.656143374,"data":"gpt-5.6-sol               0.450000\n"}
+,{"stream_name":"stdout","time":7876.656146844,"data":"gpt-5.5                   0.525000\n"}
+,{"stream_name":"stdout","time":7876.656149924,"data":"gpt-5.6-luna              0.525000\n"}
+,{"stream_name":"stdout","time":7876.656153424,"data":"kimi-k3                   0.525000\n"}
+,{"stream_name":"stdout","time":7876.656156614,"data":"gemini-3.6-flash          0.550000\n"}
+,{"stream_name":"stdout","time":7876.656166544,"data":"claude-sonnet-5           0.550000\n"}
+,{"stream_name":"stdout","time":7876.656170084,"data":"gemini-3.7-flash          0.550000\n"}
+,{"stream_name":"stdout","time":7876.656173354,"data":"gemini-3.8-flash          0.575000\n"}
+,{"stream_name":"stdout","time":7876.656177634,"data":"claude-opus-4-8           0.625000\n"}
+,{"stream_name":"stdout","time":7876.656181264,"data":"gpt-5.6-terra             0.650000\n"}
+,{"stream_name":"stdout","time":7876.656184304,"data":"gemini-3.1-pro-preview    0.650000\n"}
+,{"stream_name":"stdout","time":7876.656187684,"data":"claude-opus-4-6           0.650000\n"}
+,{"stream_name":"stdout","time":7876.656190724,"data":"claude-opus-5             0.775000\n"}
+,{"stream_name":"stdout","time":7876.656193964,"data":"gpt-6-astra               0.775000\n"}
+,{"stream_name":"stdout","time":7876.656196984,"data":"qwen3.8-max               0.850000\n"}
+,{"stream_name":"stdout","time":7876.656200044,"data":"dtype: float64\n"}
+,{"stream_name":"stdout","time":7876.656203124,"data":"Artifacts: /kaggle/working/v38c1_spmd/fold_0/20261128T162108Z\n"}
+,{"stream_name":"stderr","time":7881.269514296,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":7881.541903984,"data":"[NbConvertApp] Writing 150796 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":7883.996638403,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7885.691302274,"data":"[NbConvertApp] Writing 596515 bytes to __results__.html\n"}
+]

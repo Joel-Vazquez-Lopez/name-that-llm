@@ -1,0 +1,139 @@
+[{"stream_name":"stderr","time":15.627011035,"data":"0.01s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":15.627080787,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":15.62708677,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":15.62709046,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":16.836185946,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":16.836233722,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":16.836239215,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":16.836244817,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.271273368,"data":"Official directory: /kaggle/input/competitions/name-that-llm\n"}
+,{"stream_name":"stdout","time":25.271332124,"data":"B2m directory: /kaggle/input/datasets/mrralphie/ntl-pool-b2m\n"}
+,{"stream_name":"stdout","time":25.271338989,"data":"Official examples: 2699\n"}
+,{"stream_name":"stdout","time":25.271343625,"data":"Classes: 18\n"}
+,{"stream_name":"stdout","time":25.271348715,"data":"Test examples in this runtime: 3\n"}
+,{"stream_name":"stdout","time":26.92835844,"data":"RAW B2m rows: 56853\n"}
+,{"stream_name":"stdout","time":26.928417255,"data":"Raw model labels: 18\n"}
+,{"stream_name":"stdout","time":27.052925589,"data":"\n"}
+,{"stream_name":"stdout","time":27.053012387,"data":"g37_rule values:\n"}
+,{"stream_name":"stdout","time":27.053018462,"data":"g37_rule\n"}
+,{"stream_name":"stdout","time":27.053024219,"data":"              54895\n"}
+,{"stream_name":"stdout","time":27.053028892,"data":"quarantine     1800\n"}
+,{"stream_name":"stdout","time":27.053033475,"data":"verified        158\n"}
+,{"stream_name":"stdout","time":27.053038747,"data":"Unspecified model versions: 56320\n"}
+,{"stream_name":"stdout","time":27.151214114,"data":"Explicitly quarantined rows: 1800\n"}
+,{"stream_name":"stdout","time":27.151279252,"data":"Accepted sources: ['arx1', 'arx2', 'hailey', 'lxd', 'prvsiyan', 'prvsiyan_v1', 'semenoff', 'willrice']\n"}
+,{"stream_name":"stdout","time":30.137687708,"data":"Conflicting-label texts: 0\n"}
+,{"stream_name":"stdout","time":30.362977655,"data":"After initial filtering: 34185\n"}
+,{"stream_name":"stdout","time":50.019176878,"data":"Cosine \u003e= 0.75: 0\n"}
+,{"stream_name":"stdout","time":50.019244188,"data":"Cosine \u003e= 0.82: 0\n"}
+,{"stream_name":"stdout","time":50.019251975,"data":"Cosine \u003e= 0.88: 0\n"}
+,{"stream_name":"stdout","time":50.019257639,"data":"Quarantined external prompt groups: 0\n"}
+,{"stream_name":"stdout","time":50.019263633,"data":"\n"}
+,{"stream_name":"stdout","time":50.019269701,"data":"=== FINAL B2m TRAINING SUBSET ===\n"}
+,{"stream_name":"stdout","time":50.0192751,"data":"External examples: 34185\n"}
+,{"stream_name":"stdout","time":50.019281379,"data":"Models: 18\n"}
+,{"stream_name":"stdout","time":50.01928723,"data":"HAS_EXTERNAL: True\n"}
+,{"stream_name":"stdout","time":50.019292982,"data":"\n"}
+,{"stream_name":"stdout","time":50.019298722,"data":"Per model:\n"}
+,{"stream_name":"stdout","time":50.019304525,"data":"model\n"}
+,{"stream_name":"stdout","time":50.019309965,"data":"claude-fable-5            2428\n"}
+,{"stream_name":"stdout","time":50.019341382,"data":"claude-opus-4-6           1398\n"}
+,{"stream_name":"stdout","time":50.019346732,"data":"claude-opus-4-8           1698\n"}
+,{"stream_name":"stdout","time":50.019351082,"data":"claude-opus-5             1032\n"}
+,{"stream_name":"stdout","time":50.019355239,"data":"claude-sonnet-5           1690\n"}
+,{"stream_name":"stdout","time":50.019359389,"data":"gemini-3.1-pro-preview     815\n"}
+,{"stream_name":"stdout","time":50.01936353,"data":"gemini-3.6-flash          1429\n"}
+,{"stream_name":"stdout","time":50.019367825,"data":"gemini-3.7-flash           158\n"}
+,{"stream_name":"stdout","time":50.019372357,"data":"gemini-3.8-flash          1994\n"}
+,{"stream_name":"stdout","time":50.019376924,"data":"glm-5.3                   2812\n"}
+,{"stream_name":"stdout","time":50.019381719,"data":"glm-5.3-flash             2876\n"}
+,{"stream_name":"stdout","time":50.019386527,"data":"gpt-5.5                   2175\n"}
+,{"stream_name":"stdout","time":50.019391265,"data":"gpt-5.6-luna              2395\n"}
+,{"stream_name":"stdout","time":50.019395955,"data":"gpt-5.6-sol               2503\n"}
+,{"stream_name":"stdout","time":50.019400974,"data":"gpt-5.6-terra             2490\n"}
+,{"stream_name":"stdout","time":50.019405747,"data":"gpt-6-astra               2133\n"}
+,{"stream_name":"stdout","time":50.019410607,"data":"kimi-k3                   1642\n"}
+,{"stream_name":"stdout","time":50.01941545,"data":"qwen3.8-max               2517\n"}
+,{"stream_name":"stdout","time":50.019420277,"data":"\n"}
+,{"stream_name":"stdout","time":50.01942505,"data":"Per source:\n"}
+,{"stream_name":"stdout","time":50.019429894,"data":"source\n"}
+,{"stream_name":"stdout","time":50.019434659,"data":"arx1           12405\n"}
+,{"stream_name":"stdout","time":50.019439179,"data":"willrice        8617\n"}
+,{"stream_name":"stdout","time":50.019443793,"data":"prvsiyan        4037\n"}
+,{"stream_name":"stdout","time":50.019448392,"data":"lxd             3518\n"}
+,{"stream_name":"stdout","time":50.01945267,"data":"arx2            3191\n"}
+,{"stream_name":"stdout","time":50.019457342,"data":"semenoff        1372\n"}
+,{"stream_name":"stdout","time":50.019461527,"data":"hailey           847\n"}
+,{"stream_name":"stdout","time":50.019466338,"data":"prvsiyan_v1      198\n"}
+,{"stream_name":"stdout","time":50.019471037,"data":"\n"}
+,{"stream_name":"stdout","time":50.019475581,"data":"Source diversity per class:\n"}
+,{"stream_name":"stdout","time":50.019480397,"data":"model\n"}
+,{"stream_name":"stdout","time":50.019485245,"data":"claude-fable-5            4\n"}
+,{"stream_name":"stdout","time":50.01949007,"data":"claude-opus-4-6           6\n"}
+,{"stream_name":"stdout","time":50.019495042,"data":"claude-opus-4-8           6\n"}
+,{"stream_name":"stdout","time":50.019500673,"data":"claude-opus-5             6\n"}
+,{"stream_name":"stdout","time":50.019505689,"data":"claude-sonnet-5           6\n"}
+,{"stream_name":"stdout","time":50.019510616,"data":"gemini-3.1-pro-preview    7\n"}
+,{"stream_name":"stdout","time":50.019515269,"data":"gemini-3.6-flash          6\n"}
+,{"stream_name":"stdout","time":50.01951966,"data":"gemini-3.7-flash          1\n"}
+,{"stream_name":"stdout","time":50.019609522,"data":"gemini-3.8-flash          8\n"}
+,{"stream_name":"stdout","time":50.01963556,"data":"glm-5.3                   5\n"}
+,{"stream_name":"stdout","time":50.019641477,"data":"glm-5.3-flash             5\n"}
+,{"stream_name":"stdout","time":50.019646552,"data":"gpt-5.5                   7\n"}
+,{"stream_name":"stdout","time":50.019666207,"data":"gpt-5.6-luna              7\n"}
+,{"stream_name":"stdout","time":50.019671562,"data":"gpt-5.6-sol               7\n"}
+,{"stream_name":"stdout","time":50.019675817,"data":"gpt-5.6-terra             7\n"}
+,{"stream_name":"stdout","time":50.019680185,"data":"gpt-6-astra               7\n"}
+,{"stream_name":"stdout","time":50.019684882,"data":"kimi-k3                   2\n"}
+,{"stream_name":"stdout","time":50.019689807,"data":"qwen3.8-max               6\n"}
+,{"stream_name":"stdout","time":50.064614954,"data":"Full B2m fingerprint model definitions ready.\n"}
+,{"stream_name":"stdout","time":50.088597562,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":50.088659929,"data":"NAME THAT LLM — V2 FULL B2M\n"}
+,{"stream_name":"stdout","time":50.088667672,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":50.08867295,"data":"Official training examples: 2699\n"}
+,{"stream_name":"stdout","time":50.088677785,"data":"External training examples: 34185\n"}
+,{"stream_name":"stdout","time":50.088682622,"data":"Number of classes: 18\n"}
+,{"stream_name":"stdout","time":50.088687267,"data":"\n"}
+,{"stream_name":"stdout","time":50.088691931,"data":"Training full B2m model...\n"}
+,{"stream_name":"stdout","time":1168.716207952,"data":"Final model predictions generated successfully.\n"}
+,{"stream_name":"stdout","time":1168.716342641,"data":"\n"}
+,{"stream_name":"stdout","time":1168.716348361,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":1168.716352601,"data":"SUBMISSION CREATED SUCCESSFULLY\n"}
+,{"stream_name":"stdout","time":1168.716356452,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":1168.716360361,"data":"File: /kaggle/working/submission.parquet\n"}
+,{"stream_name":"stdout","time":1168.716364415,"data":"Rows: 3\n"}
+,{"stream_name":"stdout","time":1168.716370085,"data":"Columns: ['id', 'model']\n"}
+,{"stream_name":"stdout","time":1168.71637572,"data":"\n"}
+,{"stream_name":"stdout","time":1168.716380925,"data":"Predicted class distribution:\n"}
+,{"stream_name":"stdout","time":1168.716386295,"data":"model\n"}
+,{"stream_name":"stdout","time":1168.716391408,"data":"claude-fable-5            0\n"}
+,{"stream_name":"stdout","time":1168.716396641,"data":"claude-opus-4-6           0\n"}
+,{"stream_name":"stdout","time":1168.7164018,"data":"claude-opus-4-8           0\n"}
+,{"stream_name":"stdout","time":1168.71640714,"data":"claude-opus-5             0\n"}
+,{"stream_name":"stdout","time":1168.71641209,"data":"claude-sonnet-5           0\n"}
+,{"stream_name":"stdout","time":1168.716417505,"data":"gemini-3.1-pro-preview    0\n"}
+,{"stream_name":"stdout","time":1168.716423855,"data":"gemini-3.6-flash          1\n"}
+,{"stream_name":"stdout","time":1168.716429509,"data":"gemini-3.7-flash          1\n"}
+,{"stream_name":"stdout","time":1168.716434965,"data":"gemini-3.8-flash          0\n"}
+,{"stream_name":"stdout","time":1168.716440401,"data":"glm-5.3                   0\n"}
+,{"stream_name":"stdout","time":1168.716446233,"data":"glm-5.3-flash             0\n"}
+,{"stream_name":"stdout","time":1168.716451718,"data":"gpt-5.5                   0\n"}
+,{"stream_name":"stdout","time":1168.716457127,"data":"gpt-5.6-luna              0\n"}
+,{"stream_name":"stdout","time":1168.716462658,"data":"gpt-5.6-sol               1\n"}
+,{"stream_name":"stdout","time":1168.716468135,"data":"gpt-5.6-terra             0\n"}
+,{"stream_name":"stdout","time":1168.716473537,"data":"gpt-6-astra               0\n"}
+,{"stream_name":"stdout","time":1168.716492027,"data":"kimi-k3                   0\n"}
+,{"stream_name":"stdout","time":1168.716497095,"data":"qwen3.8-max               0\n"}
+,{"stream_name":"stdout","time":1168.716501333,"data":"\n"}
+,{"stream_name":"stdout","time":1168.716505625,"data":"Submission preview:\n"}
+,{"stream_name":"stdout","time":1168.719802998,"data":"\n"}
+,{"stream_name":"stdout","time":1168.719840489,"data":"V2 FULL B2M READY FOR KAGGLE SUBMISSION\n"}
+,{"stream_name":"stderr","time":1173.249599907,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1173.249649199,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1173.53172214,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1173.531765649,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1174.774647554,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1174.878535789,"data":"[NbConvertApp] Writing 40510 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1178.449115767,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1179.320637004,"data":"[NbConvertApp] Writing 376599 bytes to __results__.html\n"}
+]

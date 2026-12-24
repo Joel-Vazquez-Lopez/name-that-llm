@@ -1,0 +1,110 @@
+[{"stream_name":"stderr","time":7.53136075,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.531403218,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.531407289,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.531409866,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.100088108,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.100156663,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.100162083,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.10016598,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.341948086,"data":"Official: 2699 classes: 18 development: 2159 protected holdout: 540\n"}
+,{"stream_name":"stdout","time":13.342002693,"data":"Fold sizes: [(1440, 719), (1439, 720), (1439, 720)]\n"}
+,{"stream_name":"stdout","time":13.342012458,"data":"Model family members: {'Claude': ['claude-fable-5', 'claude-opus-4-6', 'claude-opus-4-8', 'claude-opus-5', 'claude-sonnet-5'], 'Gemini': ['gemini-3.1-pro-preview', 'gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash'], 'GPT': ['gpt-5.5', 'gpt-5.6-luna', 'gpt-5.6-sol', 'gpt-5.6-terra', 'gpt-6-astra'], 'GLM': ['glm-5.3', 'glm-5.3-flash'], 'Kimi': ['kimi-k3'], 'Qwen': ['qwen3.8-max']}\n"}
+,{"stream_name":"stdout","time":35.82819767,"data":"GPU: Tesla T4 mode: SUBMISSION\n"}
+,{"stream_name":"stdout","time":40.910222431,"data":"Read: ntl_open_pool.parquet raw: 238750 kept: 149000\n"}
+,{"stream_name":"stdout","time":43.821855868,"data":"Read: ntl_merged_external.parquet raw: 130863 kept: 129643\n"}
+,{"stream_name":"stdout","time":44.743752492,"data":"Read: passages.csv raw: 15226 kept: 15226\n"}
+,{"stream_name":"stdout","time":45.167143331,"data":"Read: passages_clean.csv raw: 5070 kept: 5070\n"}
+,{"stream_name":"stdout","time":45.681147785,"data":"Read: ntl_extra_passages_claude.csv raw: 4998 kept: 4998\n"}
+,{"stream_name":"stdout","time":75.136580536,"data":"\n"}
+,{"stream_name":"stdout","time":75.136615989,"data":"=== AUDITED TRAINING CORPUS ===\n"}
+,{"stream_name":"stdout","time":75.136620341,"data":"Eligible unique external responses: 210180\n"}
+,{"stream_name":"stdout","time":75.136623716,"data":"Quality flags removed: 92770 duplicates: 148679 conflicting texts: 0 exact official overlaps: 0\n"}
+,{"stream_name":"stdout","time":75.136626806,"data":"Labels: 18 sources: 4\n"}
+,{"stream_name":"stdout","time":75.136629782,"data":"Per label:\n"}
+,{"stream_name":"stdout","time":75.136632518,"data":" model\n"}
+,{"stream_name":"stdout","time":75.136635385,"data":"claude-fable-5            11138\n"}
+,{"stream_name":"stdout","time":75.136638246,"data":"claude-opus-4-6            9780\n"}
+,{"stream_name":"stdout","time":75.136640984,"data":"claude-opus-4-8           10808\n"}
+,{"stream_name":"stdout","time":75.136643897,"data":"claude-opus-5              7922\n"}
+,{"stream_name":"stdout","time":75.136646696,"data":"claude-sonnet-5           11186\n"}
+,{"stream_name":"stdout","time":75.136649426,"data":"gemini-3.1-pro-preview     8809\n"}
+,{"stream_name":"stdout","time":75.136652161,"data":"gemini-3.6-flash          17301\n"}
+,{"stream_name":"stdout","time":75.136654895,"data":"gemini-3.7-flash           7778\n"}
+,{"stream_name":"stdout","time":75.136665386,"data":"gemini-3.8-flash          22155\n"}
+,{"stream_name":"stdout","time":75.136667728,"data":"glm-5.3                   13195\n"}
+,{"stream_name":"stdout","time":75.13666988,"data":"glm-5.3-flash             14515\n"}
+,{"stream_name":"stdout","time":75.136672014,"data":"gpt-5.5                   11615\n"}
+,{"stream_name":"stdout","time":75.136674139,"data":"gpt-5.6-luna              15685\n"}
+,{"stream_name":"stdout","time":75.136676255,"data":"gpt-5.6-sol               11868\n"}
+,{"stream_name":"stdout","time":75.136678364,"data":"gpt-5.6-terra             12571\n"}
+,{"stream_name":"stdout","time":75.136680473,"data":"gpt-6-astra                9315\n"}
+,{"stream_name":"stdout","time":75.136682596,"data":"kimi-k3                    9109\n"}
+,{"stream_name":"stdout","time":75.136684709,"data":"qwen3.8-max                5430\n"}
+,{"stream_name":"stdout","time":75.136686827,"data":"Per source:\n"}
+,{"stream_name":"stdout","time":75.136688953,"data":" source_file\n"}
+,{"stream_name":"stdout","time":75.136691088,"data":"datasets/crtproduction/name-that-llm-open-pool/ntl_open_pool.parquet       112592\n"}
+,{"stream_name":"stdout","time":75.136693368,"data":"datasets/mrralphie/ntl-pool-b2m/pool_b2m_public.parquet                     55035\n"}
+,{"stream_name":"stdout","time":75.136695639,"data":"datasets/nuridudak/ntl-130k-clean-passages/ntl_merged_external.parquet      35542\n"}
+,{"stream_name":"stdout","time":75.136697881,"data":"datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/passages.csv      7011\n"}
+,{"stream_name":"stdout","time":75.136700131,"data":"Source audit:\n"}
+,{"stream_name":"stdout","time":75.136702251,"data":"                                                                          file   read  removed  accepted\n"}
+,{"stream_name":"stdout","time":75.136704539,"data":"                      datasets/mrralphie/ntl-pool-b2m/pool_b2m_public.parquet  56853     1800     55053\n"}
+,{"stream_name":"stdout","time":75.136706808,"data":"         datasets/crtproduction/name-that-llm-open-pool/ntl_open_pool.parquet 238750    89750    149000\n"}
+,{"stream_name":"stdout","time":75.13670908,"data":"       datasets/nuridudak/ntl-130k-clean-passages/ntl_merged_external.parquet 130863     1220    129643\n"}
+,{"stream_name":"stdout","time":75.13671134,"data":"      datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/passages.csv  15226        0     15226\n"}
+,{"stream_name":"stdout","time":75.136713581,"data":"datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/passages_clean.csv   5070        0      5070\n"}
+,{"stream_name":"stdout","time":75.136715821,"data":" datasets/seyitkaangunes/ntl-extra-api-passages/ntl_extra_passages_claude.csv   4998        0      4998\n"}
+,{"stream_name":"stdout","time":75.136718091,"data":"IMPORTANT: Shared/near-identical prompts remain a possible contamination channel.\n"}
+,{"stream_name":"stdout","time":76.305846724,"data":"Current external rows: 210180\n"}
+,{"stream_name":"stdout","time":76.305884948,"data":"Expected external rows: 204253\n"}
+,{"stream_name":"stdout","time":76.949728874,"data":"Missing original rows: 0\n"}
+,{"stream_name":"stdout","time":79.026090494,"data":"SUCCESS: Exact research corpus restored.\n"}
+,{"stream_name":"stdout","time":79.026135118,"data":"Verified external rows: 204253\n"}
+,{"stream_name":"stdout","time":83.07205939,"data":"Main classifier and family specialists ready for 3 prompt-grouped folds.\n"}
+,{"stream_name":"stdout","time":160.408902978,"data":"Encoder: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1 sha: 9e2d25e63a24c26d\n"}
+,{"stream_name":"stderr","time":160.427188361,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":160.427224,"data":"\n"}
+,{"stream_name":"stderr","time":160.427228756,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":170.536082882,"data":"Qwen causal GPU and lexical smoke tests passed.\n"}
+,{"stream_name":"stdout","time":186.977165373,"data":"Reused verified training-only dense features.\n"}
+,{"stream_name":"stdout","time":189.470256016,"data":"Lexical cache: 768 / 206952\n"}
+,{"stream_name":"stdout","time":337.997715717,"data":"Lexical cache: 46848 / 206952\n"}
+,{"stream_name":"stdout","time":485.042077603,"data":"Lexical cache: 92928 / 206952\n"}
+,{"stream_name":"stdout","time":630.865136219,"data":"Lexical cache: 139008 / 206952\n"}
+,{"stream_name":"stdout","time":775.574551628,"data":"Lexical cache: 185088 / 206952\n"}
+,{"stream_name":"stdout","time":862.190101266,"data":"Cached dense: (206952, 7692) style: (206952, 187) shards: 270\n"}
+,{"stream_name":"stdout","time":1144.323994371,"data":"V37 final lexical epoch 1\n"}
+,{"stream_name":"stdout","time":1424.772637792,"data":"V37 final lexical epoch 2\n"}
+,{"stream_name":"stdout","time":1445.076350426,"data":"V37 final neural epoch 1\n"}
+,{"stream_name":"stdout","time":1465.223611025,"data":"V37 final neural epoch 2\n"}
+,{"stream_name":"stdout","time":1485.371420132,"data":"V37 final neural epoch 3\n"}
+,{"stream_name":"stdout","time":1505.449769997,"data":"V37 final neural epoch 4\n"}
+,{"stream_name":"stdout","time":1525.376961306,"data":"V37 final neural epoch 5\n"}
+,{"stream_name":"stdout","time":1528.043543903,"data":"0:\tlearn: 2.7725698\ttotal: 237ms\tremaining: 1m 22s\n"}
+,{"stream_name":"stdout","time":1532.656324479,"data":"100:\tlearn: 1.8956757\ttotal: 4.85s\tremaining: 12s\n"}
+,{"stream_name":"stdout","time":1536.785255558,"data":"200:\tlearn: 1.7784865\ttotal: 8.97s\tremaining: 6.65s\n"}
+,{"stream_name":"stdout","time":1540.762887974,"data":"300:\tlearn: 1.7116877\ttotal: 13s\tremaining: 2.11s\n"}
+,{"stream_name":"stdout","time":1542.629763572,"data":"349:\tlearn: 1.6893632\ttotal: 14.8s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":1555.269916127,"data":"V3.1 final: external 36747 official 2699\n"}
+,{"stream_name":"stdout","time":3019.191410303,"data":"V36 final epoch 1 batch 60 / 270 elapsed min 2.3\n"}
+,{"stream_name":"stdout","time":3156.191364503,"data":"V36 final epoch 1 batch 120 / 270 elapsed min 4.6\n"}
+,{"stream_name":"stdout","time":3293.208048218,"data":"V36 final epoch 1 batch 180 / 270 elapsed min 6.9\n"}
+,{"stream_name":"stdout","time":3430.540450949,"data":"V36 final epoch 1 batch 240 / 270 elapsed min 9.2\n"}
+,{"stream_name":"stdout","time":3498.33807108,"data":"V36 final EPOCH COMPLETE 1 / 2 min 10.3\n"}
+,{"stream_name":"stdout","time":3635.911175117,"data":"V36 final epoch 2 batch 60 / 270 elapsed min 12.6\n"}
+,{"stream_name":"stdout","time":3773.583625742,"data":"V36 final epoch 2 batch 120 / 270 elapsed min 14.9\n"}
+,{"stream_name":"stdout","time":3910.891415477,"data":"V36 final epoch 2 batch 180 / 270 elapsed min 17.2\n"}
+,{"stream_name":"stdout","time":4047.076690375,"data":"V36 final epoch 2 batch 240 / 270 elapsed min 19.4\n"}
+,{"stream_name":"stdout","time":4114.370482541,"data":"V36 final EPOCH COMPLETE 2 / 2 min 20.6\n"}
+,{"stream_name":"stdout","time":4124.34969197,"data":"predict encoded 3 / 3 elapsed min 0.11\n"}
+,{"stream_name":"stdout","time":4124.900013366,"data":"SUBMISSION: 3 rows\n"}
+,{"stream_name":"stdout","time":4124.901170441,"data":"FINISHED SUBMISSION\n"}
+,{"stream_name":"stderr","time":4131.057617985,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4131.057657965,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4131.217559101,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4131.217584299,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4132.031743849,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4132.119160987,"data":"[NbConvertApp] Writing 107151 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4134.65109447,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4135.473862894,"data":"[NbConvertApp] Writing 684232 bytes to __results__.html\n"}
+]

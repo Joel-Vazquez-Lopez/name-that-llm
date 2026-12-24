@@ -18,7 +18,8 @@ def log(*a):
     if rank == 0: print(f"[{(time.time()-T0)/60:6.1f}m]", *a, flush=True)
 CFG = dict(n_train=int(os.environ.get("NTL_N", "48000")), max_len=320, lr=1.5e-4, gbs=32, lora_r=32, lora_alpha=64,
            warmup=100, eval_every=800, hours=float(os.environ.get("NTL_HOURS", "10.5")), seed=0)
-bf16 = torch.cuda.is_bf16_supported(); DT = torch.bfloat16 if bf16 else torch.float16
+bf16 = torch.cuda.get_device_capability()[0] >= 8  # T4 (7.5) only emulates bf16: ~10x slower (22 Dec run: 117 s/step)
+DT = torch.bfloat16 if bf16 else torch.float16
 LABELS = sorted(["gpt-5.5","gpt-5.6-luna","gpt-5.6-sol","gpt-5.6-terra","gpt-6-astra","gemini-3.1-pro-preview","gemini-3.6-flash",
   "gemini-3.7-flash","gemini-3.8-flash","claude-fable-5","claude-opus-4-6","claude-opus-4-8","claude-opus-5","claude-sonnet-5",
   "qwen3.8-max","glm-5.3","glm-5.3-flash","kimi-k3"]); L2I = {l: i for i, l in enumerate(LABELS)}

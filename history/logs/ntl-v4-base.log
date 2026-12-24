@@ -1,0 +1,52 @@
+[{"stream_name":"stderr","time":8.943432128,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.943500112,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.943507027999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.94351117,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.560309831,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.560338304,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.560343515,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.560347685,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.870298196,"data":"Exact public format preview: True\n"}
+,{"stream_name":"stdout","time":12.03808529,"data":"Writing prompt_dp.py\n"}
+,{"stream_name":"stdout","time":12.066795725,"data":"Writing gauss.py\n"}
+,{"stream_name":"stdout","time":12.090437238,"data":"Writing prompt_groups.py\n"}
+,{"stream_name":"stdout","time":12.116773117,"data":"Writing qwen_groups.py\n"}
+,{"stream_name":"stdout","time":15.140599151,"data":"Verified 40 data, output and model mounts\n"}
+,{"stream_name":"stdout","time":15.204269645,"data":"Writing ntl660_readout.py\n"}
+,{"stream_name":"stdout","time":15.22946073,"data":"Writing pngy_residual.py\n"}
+,{"stream_name":"stdout","time":15.254119338,"data":"Writing pipe.py\n"}
+,{"stream_name":"stdout","time":15.283036416,"data":"Writing native_q8.py\n"}
+,{"stream_name":"stdout","time":15.316357836,"data":"Writing infer.py\n"}
+,{"stream_name":"stdout","time":15.368410658,"data":"Writing r27_stage.py\n"}
+,{"stream_name":"stdout","time":15.448708394,"data":"Writing segio.py\n"}
+,{"stream_name":"stdout","time":15.473206721,"data":"Writing features.py\n"}
+,{"stream_name":"stdout","time":15.500125738,"data":"Writing v1_token_features.py\n"}
+,{"stream_name":"stdout","time":15.533312065,"data":"Writing run_pipeline.py\n"}
+,{"stream_name":"stdout","time":15.566868446,"data":"Writing glm_reader.py\n"}
+,{"stream_name":"stdout","time":15.593141095,"data":"Writing stream_author.py\n"}
+,{"stream_name":"stdout","time":15.623488781,"data":"Writing kimi_plan.py\n"}
+,{"stream_name":"stdout","time":15.653264388,"data":"Writing paired_reader.py\n"}
+,{"stream_name":"stdout","time":15.682914415,"data":"Writing v1_stage.py\n"}
+,{"stream_name":"stdout","time":15.718142989,"data":"Writing ll_model.json\n"}
+,{"stream_name":"stdout","time":15.803060732,"data":"Writing prefix_decisions.py\n"}
+,{"stream_name":"stdout","time":15.885196208,"data":"Writing kimi_reader.py\n"}
+,{"stream_name":"stdout","time":15.913862748,"data":"Writing kimi_worker.py\n"}
+,{"stream_name":"stdout","time":15.940938143,"data":"Writing kimi_apply.py\n"}
+,{"stream_name":"stdout","time":15.995847522,"data":"Writing clm_member.py\n"}
+,{"stream_name":"stdout","time":16.074045989,"data":"Writing atlas_rules.py\n"}
+,{"stream_name":"stdout","time":16.102727711,"data":"Writing atlas_duel.py\n"}
+,{"stream_name":"stdout","time":16.131537638,"data":"Writing duel_worker.py\n"}
+,{"stream_name":"stdout","time":16.159841168,"data":"Writing sibling_variant.py\n"}
+,{"stream_name":"stdout","time":16.191640112,"data":"Writing duel_apply.py\n"}
+,{"stream_name":"stdout","time":16.22259205,"data":"Writing cross_review.py\n"}
+,{"stream_name":"stdout","time":25.810256309,"data":"Public example only. A small classifier checks the file format.\n"}
+,{"stream_name":"stdout","time":25.810287448,"data":"Verified rows 3 SHA-256 8ec476c35b6824a1dbb7745ec4bc2308cd40d2d4d758e82ef4e69042159dbed3\n"}
+,{"stream_name":"stderr","time":28.788579439,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.788613431,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.960193367,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.960229284,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29.816415457,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":29.930654083,"data":"[NbConvertApp] Writing 534052 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":32.698268266,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34.604775462,"data":"[NbConvertApp] Writing 2459760 bytes to __results__.html\n"}
+]

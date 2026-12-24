@@ -1,0 +1,53 @@
+[{"stream_name":"stderr","time":6.705109215,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.7051494080000005,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.705155351,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.705159513,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.279793107,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.279826614,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.279831887,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.27983555,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.794590299,"data":"V3.7 bundle located: /kaggle/input/notebooks/joelvazquezlop/name-that-llm-v37q-final-training/v37q/v37q_bundle.joblib bytes: 513755057\n"}
+,{"stream_name":"stdout","time":187.359301787,"data":"BASE VERIFIED: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1 9e2d25e63a24c26d58adf7452d3e7603747ef530f89be3a1165c16be5d2abf25\n"}
+,{"stream_name":"stdout","time":190.470452671,"data":"ADAPTER VERIFIED: 0 rows 719 TPU BA 0.5602207977207977 SHA 8c5bfa16e22ca8310e56237075480c986647e9d2328f8fc5e48bc94bfd99f116\n"}
+,{"stream_name":"stdout","time":192.961259813,"data":"ADAPTER VERIFIED: 1 rows 720 TPU BA 0.5722222222222222 SHA 7eca1240f3af21d131b2637c017000e2c5f4c7f50230fcb10e3741d4e3c16cb0\n"}
+,{"stream_name":"stdout","time":195.444084269,"data":"ADAPTER VERIFIED: 2 rows 720 TPU BA 0.5277777777777778 SHA f74f9d8429088459379794468a0e9a38fc24fe89a278f6ac9d453069bfaee978\n"}
+,{"stream_name":"stdout","time":195.444980453,"data":"CPU PREFLIGHT PASSED — frozen 70/30 plan, policy, backbone and all three adapters verified. Bundle load and GPU parity still pending.\n"}
+,{"stream_name":"stdout","time":195.644250211,"data":"Official: 2699 classes: 18 development: 2159 protected holdout: 540\n"}
+,{"stream_name":"stdout","time":195.644275152,"data":"Fold sizes: [(1440, 719), (1439, 720), (1439, 720)]\n"}
+,{"stream_name":"stdout","time":195.644281247,"data":"Model family members: {'Claude': ['claude-fable-5', 'claude-opus-4-6', 'claude-opus-4-8', 'claude-opus-5', 'claude-sonnet-5'], 'Gemini': ['gemini-3.1-pro-preview', 'gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash'], 'GPT': ['gpt-5.5', 'gpt-5.6-luna', 'gpt-5.6-sol', 'gpt-5.6-terra', 'gpt-6-astra'], 'GLM': ['glm-5.3', 'glm-5.3-flash'], 'Kimi': ['kimi-k3'], 'Qwen': ['qwen3.8-max']}\n"}
+,{"stream_name":"stdout","time":212.367739988,"data":"GPU: Tesla T4 mode: INFERENCE\n"}
+,{"stream_name":"stdout","time":212.453611947,"data":"Main classifier and family specialists ready for 3 prompt-grouped folds.\n"}
+,{"stream_name":"stdout","time":212.977785592,"data":"Encoder: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b-base/1 sha: 9e2d25e63a24c26d\n"}
+,{"stream_name":"stderr","time":213.011743495,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":213.011778641,"data":"\n"}
+,{"stream_name":"stderr","time":213.011784773,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":223.00852719,"data":"Qwen causal GPU and lexical smoke tests passed.\n"}
+,{"stream_name":"stdout","time":232.17866295,"data":"predict encoded 3 / 3 elapsed min 0.11\n"}
+,{"stream_name":"stdout","time":233.025436299,"data":"V3.7 INFERENCE COMPLETE: 3 rows\n"}
+,{"stream_name":"stdout","time":239.713591237,"data":"GPU parity for fold 0 dtype torch.float16\n"}
+,{"stream_name":"stdout","time":283.852064904,"data":"C1T scored 512 / 719\n"}
+,{"stream_name":"stdout","time":302.903252985,"data":"C1T scored 719 / 719\n"}
+,{"stream_name":"stdout","time":302.909768591,"data":"GPU PARITY {'fold': 0, 'top1_agreement': 0.9860917941585535, 'mean_absolute_probability_error': 0.0006545212792643815, 'gpu_BA': 0.5615740740740741, 'tpu_BA': 0.5602207977207977, 'adapter_sha256': '8c5bfa16e22ca8310e56237075480c986647e9d2328f8fc5e48bc94bfd99f116'}\n"}
+,{"stream_name":"stdout","time":303.232698539,"data":"C1T scored 3 / 3\n"}
+,{"stream_name":"stdout","time":303.46177047,"data":"GPU parity for fold 1 dtype torch.float16\n"}
+,{"stream_name":"stdout","time":356.622970899,"data":"C1T scored 512 / 720\n"}
+,{"stream_name":"stdout","time":377.688309749,"data":"C1T scored 720 / 720\n"}
+,{"stream_name":"stdout","time":377.692405261,"data":"GPU PARITY {'fold': 1, 'top1_agreement': 0.9847222222222223, 'mean_absolute_probability_error': 0.0007156407463866774, 'gpu_BA': 0.5708333333333333, 'tpu_BA': 0.5722222222222222, 'adapter_sha256': '7eca1240f3af21d131b2637c017000e2c5f4c7f50230fcb10e3741d4e3c16cb0'}\n"}
+,{"stream_name":"stdout","time":378.032701621,"data":"C1T scored 3 / 3\n"}
+,{"stream_name":"stdout","time":378.279803705,"data":"GPU parity for fold 2 dtype torch.float16\n"}
+,{"stream_name":"stdout","time":430.701609116,"data":"C1T scored 512 / 720\n"}
+,{"stream_name":"stdout","time":452.210488229,"data":"C1T scored 720 / 720\n"}
+,{"stream_name":"stdout","time":452.215747084,"data":"GPU PARITY {'fold': 2, 'top1_agreement': 0.9902777777777778, 'mean_absolute_probability_error': 0.0006415452328228466, 'gpu_BA': 0.5291666666666667, 'tpu_BA': 0.5277777777777778, 'adapter_sha256': 'f74f9d8429088459379794468a0e9a38fc24fe89a278f6ac9d453069bfaee978'}\n"}
+,{"stream_name":"stdout","time":452.562384206,"data":"C1T scored 3 / 3\n"}
+,{"stream_name":"stdout","time":452.563637289,"data":"ALL THREE C1T ADAPTERS SCORED 3 rows\n"}
+,{"stream_name":"stdout","time":453.146962774,"data":"V3.8 SUBMISSION READY: 3 rows /kaggle/working/submission.parquet\n"}
+,{"stream_name":"stdout","time":453.147853405,"data":"GPU parity passed for all three adapters. No protected evaluation claimed.\n"}
+,{"stream_name":"stderr","time":459.222543147,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":459.222572794,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":459.361005445,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":459.361031672,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":460.138463594,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":460.22684949,"data":"[NbConvertApp] Writing 123345 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":462.856761001,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":463.690060021,"data":"[NbConvertApp] Writing 730170 bytes to __results__.html\n"}
+]

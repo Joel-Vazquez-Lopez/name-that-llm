@@ -1,0 +1,55 @@
+[{"stream_name":"stdout","time":2.825398317,"data":"Tue Dec 22 08:03:48 2026       \n"}
+,{"stream_name":"stdout","time":2.825482627,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2.825487229,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":2.8254899030000002,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2.825492499,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":2.825494936,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":2.825497337,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":2.82549974,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":2.825502246,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":2.825504684,"data":"| N/A   55C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":2.825507093,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":2.825509502,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2.825511986,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":2.825514392,"data":"| N/A   54C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":2.825516796,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":2.8255192,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2.8255217,"data":"\n"}
+,{"stream_name":"stdout","time":2.82552395,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2.825526464,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":2.825528872,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":2.825531356,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":2.8255337860000003,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":2.825544566,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":2.825548226,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2.825550685,"data":"\n"}
+,{"stream_name":"stdout","time":2.974384734,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":2.974403061,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":2.974413094,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":2.974415923,"data":"4\n"}
+,{"stream_name":"stdout","time":2.97441815,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":2.974420505,"data":"/dev/loop2       20G  104K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":2.974422724,"data":"\n"}
+,{"stream_name":"stdout","time":2.974424934,"data":"3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":17.510699038,"data":"torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":17.510921741,"data":"torch_xla MISSING ModuleNotFoundError\n"}
+,{"stream_name":"stdout","time":25.237965379,"data":"jax 0.11.1\n"}
+,{"stream_name":"stdout","time":25.843757889,"data":"flax 0.12.12\n"}
+,{"stream_name":"stdout","time":46.709228776,"data":"transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":63.985135181,"data":"peft 0.21.2\n"}
+,{"stream_name":"stdout","time":63.985169597,"data":"accelerate 1.15.0\n"}
+,{"stream_name":"stdout","time":63.985189432,"data":"bitsandbytes MISSING ModuleNotFoundError\n"}
+,{"stream_name":"stdout","time":64.42455317,"data":"optax 0.2.8\n"}
+,{"stream_name":"stdout","time":66.672221474,"data":"datasets 4.8.5\n"}
+,{"stream_name":"stdout","time":66.672438886,"data":"flash_attn MISSING ModuleNotFoundError\n"}
+,{"stream_name":"stdout","time":66.67265469,"data":"vllm MISSING ModuleNotFoundError\n"}
+,{"stream_name":"stdout","time":78.521554013,"data":"jax devices [CudaDevice(id=0), CudaDevice(id=1)]\n"}
+,{"stream_name":"stdout","time":78.534011403,"data":"cuda True 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":78.551937994,"data":"\n"}
+,{"stream_name":"stderr","time":92.829252885,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":92.829288501,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":93.158646576,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":93.15867728,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":94.171478954,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":95.675234557,"data":"[NbConvertApp] Writing 278631 bytes to __results__.html\n"}
+]

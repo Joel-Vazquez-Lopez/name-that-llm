@@ -1,0 +1,27 @@
+[{"stream_name":"stderr","time":9.546091417,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.546153498,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.546160942,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.54616587,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.354770309,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.354823208,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.354829948,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.354834971,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.517374229,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":13.517417874,"data":"\n"}
+,{"stream_name":"stderr","time":13.517424279,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":16.310346782,"data":"Downloaded model files:\n"}
+,{"stream_name":"stdout","time":16.310391404,"data":"model.safetensors\n"}
+,{"stream_name":"stdout","time":16.31039767,"data":"special_tokens_map.json\n"}
+,{"stream_name":"stdout","time":16.310402382,"data":"tokenizer_config.json\n"}
+,{"stream_name":"stdout","time":16.31040686,"data":".cache\n"}
+,{"stream_name":"stdout","time":16.310412214,"data":"config.json\n"}
+,{"stream_name":"stdout","time":16.310416922,"data":"tokenizer.json\n"}
+,{"stream_name":"stderr","time":20.102710765,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.102770626,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.362223577,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.362276749,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21.715118221,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21.817410250000002,"data":"[NbConvertApp] Writing 37804 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":25.267384163,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":25.94104937,"data":"[NbConvertApp] Writing 303523 bytes to __results__.html\n"}
+]

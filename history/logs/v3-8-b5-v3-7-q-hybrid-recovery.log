@@ -1,0 +1,43 @@
+[{"stream_name":"stderr","time":9.368942342,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.369027555,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.369035727,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.369040554,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.1704096,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.170495158,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.170502469,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.170507616,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.173529283,"data":"RESEARCH ARCHIVE FOUND: /kaggle/input/notebooks/joelvazquezlop/name-that-llm-v37-gpu-research/v37q/v37_oof_progress.npz policy: /kaggle/input/notebooks/joelvazquezlop/name-that-llm-v37-gpu-research/v37q/v37q_policy.json\n"}
+,{"stream_name":"stdout","time":20.03396333,"data":"VERIFIED ('C1T', 0) BA 0.5602207977207977 rows 719 /kaggle/input/notebooks/joelvazquezlop/v3-8-c1t/v38c1_spmd/fold_0/20261128T162108Z/fold_predictions.csv\n"}
+,{"stream_name":"stdout","time":20.31272583,"data":"VERIFIED ('C1T', 1) BA 0.5722222222222222 rows 720 /kaggle/input/notebooks/joelvazquezlop/v3-8-c1t-fold1/v38c1_spmd/fold_1/20261129T151812Z/fold_predictions.csv\n"}
+,{"stream_name":"stdout","time":20.540819936,"data":"VERIFIED ('C1T', 2) BA 0.5277777777777778 rows 720 /kaggle/input/notebooks/joelvazquezlop/v3-8-c1t-fold2/v38c1_spmd/fold_2/20261201T082935Z/fold_predictions.csv\n"}
+,{"stream_name":"stdout","time":20.721398832,"data":"VERIFIED ('C3', 0) BA 0.568482905982906 rows 719 /kaggle/input/notebooks/joelvazquezlop/v3-8-c3-matched-prompt-hard-negatives/v38c3_panel_hardneg/fold_0/20261130T150444Z/fold_predictions.csv\n"}
+,{"stream_name":"stdout","time":21.683527493,"data":"V3.7 HISTORICAL CROSS-FIT BA: 0.566332088390912\n"}
+,{"stream_name":"stdout","time":21.683579033,"data":"Frozen policy development BA (selected on these rows): 0.5797696856520386\n"}
+,{"stream_name":"stdout","time":21.683585504,"data":"C1T POOLED OOF BA: 0.553404139433551\n"}
+,{"stream_name":"stdout","time":21.789916173,"data":"HYBRID BLEND GRID\n"}
+,{"stream_name":"stdout","time":21.805900598,"data":"COMPLEMENTARITY: {'both_correct': 918, 'C1T_only': 277, 'V37_only': 305, 'both_wrong': 659}\n"}
+,{"stream_name":"stdout","time":21.805949821,"data":"Top-1 oracle (diagnostic only): 0.6946623093681917\n"}
+,{"stream_name":"stdout","time":21.805955859,"data":"FIXED 50/50 HYBRID BA: 0.5904295051353876\n"}
+,{"stream_name":"stdout","time":22.998927831,"data":"FOLD 0 C1T/C3 baseline: 0.5796652421652422 with V37 equal blend: 0.5907051282051282\n"}
+,{"stream_name":"stdout","time":22.998965704,"data":"B5 SUMMARY {\n"}
+,{"stream_name":"stdout","time":22.998972595,"data":"  \"v37_crossfit_BA\": 0.566332088390912,\n"}
+,{"stream_name":"stdout","time":22.998977504,"data":"  \"c1t_BA\": 0.553404139433551,\n"}
+,{"stream_name":"stdout","time":22.998981953,"data":"  \"hybrid50_BA\": 0.5904295051353876,\n"}
+,{"stream_name":"stdout","time":22.998995145,"data":"  \"archive_sha256\": \"0487cb1be3cfea8bd114b3a2e263f4c8fb79acc246f83291167ecd629fc37b0e\",\n"}
+,{"stream_name":"stdout","time":22.999000547,"data":"  \"policy_sha256\": \"aa91a0f556b23ad7364b6fbea1d5df8b3f6b1b3ceee8c839a86a07307ae0ed31\",\n"}
+,{"stream_name":"stdout","time":22.999028588,"data":"  \"protected_evaluated\": false,\n"}
+,{"stream_name":"stdout","time":22.999033106,"data":"  \"independent_final_validation\": false,\n"}
+,{"stream_name":"stdout","time":22.999036838,"data":"  \"limitations\": [\n"}
+,{"stream_name":"stdout","time":22.999046224,"data":"    \"Historical archive has indices/classes but no per-row IDs or cryptographic binding of archive to policy; matching order, policy corpus hash, fold split and historical score checked.\",\n"}
+,{"stream_name":"stdout","time":22.999049656,"data":"    \"Cross-fitted policy is historical development evidence, not independent final validation.\"\n"}
+,{"stream_name":"stdout","time":22.999052935,"data":"  ]\n"}
+,{"stream_name":"stdout","time":22.999055505,"data":"}\n"}
+,{"stream_name":"stderr","time":26.714556155,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26.714608773,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26.918796608,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26.918858149,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.925110041,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":28.023505537,"data":"[NbConvertApp] Writing 33106 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":31.568852236,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32.322399663,"data":"[NbConvertApp] Writing 375333 bytes to __results__.html\n"}
+]

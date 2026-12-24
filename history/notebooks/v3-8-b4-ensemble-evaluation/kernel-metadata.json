@@ -1,0 +1,26 @@
+{
+  "id": "joelvazquezlop/v3-8-b4-ensemble-evaluation",
+  "id_no": 148610351,
+  "title": "V3.8-B4 \u2014 Ensemble Evaluation",
+  "code_file": "v3-8-b4-ensemble-evaluation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "joelvazquezlop/shared-data-infrastructure",
+    "joelvazquezlop/v3-8-c1t",
+    "joelvazquezlop/v3-8-c1t-fold1",
+    "joelvazquezlop/v3-8-c3-matched-prompt-hard-negatives"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "joelvazquezlop/notebooke6563b05cf",
+  "id_no": 146030541,
+  "title": "notebooke6563b05cf",
+  "code_file": "notebooke6563b05cf.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "None"
+}

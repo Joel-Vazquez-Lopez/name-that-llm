@@ -1,6 +1,6 @@
 # NTL reader training on TPU v5e-8 (torch_xla SPMD FSDPv2), stage 1: external pool only.
 # Holdout = official train.csv (never used for training) -> honest balanced accuracy.
-import os, sys, subprocess, time, json, math, re, glob, importlib
+import os, sys, subprocess, time, json, math, re, glob, importlib, importlib.util
 T0 = time.time()
 def log(*a): print(f"[{(time.time()-T0)/60:6.1f}m]", *a, flush=True)
 def sh(c): log(c); r = subprocess.run(c, shell=True, capture_output=True, text=True); print(r.stdout[-2000:], r.stderr[-2000:], flush=True); return r.returncode
@@ -21,6 +21,9 @@ except ImportError:
     import torch
     v = torch.__version__.split("+")[0]
     sh(f"pip install -q 'torch_xla[tpu]=={v}' -f https://storage.googleapis.com/libtpu-releases/index.html")
+for mod, pkg in (("peft", "peft"), ("accelerate", "accelerate")):  # missing from the TPU image (crash 22 Dec)
+    if importlib.util.find_spec(mod) is None:
+        sh(f"pip install -q --no-deps {pkg}")
 import numpy as np, pandas as pd, torch
 import torch_xla, torch_xla.core.xla_model as xm, torch_xla.runtime as xr
 import torch_xla.distributed.spmd as xs

@@ -1,0 +1,19 @@
+{
+  "id": "joelvazquezlop/notebook4e2bc08db2",
+  "id_no": 146938711,
+  "title": "notebook4e2bc08db2",
+  "code_file": "notebook4e2bc08db2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "None"
+}
